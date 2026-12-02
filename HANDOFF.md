@@ -33,6 +33,8 @@ NODE_USE_ENV_PROXY=1 MSL_NO_BROWSER=1 PORT=8765 nohup pnpm --dir apps/server sta
 curl -s http://127.0.0.1:8765/api/health   # expect {"ok":true,...}
 ```
 
+- `NODE_USE_ENV_PROXY=1` is required. Without it, Node's `fetch` bypasses the proxy and the texture download fails with "fetch failed".
+- To restart the server, stop it with `pkill -f "src/index.ts"` (`pkill -f "tsx src/index.ts"` misses it), or an old server keeps port 8765. Check that textures are ready with `curl -s http://127.0.0.1:8765/api/assets/1.21.4/status` (wait for `"state":"ready"`).
 - **Don't run `scripts/setup.sh`.** It registers an MCP connector that won't load mid-session. Drive the engine over the **HTTP API** instead.
 - Guides: `apps/server/guides/` (`spec.md`, `workflow.md`, `scripts.md`, `roofs.md`, `details.md`, `palettes.md`, `styles.md`). Read `spec.md` and `workflow.md` before writing a spec.
 
