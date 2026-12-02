@@ -1,0 +1,39 @@
+Item,Id,Count,Stacks,Remainder,Shulker boxes
+"Stone Bricks",minecraft:stone_bricks,418,6,34,1
+"Cobblestone",minecraft:cobblestone,208,3,16,1
+"Oak Leaves",minecraft:oak_leaves,199,3,7,1
+"Smooth Stone",minecraft:smooth_stone,139,2,11,1
+"Dark Oak Stairs",minecraft:dark_oak_stairs,120,1,56,1
+"Spruce Fence",minecraft:spruce_fence,88,1,24,1
+"Oak Trapdoor",minecraft:oak_trapdoor,84,1,20,1
+"Mossy Stone Bricks",minecraft:mossy_stone_bricks,83,1,19,1
+"Oak Stairs",minecraft:oak_stairs,75,1,11,1
+"Mossy Cobblestone",minecraft:mossy_cobblestone,71,1,7,1
+"Polished Andesite",minecraft:polished_andesite,68,1,4,1
+"Spruce Planks",minecraft:spruce_planks,48,0,48,1
+"Grass Block",minecraft:grass_block,46,0,46,1
+"Cobblestone Wall",minecraft:cobblestone_wall,44,0,44,1
+"Water Bucket",minecraft:water_bucket,37,37,0,2
+"Lantern",minecraft:lantern,34,0,34,1
+"Oak Log",minecraft:oak_log,32,0,32,1
+"Stone Brick Stairs",minecraft:stone_brick_stairs,28,0,28,1
+"Dandelion",minecraft:dandelion,15,0,15,1
+"Spruce Log",minecraft:spruce_log,12,0,12,1
+"Cornflower",minecraft:cornflower,12,0,12,1
+"Chiseled Stone Bricks",minecraft:chiseled_stone_bricks,11,0,11,1
+"Azure Bluet",minecraft:azure_bluet,10,0,10,1
+"Oak Slab",minecraft:oak_slab,9,0,9,1
+"Oak Planks",minecraft:oak_planks,9,0,9,1
+"Sign",minecraft:oak_sign,8,0,8,1
+"Barrel",minecraft:barrel,6,0,6,1
+"Hay Bale",minecraft:hay_block,6,0,6,1
+"Chain",minecraft:chain,5,0,5,1
+"Poppy",minecraft:poppy,5,0,5,1
+"Glass Pane",minecraft:glass_pane,4,0,4,1
+"Red Bed",minecraft:red_bed,2,2,0,1
+"Dark Oak Slab",minecraft:dark_oak_slab,1,0,1,1
+"Stone Brick Wall",minecraft:stone_brick_wall,1,0,1,1
+"Oak Door",minecraft:oak_door,1,0,1,1
+"Furnace",minecraft:furnace,1,0,1,1
+"Crafting Table",minecraft:crafting_table,1,0,1,1
+"Chest",minecraft:chest,1,0,1,1
