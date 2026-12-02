@@ -1,0 +1,108 @@
+format_version: 1
+size: [31, 18, 31]
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 17298 (expected 17298), layer1 all -1: true
+palette: 49 entries
+  [0] minecraft:mossy_cobblestone {} v18168865
+  [1] minecraft:mossy_stone_bricks {} v18168865
+  [2] minecraft:gravel {} v18168865
+  [3] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [4] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":0} v18168865
+  [5] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [6] minecraft:air {} v18168865
+  [7] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [8] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [9] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":0} v18168865
+  [10] minecraft:cobblestone {} v18168865
+  [11] minecraft:stone {} v18168865
+  [12] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0} v18168865
+  [13] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [14] minecraft:lantern {"hanging":0} v18168865
+  [15] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [16] minecraft:sand {} v18168865
+  [17] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [18] minecraft:dark_oak_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2} v18168865
+  [19] minecraft:dark_oak_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3} v18168865
+  [20] minecraft:dark_oak_slab {"minecraft:vertical_half":"bottom"} v18168865
+  [21] minecraft:stone_bricks {} v18168865
+  [22] minecraft:spruce_log {"pillar_axis":"x"} v18168865
+  [23] minecraft:spruce_log {"pillar_axis":"z"} v18168865
+  [24] minecraft:spruce_planks {} v18168865
+  [25] minecraft:glass_pane {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0} v18168865
+  [26] minecraft:smooth_stone {} v18168865
+  [27] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [28] minecraft:furnace {"minecraft:cardinal_direction":"south"} v18168865
+  [29] minecraft:blast_furnace {"minecraft:cardinal_direction":"north"} v18168865
+  [30] minecraft:lantern {"hanging":1} v18168865
+  [31] minecraft:iron_chain {"pillar_axis":"y"} v18168865
+  [32] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [33] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [34] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [35] minecraft:barrel {"facing_direction":3,"open_bit":0} v18168865
+  [36] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [37] minecraft:standing_sign {"ground_sign_direction":0} v18168865
+  [38] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"south"} v18168865
+  [39] minecraft:iron_bars {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1} v18168865
+  [40] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [41] minecraft:spruce_log {"pillar_axis":"y"} v18168865
+  [42] minecraft:coal_block {} v18168865
+  [43] minecraft:standing_sign {"ground_sign_direction":4} v18168865
+  [44] minecraft:hopper {"facing_direction":5,"toggle_bit":0} v18168865
+  [45] minecraft:chest {"minecraft:cardinal_direction":"west"} v18168865
+  [46] minecraft:chest {"minecraft:cardinal_direction":"east"} v18168865
+  [47] minecraft:hopper {"facing_direction":0,"toggle_bit":0} v18168865
+  [48] minecraft:furnace {"minecraft:cardinal_direction":"east"} v18168865
+block_position_data: 76 block entities {"Furnace":24,"BlastFurnace":6,"Barrel":16,"Sign":6,"Hopper":12,"Chest":12}
+  every container/sign block has its entity: yes; chest pairs consistent: yes
+  sign (13,3,6) dir 0: "Fuel"
+  sign (14,3,6) dir 0: "Raw Ore"
+  sign (15,3,6) dir 0: "Ingots"
+  sign (16,3,6) dir 0: "Sand"
+  sign (17,3,6) dir 0: "Glass"
+  sign (25,1,7) dir 4: "Ore on top\nFuel on side\nIngots below"
+hoppers:
+  (26,3,8) points east  -> into furnace   fed from above by chest   expected east OK
+  (26,3,9) points east  -> into furnace   fed from above by chest   expected east OK
+  (26,3,10) points east  -> into furnace   fed from above by chest   expected east OK
+  (26,3,11) points east  -> into furnace   fed from above by chest   expected east OK
+  (27,2,8) points down  -> into chest     fed from above by furnace expected down OK
+  (27,2,9) points down  -> into chest     fed from above by furnace expected down OK
+  (27,2,10) points down  -> into chest     fed from above by furnace expected down OK
+  (27,2,11) points down  -> into chest     fed from above by furnace expected down OK
+  (27,4,8) points down  -> into furnace   fed from above by chest   expected down OK
+  (27,4,9) points down  -> into furnace   fed from above by chest   expected down OK
+  (27,4,10) points down  -> into furnace   fed from above by chest   expected down OK
+  (27,4,11) points down  -> into furnace   fed from above by chest   expected down OK
+  all hoppers as listed: yes
+chimney (15,11) hollow from y2 to y17, campfire at y1: yes (extinguished=0)
+top-down plan vs SmeltingMap.ps1: 960/961 squares match
+  (25,7) map=cb build=sign
+materials (Survival, stacks of 64):
+  cobblestone            432  = 6 stacks + 48
+  dark_oak_stairs        288  = 4 stacks + 32
+  stone_bricks           244  = 3 stacks + 52
+  smooth_stone           187  = 2 stacks + 59
+  mossy_stone_bricks     146  = 2 stacks + 18
+  cobblestone_wall       141  = 2 stacks + 13
+  spruce_planks          116  = 1 stack + 52
+  mossy_cobblestone       74  = 1 stack + 10
+  gravel                  74  = 1 stack + 10
+  spruce_log              72  = 1 stack + 8
+  dark_oak_slab           38  = 0 stacks + 38
+  stone                   37  = 0 stacks + 37
+  furnace                 24  = 0 stacks + 24
+  barrel                  16  = 0 stacks + 16
+  spruce_fence            12  = 0 stacks + 12
+  hopper                  12  = 0 stacks + 12
+  chest                   12  = 0 stacks + 12
+  iron_chain              10  = 0 stacks + 10
+  sand                     9  = 0 stacks + 9
+  lantern                  8  = 0 stacks + 8
+  blast_furnace            6  = 0 stacks + 6
+  standing_sign            6  = 0 stacks + 6
+  glass_pane               2  = 0 stacks + 2
+  iron_bars                2  = 0 stacks + 2
+  coal_block               2  = 0 stacks + 2
+  campfire                 1  = 0 stacks + 1
+  total blocks: 1971

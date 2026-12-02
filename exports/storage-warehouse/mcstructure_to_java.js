@@ -1,5 +1,6 @@
 const fs=require('fs'),nbt=require('prismarine-nbt');
-const r=nbt.simplify(nbt.parseUncompressed(fs.readFileSync('/home/user/Buildmatica/exports/storage-warehouse/storage_warehouse.mcstructure'),'little'));
+const [IN,OUT,NAME]=[process.argv[2],process.argv[3],process.argv[4]];
+const r=nbt.simplify(nbt.parseUncompressed(fs.readFileSync(IN),'little'));
 const [SX,SY,SZ]=r.size,pal=r.structure.palette.default.block_palette,L=r.structure.block_indices[0];
 const W={0:'east',1:'west',2:'south',3:'north'}, F={0:'down',1:'up',2:'north',3:'south',4:'west',5:'east'};
 function j(p){const n=p.name.replace('minecraft:',''),s=p.states;
@@ -11,6 +12,9 @@ function j(p){const n=p.name.replace('minecraft:',''),s=p.states;
  case 'lantern':return `lantern[hanging=${!!s.hanging}]`;
  case 'barrel':return `barrel[facing=${F[s.facing_direction]}]`;
  case 'chest':return `chest[facing=${s['minecraft:cardinal_direction']}]`;
+ case 'furnace':case 'blast_furnace':return `${n}[facing=${s['minecraft:cardinal_direction']}]`;
+ case 'hopper':return `hopper[facing=${F[s.facing_direction]}]`;
+ case 'campfire':return `campfire[lit=${!s.extinguished},facing=${s['minecraft:cardinal_direction']}]`;
  case 'standing_sign':return `oak_sign[rotation=${s.ground_sign_direction}]`;
  default:return n;}}
 const bpd=r.structure.palette.default.block_position_data, beAt={};
@@ -22,7 +26,7 @@ for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){const p=pal[L[(x
  if(d&&d.id==='Chest'&&d.pairx!==undefined){const f=p.states['minecraft:cardinal_direction'];
    const dx=d.pairx-x, dz=d.pairz-z; const dir=dx>0?'east':dx<0?'west':dz>0?'south':'north';
    b=`chest[facing=${f},type=${cw[f]===dir?'left':'right'}]`;}
- if(d&&d.id==='Sign'){signOps.push({id:'sign_'+x+'_'+z,type:'blocks',block:b,at:[[x,y,z]],nbt:{front_text:{messages:[JSON.stringify(d.FrontText.Text),'""','""','""']}}});continue;}
+ if(d&&d.id==='Sign'){signOps.push({id:'sign_'+x+'_'+z,type:'blocks',block:b,at:[[x,y,z]],nbt:{front_text:{messages:[0,1,2,3].map(i=>JSON.stringify(d.FrontText.Text.split('\n')[i]||''))}}});continue;}
  (groups[b]??=[]).push([x,y,z]);}
 const ops=Object.entries(groups).map(([b,at],i)=>({id:'b'+i,type:'blocks',block:b,at})).concat(signOps);
-fs.writeFileSync('java_spec.json',JSON.stringify({spec:{name:'Storage Warehouse',minecraftVersion:'1.21.4',anchor:[15,0,15],operations:ops}}));
+fs.writeFileSync(OUT,JSON.stringify({spec:{name:NAME,minecraftVersion:'1.21.4',anchor:[15,0,15],operations:ops}}));

@@ -1,0 +1,27 @@
+Block,Count,Stacks of 64,Remainder
+cobblestone,432,6,48
+dark_oak_stairs,288,4,32
+stone_bricks,244,3,52
+smooth_stone,187,2,59
+mossy_stone_bricks,146,2,18
+cobblestone_wall,141,2,13
+spruce_planks,116,1,52
+mossy_cobblestone,74,1,10
+gravel,74,1,10
+spruce_log,72,1,8
+dark_oak_slab,38,0,38
+stone,37,0,37
+furnace,24,0,24
+barrel,16,0,16
+spruce_fence,12,0,12
+hopper,12,0,12
+chest,12,0,12
+iron_chain,10,0,10
+sand,9,0,9
+lantern,8,0,8
+blast_furnace,6,0,6
+standing_sign,6,0,6
+glass_pane,2,0,2
+iron_bars,2,0,2
+coal_block,2,0,2
+campfire,1,0,1
