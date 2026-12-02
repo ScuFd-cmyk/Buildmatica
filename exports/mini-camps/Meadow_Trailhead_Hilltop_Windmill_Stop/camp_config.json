@@ -1,0 +1,33 @@
+{
+  "name": "Meadow_Trailhead_Hilltop_Windmill_Stop",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Meadow_Trailhead_Hilltop_Windmill_Stop",
+  "number": "#01B",
+  "floorY": 2,
+  "plazaCenter": [13, 11],
+  "gate": [[8, 17], [9, 17], [10, 17]],
+  "approach": [[8,9],[9,9],[10,9],[8,10],[9,10],[10,10],[8,11],[9,11],[10,11],[8,12],[9,12],[10,12],[8,13],[9,13],[10,13],[8,14],[9,14],[10,14],[8,15],[9,15],[10,15],[8,16],[9,16],[10,16]],
+  "roofBlocks": ["oak_stairs", "oak_slab", "iron_chain", "white_wool", "spruce_fence", "lantern", "oak_log", "oak_planks", "glass_pane"],
+  "roofFromY": 7,
+  "wallNote": "perimeter is oak fence (1.5 high): mobs cannot jump it or stand on it",
+  "story": [
+    "On the first rise past the main gate, the expedition patched up an old cobblestone windmill and fenced a little veggie garden beside it.",
+    "Its lantern-tipped sails turn over the meadow like a beacon, so you can always find your way back to bed, a warm campfire and your Waystone by the windmill door."
+  ],
+  "extraChecks": [
+    { "label": "4 lanterns on the windmill blade tips (landmark)", "expr": "[[9,14,8],[6,11,8],[12,9,8],[9,6,8]].every(([x,y,z]) => N(x,y,z) === 'lantern')" },
+    { "label": "every farmland block in the veggie garden is within 4 of water", "expr": "(() => { for (let x = 0; x < SX; x++) for (let z = 0; z < SZ; z++) if (N(x, CFG.floorY, z) === 'farmland') { let ok = false; for (let dx = -4; dx <= 4; dx++) for (let dz = -4; dz <= 4; dz++) if (N(x + dx, CFG.floorY, z + dz) === 'water') ok = true; if (!ok) return false; } return true; })()" },
+    { "label": "windmill door closed, 2 blocks high, in the south wall facing the gate path", "expr": "N(9,3,7) === 'wooden_door' && N(9,4,7) === 'wooden_door' && N(9,3,8) === 'air'" }
+  ],
+  "notes": [
+    "Tier 1: oak and spruce wood, cobblestone, white and blue wool, a little glass. Square 19 x 19 footprint with a 1-block apron outside the south fence for the gate arch, banner and series sign.",
+    "Entrance: 3 oak fence gates in a log gate arch (x 8..10, z 17); dirt path runs straight north to the windmill door. The Waystone Plaza sits right beside the path and the door, so you see it the moment you step through the gate.",
+    "Waystone Plaza: 5x5 at x 11..15, z 9..13; cobblestone/mossy border, 4 fence-post corner lanterns, smooth stone centre; WAYSTONE / CAMP #01B sign at (11,3,14); stripped-oak log bench on the east side.",
+    "Windmill: 7x7 (x 6..12, z 1..7), cobblestone base, oak upper walls with log corners, glass windows, oak stair pyramid roof with a slab cap. Inside: 2 blue beds, chest, hay bale, lantern; a lantern hangs on a chain from the roof cap.",
+    "Landmark: 4 spruce-fence blades with white wool sails on the south face (hub at 9,10,8), a lantern on every blade tip; the top lantern is 12 blocks above the floor.",
+    "Veggie garden: oak-fenced (x 2..7, z 9..15) with a gate onto the path; carrots, potatoes, beetroot and wheat on hydrated farmland around a 2-block water channel.",
+    "Cook corner (east of the windmill): crafting table, furnace, barrel. Campfire nook (south-east) with 3 spruce-stair seats.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (9,5,18); spruce sign EXPEDITION CAMP / #01B at (12,3,18).",
+    "Safety: oak fence all the way round (mobs cannot jump fences), 12 lanterns on the fence posts plus the plaza, garden, windmill and blade lanterns; every walkable block is lit (see the light map).",
+    "Placing it: set it on a gentle hilltop with the grass floor (y 2) level with the ground; the 2-block cobblestone skirt (dirt core) fills dips."
+  ]
+}

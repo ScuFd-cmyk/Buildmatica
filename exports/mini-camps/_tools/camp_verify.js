@@ -114,7 +114,7 @@ const dark = walkable.filter(w => w.l === 0);
 const minIn = Math.min(...inWalk.map(w => w.l)), minAll = Math.min(...walkable.map(w => w.l));
 chk(`no dark spots: ${walkable.length} walkable blocks (${inWalk.length} inside, ${outWalk.length} apron/roof/wall tops), lowest light ${minAll} (inside ${minIn}); ${dark.length} at light 0${dark.length ? ' ' + dark.slice(0, 12).map(w => `(${w.x},${w.y},${w.z})`).join(' ') : ''}`, dark.length === 0);
 out.push(`  inside light levels: ${[...new Set(inWalk.map(w => w.l))].sort((a, b) => a - b).join(',')} (hostile mobs only spawn at block light 0 in Bedrock)`);
-out.push(`  wall tops: palisade logs carry spruce fence stakes, so nothing can stand or spawn on them`);
+if (CFG.wallNote) out.push('  ' + CFG.wallNote);
 
 for (const c of CFG.extraChecks || []) chk(c.label, eval(c.expr));
 out.push('detail checks:'); out.push(...spot);

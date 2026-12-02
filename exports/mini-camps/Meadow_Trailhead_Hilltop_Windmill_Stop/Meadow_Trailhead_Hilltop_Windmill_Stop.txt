@@ -1,0 +1,79 @@
+EXPEDITION MINI CAMP #01B: Meadow_Trailhead_Hilltop_Windmill_Stop
+
+STORY HOOK
+On the first rise past the main gate, the expedition patched up an old cobblestone windmill and fenced a little veggie garden beside it.
+Its lantern-tipped sails turn over the meadow like a beacon, so you can always find your way back to bed, a warm campfire and your Waystone by the windmill door.
+
+SIZE: 19 x 15 x 19 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (13, 3, 11) from the structure origin, i.e. standing on the floor block (13, 2, 11),
+          in the middle of the 3x3 air square x 12..14, z 10..12. Structure-block save: offset 0,0,0, size 19 15 19.
+
+NOTES
+- Tier 1: oak and spruce wood, cobblestone, white and blue wool, a little glass. Square 19 x 19 footprint with a 1-block apron outside the south fence for the gate arch, banner and series sign.
+- Entrance: 3 oak fence gates in a log gate arch (x 8..10, z 17); dirt path runs straight north to the windmill door. The Waystone Plaza sits right beside the path and the door, so you see it the moment you step through the gate.
+- Waystone Plaza: 5x5 at x 11..15, z 9..13; cobblestone/mossy border, 4 fence-post corner lanterns, smooth stone centre; WAYSTONE / CAMP #01B sign at (11,3,14); stripped-oak log bench on the east side.
+- Windmill: 7x7 (x 6..12, z 1..7), cobblestone base, oak upper walls with log corners, glass windows, oak stair pyramid roof with a slab cap. Inside: 2 blue beds, chest, hay bale, lantern; a lantern hangs on a chain from the roof cap.
+- Landmark: 4 spruce-fence blades with white wool sails on the south face (hub at 9,10,8), a lantern on every blade tip; the top lantern is 12 blocks above the floor.
+- Veggie garden: oak-fenced (x 2..7, z 9..15) with a gate onto the path; carrots, potatoes, beetroot and wheat on hydrated farmland around a 2-block water channel.
+- Cook corner (east of the windmill): crafting table, furnace, barrel. Campfire nook (south-east) with 3 spruce-stair seats.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (9,5,18); spruce sign EXPEDITION CAMP / #01B at (12,3,18).
+- Safety: oak fence all the way round (mobs cannot jump fences), 12 lanterns on the fence posts plus the plaza, garden, windmill and blade lanterns; every walkable block is lit (see the light map).
+- Placing it: set it on a gentle hilltop with the grass floor (y 2) level with the ground; the 2-block cobblestone skirt (dirt core) fills dips.
+
+SURVIVAL MATERIALS (stacks of 64)
+  dirt                                          450  = 7 stacks + 2
+  cobblestone                                   311  = 4 stacks + 55
+  grass_block                                   219  = 3 stacks + 27
+  oak_planks                                    129  = 2 stacks + 1
+  oak_fence                                      90  = 1 stack + 26
+  mossy_cobblestone                              64  = 1 stack + 0
+  oak_stairs                                     48  = 0 stacks + 48
+  oak_log                                        42  = 0 stacks + 42
+  dirt_path (shovel on grass)                    33  = 0 stacks + 33
+  lantern                                        29  = 0 stacks + 29
+  farmland                                       18  = 0 stacks + 18
+  white_wool                                     12  = 0 stacks + 12
+  spruce_fence                                   12  = 0 stacks + 12
+  smooth_stone                                    9  = 0 stacks + 9
+  wheat                                           6  = 0 stacks + 6
+  glass_pane                                      6  = 0 stacks + 6
+  carrots                                         4  = 0 stacks + 4
+  beetroot                                        4  = 0 stacks + 4
+  potatoes                                        4  = 0 stacks + 4
+  oak_fence_gate                                  4  = 0 stacks + 4
+  chain                                           3  = 0 stacks + 3
+  spruce_stairs                                   3  = 0 stacks + 3
+  stripped_oak_log                                3  = 0 stacks + 3
+  water                                           2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  wooden_door                                     2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  chest                                           1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  oak_slab                                        1  = 0 stacks + 1
+  hay_block                                       1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  barrel                                          1  = 0 stacks + 1
+  total: 1519
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 19x19 within 15..21
+  OK  Waystone Plaza center 3x3 (x12..14, z10..12) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @11,3,14 "WAYSTONE / CAMP #01B"
+  OK  straight, level, open walk from the gate to the plaza (24 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #01B" (spruce): @12,3,18 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (177 cells reachable)
+  OK  entrance closes with a gate: fence_gate,fence_gate,fence_gate
+  OK  no dark spots: 290 walkable blocks (180 inside, 110 apron/roof/wall tops), lowest light 7 (inside 8); 0 at light 0
+  OK  4 lanterns on the windmill blade tips (landmark)
+  OK  every farmland block in the veggie garden is within 4 of water
+  OK  windmill door closed, 2 blocks high, in the south wall facing the gate path
