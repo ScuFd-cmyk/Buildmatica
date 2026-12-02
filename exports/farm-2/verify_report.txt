@@ -1,0 +1,99 @@
+format_version: 1
+size: [31, 5, 31]
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 4805 (expected 4805), layer1 all -1: true
+palette: 46 entries
+  [0] minecraft:mossy_cobblestone {} v18168865
+  [1] minecraft:mossy_stone_bricks {} v18168865
+  [2] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [3] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":0} v18168865
+  [4] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [5] minecraft:air {} v18168865
+  [6] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":0} v18168865
+  [7] minecraft:grass_block {} v18168865
+  [8] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0} v18168865
+  [9] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0} v18168865
+  [10] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0} v18168865
+  [11] minecraft:farmland {"moisturized_amount":7} v18168865
+  [12] minecraft:grass_path {} v18168865
+  [13] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1} v18168865
+  [14] minecraft:carrots {"growth":7} v18168865
+  [15] minecraft:potatoes {"growth":7} v18168865
+  [16] minecraft:beetroot {"growth":7} v18168865
+  [17] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0} v18168865
+  [18] minecraft:hay_block {"deprecated":0,"pillar_axis":"y"} v18168865
+  [19] minecraft:carved_pumpkin {"minecraft:cardinal_direction":"east"} v18168865
+  [20] minecraft:water {"liquid_depth":0} v18168865
+  [21] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1} v18168865
+  [22] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0} v18168865
+  [23] minecraft:fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"east","open_bit":0} v18168865
+  [24] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":1} v18168865
+  [25] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [26] minecraft:composter {"composter_fill_level":0} v18168865
+  [27] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1} v18168865
+  [28] minecraft:barrel {"facing_direction":5,"open_bit":0} v18168865
+  [29] minecraft:lantern {"hanging":0} v18168865
+  [30] minecraft:gravel {} v18168865
+  [31] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [32] minecraft:fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"west","open_bit":0} v18168865
+  [33] minecraft:dark_oak_slab {"minecraft:vertical_half":"bottom"} v18168865
+  [34] minecraft:spruce_planks {} v18168865
+  [35] minecraft:spruce_log {"pillar_axis":"y"} v18168865
+  [36] minecraft:mud {} v18168865
+  [37] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1} v18168865
+  [38] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0} v18168865
+  [39] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0} v18168865
+  [40] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":1} v18168865
+  [41] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":1} v18168865
+  [42] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [43] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [44] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [45] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+block_position_data: 2 block entities ["Barrel@13,1,24","Barrel@13,1,25"]
+  every barrel has its entity: yes
+entities: 0 (brief: no entities)
+detail checks:
+  OK  every farmland block within 4 of water: 184 farmland, 0 too far
+  OK  all farmland moisturized_amount 7; carrots z3..10, potatoes z12..18, beetroot z20..27, all growth 7
+  OK  chicken coop fully closed: perimeter all fence/gate/shelter wall (no gaps), flood fill from inside stays in (72 cells)
+  OK  chicken coop gate (18,8) faces west, closed
+  OK  pig pen fully closed: perimeter all fence/gate/shelter wall (no gaps), flood fill from inside stays in (72 cells)
+  OK  pig pen gate (18,22) faces west, closed
+  OK  field fully fenced (perimeter x2..12, z2..28 all fence/gate)
+  OK  field gates (12,11) (12,19) face east
+  OK  barrels (13,1,24) (13,1,25) face east
+  OK  mud wallow x21..25, z20..22 at y0
+  OK  scarecrow (4,19): spruce fence / hay bale / carved pumpkin facing east
+  OK  shelter roofs: dark oak slabs (bottom) at y4 over x18..28, z3..5 and z25..27
+top-down plan vs Farm2Map.ps1: 961/961 squares match
+materials (Survival, stacks of 64):
+  grass_block              369  = 5 stacks + 49
+  farmland                 184  = 2 stacks + 56
+  mossy_stone_bricks       146  = 2 stacks + 18
+  oak_fence                126  = 1 stack + 62
+  gravel                   126  = 1 stack + 62
+  cobblestone_wall         114  = 1 stack + 50
+  mossy_cobblestone         74  = 1 stack + 10
+  dark_oak_slab             66  = 1 stack + 2
+  carrots                   64  = 1 stack + 0
+  beetroot                  64  = 1 stack + 0
+  potatoes                  56  = 0 stacks + 56
+  spruce_planks             54  = 0 stacks + 54
+  water                     29  = 0 stacks + 29
+  grass_path                18  = 0 stacks + 18
+  spruce_log                18  = 0 stacks + 18
+  mud                       15  = 0 stacks + 15
+  spruce_fence              13  = 0 stacks + 13
+  lantern                    6  = 0 stacks + 6
+  hay_block                  5  = 0 stacks + 5
+  fence_gate                 4  = 0 stacks + 4
+  composter                  2  = 0 stacks + 2
+  barrel                     2  = 0 stacks + 2
+  carved_pumpkin             1  = 0 stacks + 1
+  total blocks: 1556
+notes:
+  fence gates use minecraft:cardinal_direction (the current Bedrock state; the old 'direction' int is gone in 1.26.60), open_bit 0, in_wall_bit 0
+  no entities: chickens and pigs are added by hand; block_position_data only for the 2 barrels
+  Bedrock beetroot growth 7 = fully grown; the Java .schem uses beetroots[age=3] (Java's max)
+  Survival notes: farmland = hoe on dirt/grass, grass_path = shovel on grass, crops = plant a carrot / potato / beetroot seeds; mud = water bottle on dirt
