@@ -1,0 +1,25 @@
+{
+  "name": "Meadow_Trailhead_Palisade_Tent_Camp",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Meadow_Trailhead_Palisade_Tent_Camp",
+  "number": "#01A",
+  "floorY": 2,
+  "plazaCenter": [10, 10],
+  "gate": [[9, 19], [10, 19], [11, 19]],
+  "approach": [[9,13],[10,13],[11,13],[9,14],[10,14],[11,14],[9,15],[10,15],[11,15],[9,16],[10,16],[11,16],[9,17],[10,17],[11,17],[9,18],[10,18],[11,18]],
+  "roofBlocks": ["white_wool", "blue_wool"],
+  "roofFromY": 5,
+  "story": [
+    "Just past the main gate, the first expedition scouts staked a ring of oak logs in the meadow and pitched two blue-ridged tents around a little stone plaza.",
+    "Rest by the campfire, stock up from the tent chest, and set your Waystone in the plaza so every trail can lead you back here."
+  ],
+  "notes": [
+    "Tier 1: oak and spruce wood, cobblestone, white and blue wool. Footprint is round (rounded-square palisade); the corners of the 21x21 box are air.",
+    "Entrance: 3 oak fence gates in the south palisade (x 9..11, z 19), straight dirt-path walk north to the Waystone Plaza.",
+    "Waystone Plaza: 5x5 at x 8..12, z 8..12; cobblestone/mossy border with 4 fence-post lanterns on the corners; smooth stone center; stripped-oak log benches on the west, north and east sides; WAYSTONE / CAMP #01A sign at (12,3,13).",
+    "Beds: 2 blue beds, one in each tent (NW tent with the chest, NE tent with a barrel). Crafting table + furnace in the cook corner (SE). Campfire circle with 4 spruce-stair seats (SW).",
+    "Landmark: 11-block oak lantern post at (10, 3..13, 3) with lantern arms and a blue-over-white wool flag; lanterns also sit on the palisade stakes all around the ring.",
+    "Series signature: spruce sign EXPEDITION CAMP / #01A just outside the gate (13,3,20); a real banner (white with a blue border and blue roundel, made on a loom) hangs on the gate lintel at (10,5,20). Signpost to BASE CAMP at (7,4,20).",
+    "Safety: palisade is 3 logs high with spruce fence stakes on top, so nothing stands or spawns on the wall tops; every walkable block is lit (see the light map). Spiders can still climb log walls; the lit interior means nothing spawns inside.",
+    "Placing it: dig it in so the grass floor (y 2) is level with the ground; the 2-block cobblestone skirt fills dips underneath."
+  ]
+}

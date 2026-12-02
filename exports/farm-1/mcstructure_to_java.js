@@ -7,7 +7,7 @@ function j(p){const n=p.name.replace('minecraft:',''),s=p.states;
  switch(n){case 'air':return null;
  case 'dark_oak_stairs':return `dark_oak_stairs[facing=${W[s.weirdo_direction]},half=${s.upside_down_bit?'top':'bottom'}]`;
  case 'dark_oak_slab':case 'spruce_slab':case 'stone_brick_slab':return `${n}[type=${s['minecraft:vertical_half']}]`;
- case 'spruce_log':case 'oak_log':case 'dark_oak_log':case 'hay_block':return `${n}[axis=${s.pillar_axis}]`;
+ case 'spruce_log':case 'oak_log':case 'dark_oak_log':case 'stripped_oak_log':case 'stripped_spruce_log':case 'hay_block':return `${n}[axis=${s.pillar_axis}]`;
  case 'iron_chain':return `chain[axis=${s.pillar_axis}]`;
  case 'lantern':return `lantern[hanging=${!!s.hanging}]`;
  case 'barrel':return `barrel[facing=${F[s.facing_direction]}]`;
@@ -45,6 +45,10 @@ function j(p){const n=p.name.replace('minecraft:',''),s=p.states;
  case 'spruce_fence_gate':return `spruce_fence_gate[facing=${s['minecraft:cardinal_direction']},in_wall=${!!s.in_wall_bit},open=${!!s.open_bit}]`;
  case 'stone_brick_stairs':return `stone_brick_stairs[facing=${W[s.weirdo_direction]},half=${s.upside_down_bit?'top':'bottom'}]`;
  case 'wall_sign':return `oak_wall_sign[facing=${F[s.facing_direction]}]`;
+ case 'spruce_standing_sign':return `spruce_sign[rotation=${s.ground_sign_direction}]`;
+ case 'spruce_wall_sign':return `spruce_wall_sign[facing=${F[s.facing_direction]}]`;
+ case 'wall_banner':return `white_wall_banner[facing=${F[s.facing_direction]}]`;
+ case 'bed':return `bed[facing=${['south','west','north','east'][s.direction]},part=${s.head_piece_bit?'head':'foot'}]`;
  default:return n;}}
 const bpd=r.structure.palette.default.block_position_data, beAt={};
 for(const k in bpd){const d=bpd[k].block_entity_data; beAt[`${d.x},${d.y},${d.z}`]=d;}
@@ -55,6 +59,11 @@ for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){const p=pal[L[(x
  if(d&&d.id==='Chest'&&d.pairx!==undefined){const f=p.states['minecraft:cardinal_direction'];
    const dx=d.pairx-x, dz=d.pairz-z; const dir=dx>0?'east':dx<0?'west':dz>0?'south':'north';
    b=`chest[facing=${f},type=${cw[f]===dir?'left':'right'}]`;}
+ const COLORS=['white','orange','magenta','light_blue','yellow','lime','pink','gray','light_gray','cyan','purple','blue','brown','green','red','black'];
+ const BANNER=['black','red','green','brown','blue','purple','cyan','light_gray','gray','pink','lime','yellow','light_blue','magenta','orange','white'];
+ const PAT={bo:'border',mc:'circle',cs:'stripe_center',ss:'small_stripes'};
+ if(d&&d.id==='Bed'){b=`${COLORS[d.color]}_${b}`;}
+ if(d&&d.id==='Banner'){b=b.replace('white_',BANNER[d.Base]+'_');signOps.push({id:'banner_'+x+'_'+z,type:'blocks',block:b,at:[[x,y,z]],nbt:{patterns:(d.Patterns||[]).map(p=>({pattern:'minecraft:'+(PAT[p.Pattern]||p.Pattern),color:BANNER[p.Color]}))}});continue;}
  if(d&&d.id==='Sign'){signOps.push({id:'sign_'+x+'_'+z,type:'blocks',block:b,at:[[x,y,z]],nbt:{front_text:{messages:[0,1,2,3].map(i=>JSON.stringify(d.FrontText.Text.split('\n')[i]||''))}}});continue;}
  (groups[b]??=[]).push([x,y,z]);}
 const ops=Object.entries(groups).map(([b,at],i)=>({id:'b'+i,type:'blocks',block:b,at})).concat(signOps);

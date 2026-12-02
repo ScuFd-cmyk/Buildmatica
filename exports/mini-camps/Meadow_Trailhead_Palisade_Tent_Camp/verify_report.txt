@@ -1,0 +1,102 @@
+file: Meadow_Trailhead_Palisade_Tent_Camp.mcstructure (55652 bytes)
+format_version: 1
+size: [21, 14, 21]  (footprint 21 x 21, height 14)
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 6174 (expected 6174), layer1 all -1: true
+entities: 0
+palette: 41 entries
+  [0] minecraft:air {}
+  [1] minecraft:cobblestone {}
+  [2] minecraft:mossy_cobblestone {}
+  [3] minecraft:grass_block {}
+  [4] minecraft:oak_log {"pillar_axis":"y"}
+  [5] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [6] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [7] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [8] minecraft:lantern {"hanging":0}
+  [9] minecraft:dirt {}
+  [10] minecraft:oak_planks {}
+  [11] minecraft:white_wool {}
+  [12] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [13] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [14] minecraft:chest {"minecraft:cardinal_direction":"east"}
+  [15] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [16] minecraft:bed {"direction":2,"head_piece_bit":1,"occupied_bit":0}
+  [17] minecraft:bed {"direction":2,"head_piece_bit":0,"occupied_bit":0}
+  [18] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3}
+  [19] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"south"}
+  [20] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [21] minecraft:lantern {"hanging":1}
+  [22] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [23] minecraft:blue_wool {}
+  [24] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [25] minecraft:stripped_oak_log {"pillar_axis":"z"}
+  [26] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [27] minecraft:spruce_standing_sign {"ground_sign_direction":0}
+  [28] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [29] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [30] minecraft:smooth_stone {}
+  [31] minecraft:grass_path {}
+  [32] minecraft:stripped_oak_log {"pillar_axis":"x"}
+  [33] minecraft:fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"south","open_bit":0}
+  [34] minecraft:oak_log {"pillar_axis":"x"}
+  [35] minecraft:wall_banner {"facing_direction":3}
+  [36] minecraft:crafting_table {}
+  [37] minecraft:furnace {"minecraft:cardinal_direction":"south"}
+  [38] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [39] minecraft:barrel {"facing_direction":4,"open_bit":0}
+  [40] minecraft:oak_log {"pillar_axis":"z"}
+block_position_data: 11 block entities {"Chest":1,"Bed":4,"Sign":3,"Banner":1,"Furnace":1,"Barrel":1}, all matched to their blocks: yes
+  sign @7,4,20: "BASE CAMP\nback down\nthe trail"
+  sign @12,3,13: "WAYSTONE\nCAMP #01A"
+  sign @13,3,20: "EXPEDITION CAMP\n#01A"
+  banner @10,5,20: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  bed half @5,3,4: color 11
+  bed half @5,3,5: color 11
+  bed half @15,3,4: color 11
+  bed half @15,3,5: color 11
+  plaza center open to the sky all the way up: true
+  inside light levels: 7,8,9,10,11,12,13,14,15 (hostile mobs only spawn at block light 0 in Bedrock)
+  wall tops: palisade logs carry spruce fence stakes, so nothing can stand or spawn on them
+detail checks:
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 14 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z9..11) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @12,3,13 "WAYSTONE / CAMP #01A"
+  OK  straight, level, open walk from the gate to the plaza (18 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #01A" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (226 cells reachable)
+  OK  entrance closes with a gate: fence_gate,fence_gate,fence_gate
+  OK  no dark spots: 342 walkable blocks (244 inside, 98 apron/roof/wall tops), lowest light 5 (inside 7); 0 at light 0
+materials (Survival, stacks of 64):
+  dirt                                          514  = 8 stacks + 2
+  grass_block                                   271  = 4 stacks + 15
+  cobblestone                                   183  = 2 stacks + 55
+  oak_log                                       169  = 2 stacks + 41
+  white_wool                                     75  = 1 stack + 11
+  spruce_fence                                   60  = 0 stacks + 60
+  oak_planks                                     56  = 0 stacks + 56
+  mossy_cobblestone                              50  = 0 stacks + 50
+  dirt_path (shovel on grass)                    24  = 0 stacks + 24
+  lantern                                        19  = 0 stacks + 19
+  blue_wool                                      11  = 0 stacks + 11
+  stripped_oak_log                                9  = 0 stacks + 9
+  smooth_stone                                    9  = 0 stacks + 9
+  spruce_stairs                                   4  = 0 stacks + 4
+  oak_fence                                       4  = 0 stacks + 4
+  spruce_sign                                     3  = 0 stacks + 3
+  oak_fence_gate                                  3  = 0 stacks + 3
+  bed (blue)                                      2  = 0 stacks + 2
+  chest                                           1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  barrel                                          1  = 0 stacks + 1
+  total: 1472 blocks

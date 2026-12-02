@@ -1,0 +1,63 @@
+EXPEDITION MINI CAMP #01A: Meadow_Trailhead_Palisade_Tent_Camp
+
+STORY HOOK
+Just past the main gate, the first expedition scouts staked a ring of oak logs in the meadow and pitched two blue-ridged tents around a little stone plaza.
+Rest by the campfire, stock up from the tent chest, and set your Waystone in the plaza so every trail can lead you back here.
+
+SIZE: 21 x 14 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 10) from the structure origin, i.e. standing on the floor block (10, 2, 10),
+          in the middle of the 3x3 air square x 9..11, z 9..11. Structure-block save: offset 0,0,0, size 21 14 21.
+
+NOTES
+- Tier 1: oak and spruce wood, cobblestone, white and blue wool. Footprint is round (rounded-square palisade); the corners of the 21x21 box are air.
+- Entrance: 3 oak fence gates in the south palisade (x 9..11, z 19), straight dirt-path walk north to the Waystone Plaza.
+- Waystone Plaza: 5x5 at x 8..12, z 8..12; cobblestone/mossy border with 4 fence-post lanterns on the corners; smooth stone center; stripped-oak log benches on the west, north and east sides; WAYSTONE / CAMP #01A sign at (12,3,13).
+- Beds: 2 blue beds, one in each tent (NW tent with the chest, NE tent with a barrel). Crafting table + furnace in the cook corner (SE). Campfire circle with 4 spruce-stair seats (SW).
+- Landmark: 11-block oak lantern post at (10, 3..13, 3) with lantern arms and a blue-over-white wool flag; lanterns also sit on the palisade stakes all around the ring.
+- Series signature: spruce sign EXPEDITION CAMP / #01A just outside the gate (13,3,20); a real banner (white with a blue border and blue roundel, made on a loom) hangs on the gate lintel at (10,5,20). Signpost to BASE CAMP at (7,4,20).
+- Safety: palisade is 3 logs high with spruce fence stakes on top, so nothing stands or spawns on the wall tops; every walkable block is lit (see the light map). Spiders can still climb log walls; the lit interior means nothing spawns inside.
+- Placing it: dig it in so the grass floor (y 2) is level with the ground; the 2-block cobblestone skirt fills dips underneath.
+
+SURVIVAL MATERIALS (stacks of 64)
+  dirt                                          514  = 8 stacks + 2
+  grass_block                                   271  = 4 stacks + 15
+  cobblestone                                   183  = 2 stacks + 55
+  oak_log                                       169  = 2 stacks + 41
+  white_wool                                     75  = 1 stack + 11
+  spruce_fence                                   60  = 0 stacks + 60
+  oak_planks                                     56  = 0 stacks + 56
+  mossy_cobblestone                              50  = 0 stacks + 50
+  dirt_path (shovel on grass)                    24  = 0 stacks + 24
+  lantern                                        19  = 0 stacks + 19
+  blue_wool                                      11  = 0 stacks + 11
+  stripped_oak_log                                9  = 0 stacks + 9
+  smooth_stone                                    9  = 0 stacks + 9
+  spruce_stairs                                   4  = 0 stacks + 4
+  oak_fence                                       4  = 0 stacks + 4
+  spruce_sign                                     3  = 0 stacks + 3
+  oak_fence_gate                                  3  = 0 stacks + 3
+  bed (blue)                                      2  = 0 stacks + 2
+  chest                                           1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  barrel                                          1  = 0 stacks + 1
+  total: 1472
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 14 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z9..11) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @12,3,13 "WAYSTONE / CAMP #01A"
+  OK  straight, level, open walk from the gate to the plaza (18 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #01A" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (226 cells reachable)
+  OK  entrance closes with a gate: fence_gate,fence_gate,fence_gate
+  OK  no dark spots: 342 walkable blocks (244 inside, 98 apron/roof/wall tops), lowest light 5 (inside 7); 0 at light 0
