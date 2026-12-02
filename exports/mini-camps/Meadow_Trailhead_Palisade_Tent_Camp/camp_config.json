@@ -8,6 +8,7 @@
   "approach": [[9,13],[10,13],[11,13],[9,14],[10,14],[11,14],[9,15],[10,15],[11,15],[9,16],[10,16],[11,16],[9,17],[10,17],[11,17],[9,18],[10,18],[11,18]],
   "roofBlocks": ["white_wool", "blue_wool"],
   "roofFromY": 5,
+  "wallNote": "wall tops: palisade logs carry spruce fence stakes, so nothing can stand or spawn on them",
   "story": [
     "Just past the main gate, the first expedition scouts staked a ring of oak logs in the meadow and pitched two blue-ridged tents around a little stone plaza.",
     "Rest by the campfire, stock up from the tent chest, and set your Waystone in the plaza so every trail can lead you back here."

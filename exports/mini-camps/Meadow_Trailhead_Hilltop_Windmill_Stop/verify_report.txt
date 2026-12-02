@@ -79,7 +79,7 @@ block_position_data: 10 block entities {"Bed":4,"Chest":1,"Banner":1,"Sign":2,"F
   bed half @11,3,2: color 11
   bed half @11,3,3: color 11
   plaza center open to the sky all the way up: true
-  inside light levels: 8,9,10,11,12,13,14,15 (hostile mobs only spawn at block light 0 in Bedrock)
+  inside light levels: 8,9,10,11,12,13,14 (hostile mobs only spawn at block light 0 in Bedrock)
   perimeter is oak fence (1.5 high): mobs cannot jump it or stand on it
 detail checks:
   OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
@@ -93,9 +93,9 @@ detail checks:
   OK  series sign "EXPEDITION CAMP / #01B" (spruce): @12,3,18 spruce_standing_sign
   OK  blue-and-white banner over the entrance
   OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
-  OK  enclosed: flood fill from the plaza stays inside (177 cells reachable)
+  OK  enclosed: flood fill from the plaza stays inside (176 cells reachable)
   OK  entrance closes with a gate: fence_gate,fence_gate,fence_gate
-  OK  no dark spots: 290 walkable blocks (180 inside, 110 apron/roof/wall tops), lowest light 7 (inside 8); 0 at light 0
+  OK  no dark spots: 290 walkable blocks (179 inside, 111 apron/roof/wall tops), lowest light 7 (inside 8); 0 at light 0
   OK  4 lanterns on the windmill blade tips (landmark)
   OK  every farmland block in the veggie garden is within 4 of water
   OK  windmill door closed, 2 blocks high, in the south wall facing the gate path

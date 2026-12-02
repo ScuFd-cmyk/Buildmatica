@@ -1,0 +1,229 @@
+{
+  "name": "Riverside_Ferry_Stilt_Dock_Camp",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Riverside_Ferry_Stilt_Dock_Camp",
+  "number": "#02A",
+  "floorY": 2,
+  "plazaCenter": [
+    8,
+    17
+  ],
+  "gate": [
+    [
+      7,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      9,
+      1
+    ]
+  ],
+  "approach": [
+    [
+      7,
+      2
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      9,
+      3
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      9,
+      5
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      7,
+      13
+    ],
+    [
+      8,
+      13
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      7,
+      14
+    ],
+    [
+      8,
+      14
+    ],
+    [
+      9,
+      14
+    ]
+  ],
+  "roofBlocks": [
+    "spruce_stairs",
+    "spruce_planks",
+    "lantern",
+    "oak_log"
+  ],
+  "roofFromY": 6,
+  "wallNote": "railings and bank fence are oak fence (1.5 high): mobs cannot jump them; the boat slips and finger pier sit outside the railing",
+  "story": [
+    "The ferrymen who once rowed travellers across this lake left their landing to the expedition: a stilt dock with two boat slips, a fishing rail and a roofed deck to sleep under.",
+    "Follow the striped lighthouse lamp at the end of the pier; the Waystone waits right below it, with the water lapping on three sides."
+  ],
+  "extraChecks": [
+    {
+      "label": "two boat slips: open water, 2 wide, clear above, reached through fence gates in the fishing rail",
+      "expr": "[12,13,15,16].every(x => [13,16,19].every(z => N(x,1,z)==='water' && N(x,2,z)==='air' && N(x,3,z)==='air')) && N(13,3,12)==='fence_gate' && N(15,3,12)==='fence_gate'"
+    },
+    {
+      "label": "lighthouse lamp pole: white/blue banded, lantern 10 above the deck",
+      "expr": "N(8,12,20)==='lantern' && N(8,4,20)==='white_wool' && N(8,6,20)==='blue_wool' && N(8,11,20)==='oak_fence'"
+    },
+    {
+      "label": "covered deck roofed over both beds",
+      "expr": "[[1,10],[1,11],[4,10],[4,11]].every(([x,z]) => N(x,3,z)==='bed' && [4,5,6,7,8].some(y => N(x,y,z)!=='air'))"
+    },
+    {
+      "label": "deck stands on log stilts down to the lake bed",
+      "expr": "[[5,20],[11,20],[5,15],[11,15]].every(([x,z]) => N(x,1,z)==='oak_log' && N(x,0,z)==='dirt')"
+    },
+    {
+      "label": "plaza has railings on 3 sides (west, east, south)",
+      "expr": "[15,16,17,18,19].every(z => N(5,3,z)!=='air' && N(11,3,z)!=='air') && [5,6,7,8,9,10,11].every(x => N(x,3,20)!=='air')"
+    }
+  ],
+  "notes": [
+    "Tier 1: oak and spruce wood, cobblestone, white and blue wool. 17 x 21 footprint: the north 9 rows are the bank, the south 12 rows sit over the water.",
+    "Bank: 2-block cobblestone skirt (dirt core) under a grass floor at y 2, cobblestone bank face toward the water. Lake half: dirt bed at y 0, water at y 1, plank deck at y 2 on oak-log stilts that run down to the bed (they poke up through the deck as rail posts with lanterns).",
+    "Entrance: 3 oak fence gates in a log gate arch on the land side (x 7..9, z 1). The path runs straight south down the pier to the plaza; you see the plaza and the lighthouse behind it as soon as you step through the gate.",
+    "Waystone Plaza: 5x5 at x 6..10, z 15..19 at the end of the pier; spruce border, smooth stone centre, 4 fence-post corner lanterns; railings on the west, east and south sides; WAYSTONE / CAMP #02A sign on the border at (10,3,16).",
+    "Covered deck (west, x 0..5, z 9..13): spruce gable roof on log posts, 2 blue beds, chest, hay, 2 hanging lanterns.",
+    "Fishing corner (east, x 11..16, z 9..12): 2 spruce-stair seats facing the water, barrel, lantern post; two fence gates in its rail open onto the 2 boat slips (x 12..13 and 15..16) on either side of a finger pier with a lantern on its end.",
+    "Bank camp: campfire with 3 stair seats (north-west), cook corner with crafting table and furnace (north-east).",
+    "Landmark: lighthouse lamp pole at the south end of the plaza (8, 3..13, 20): cobblestone base, white/blue wool bands, lantern on top under a slab cap.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (8,5,0) facing the trail; spruce sign EXPEDITION CAMP / #02A at (11,3,0).",
+    "Placing it: line the bank edge (z 8/9) up with the real shoreline so the water layer (y 1) is level with the lake surface. Best on a shallow shore: the dirt bed at y 0 sits on the lake floor (in deeper water it forms a 1-block shelf under the dock). The structure's water blocks at its outer edges join the lake."
+  ],
+  "entrance": "north"
+}

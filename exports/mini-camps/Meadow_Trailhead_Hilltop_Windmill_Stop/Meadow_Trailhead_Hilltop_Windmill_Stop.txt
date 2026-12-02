@@ -71,9 +71,9 @@ CHECKS
   OK  series sign "EXPEDITION CAMP / #01B" (spruce): @12,3,18 spruce_standing_sign
   OK  blue-and-white banner over the entrance
   OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
-  OK  enclosed: flood fill from the plaza stays inside (177 cells reachable)
+  OK  enclosed: flood fill from the plaza stays inside (176 cells reachable)
   OK  entrance closes with a gate: fence_gate,fence_gate,fence_gate
-  OK  no dark spots: 290 walkable blocks (180 inside, 110 apron/roof/wall tops), lowest light 7 (inside 8); 0 at light 0
+  OK  no dark spots: 290 walkable blocks (179 inside, 111 apron/roof/wall tops), lowest light 7 (inside 8); 0 at light 0
   OK  4 lanterns on the windmill blade tips (landmark)
   OK  every farmland block in the veggie garden is within 4 of water
   OK  windmill door closed, 2 blocks high, in the south wall facing the gate path

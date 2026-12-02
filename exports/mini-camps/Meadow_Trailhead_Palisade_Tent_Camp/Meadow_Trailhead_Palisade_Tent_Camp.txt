@@ -58,6 +58,6 @@ CHECKS
   OK  series sign "EXPEDITION CAMP / #01A" (spruce): @13,3,20 spruce_standing_sign
   OK  blue-and-white banner over the entrance
   OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
-  OK  enclosed: flood fill from the plaza stays inside (226 cells reachable)
+  OK  enclosed: flood fill from the plaza stays inside (225 cells reachable)
   OK  entrance closes with a gate: fence_gate,fence_gate,fence_gate
-  OK  no dark spots: 342 walkable blocks (244 inside, 98 apron/roof/wall tops), lowest light 5 (inside 7); 0 at light 0
+  OK  no dark spots: 342 walkable blocks (243 inside, 99 apron/roof/wall tops), lowest light 5 (inside 7); 0 at light 0

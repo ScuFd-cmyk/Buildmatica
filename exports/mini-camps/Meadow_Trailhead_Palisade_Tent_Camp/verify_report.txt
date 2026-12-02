@@ -57,7 +57,7 @@ block_position_data: 11 block entities {"Chest":1,"Bed":4,"Sign":3,"Banner":1,"F
   bed half @15,3,4: color 11
   bed half @15,3,5: color 11
   plaza center open to the sky all the way up: true
-  inside light levels: 7,8,9,10,11,12,13,14,15 (hostile mobs only spawn at block light 0 in Bedrock)
+  inside light levels: 7,8,9,10,11,12,13,14 (hostile mobs only spawn at block light 0 in Bedrock)
   wall tops: palisade logs carry spruce fence stakes, so nothing can stand or spawn on them
 detail checks:
   OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
@@ -71,9 +71,9 @@ detail checks:
   OK  series sign "EXPEDITION CAMP / #01A" (spruce): @13,3,20 spruce_standing_sign
   OK  blue-and-white banner over the entrance
   OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
-  OK  enclosed: flood fill from the plaza stays inside (226 cells reachable)
+  OK  enclosed: flood fill from the plaza stays inside (225 cells reachable)
   OK  entrance closes with a gate: fence_gate,fence_gate,fence_gate
-  OK  no dark spots: 342 walkable blocks (244 inside, 98 apron/roof/wall tops), lowest light 5 (inside 7); 0 at light 0
+  OK  no dark spots: 342 walkable blocks (243 inside, 99 apron/roof/wall tops), lowest light 5 (inside 7); 0 at light 0
 materials (Survival, stacks of 64):
   dirt                                          514  = 8 stacks + 2
   grass_block                                   271  = 4 stacks + 15

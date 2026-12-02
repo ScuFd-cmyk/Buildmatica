@@ -1,0 +1,113 @@
+file: Riverside_Ferry_Stilt_Dock_Camp.mcstructure (46414 bytes)
+format_version: 1
+size: [17, 14, 21]  (footprint 17 x 21, height 14)
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 4998 (expected 4998), layer1 all -1: true
+entities: 0
+palette: 45 entries
+  [0] minecraft:mossy_cobblestone {}
+  [1] minecraft:cobblestone {}
+  [2] minecraft:dirt {}
+  [3] minecraft:oak_log {"pillar_axis":"y"}
+  [4] minecraft:water {"liquid_depth":0}
+  [5] minecraft:grass_block {}
+  [6] minecraft:oak_planks {}
+  [7] minecraft:air {}
+  [8] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [9] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [10] minecraft:lantern {"hanging":0}
+  [11] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [12] minecraft:spruce_planks {}
+  [13] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3}
+  [14] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [15] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [16] minecraft:bed {"direction":2,"head_piece_bit":1,"occupied_bit":0}
+  [17] minecraft:bed {"direction":2,"head_piece_bit":0,"occupied_bit":0}
+  [18] minecraft:chest {"minecraft:cardinal_direction":"north"}
+  [19] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [20] minecraft:lantern {"hanging":1}
+  [21] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"south"}
+  [22] minecraft:hay_block {"deprecated":0,"pillar_axis":"y"}
+  [23] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [24] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [25] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [26] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [27] minecraft:grass_path {}
+  [28] minecraft:smooth_stone {}
+  [29] minecraft:fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"north","open_bit":0}
+  [30] minecraft:oak_log {"pillar_axis":"x"}
+  [31] minecraft:white_wool {}
+  [32] minecraft:wall_banner {"facing_direction":2}
+  [33] minecraft:blue_wool {}
+  [34] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [35] minecraft:spruce_slab {"minecraft:vertical_half":"bottom"}
+  [36] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [37] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [38] minecraft:spruce_standing_sign {"ground_sign_direction":8}
+  [39] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [40] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [41] minecraft:crafting_table {}
+  [42] minecraft:furnace {"minecraft:cardinal_direction":"south"}
+  [43] minecraft:fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"south","open_bit":0}
+  [44] minecraft:barrel {"facing_direction":1,"open_bit":0}
+block_position_data: 10 block entities {"Bed":4,"Chest":1,"Banner":1,"Sign":2,"Furnace":1,"Barrel":1}, all matched to their blocks: yes
+  sign @10,3,16: "WAYSTONE\nCAMP #02A"
+  sign @11,3,0: "EXPEDITION CAMP\n#02A"
+  banner @8,5,0: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  bed half @1,3,10: color 11
+  bed half @1,3,11: color 11
+  bed half @4,3,10: color 11
+  bed half @4,3,11: color 11
+  plaza center open to the sky all the way up: true
+  inside light levels: 8,9,10,11,12,13,14 (hostile mobs only spawn at block light 0 in Bedrock)
+  railings and bank fence are oak fence (1.5 high): mobs cannot jump them; the boat slips and finger pier sit outside the railing
+detail checks:
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 14 is under 16, footprint 17x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x7..9, z16..18) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @10,3,16 "WAYSTONE / CAMP #02A"
+  OK  straight, level, open walk from the gate to the plaza (39 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #02A" (spruce): @11,3,0 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (185 cells reachable)
+  OK  entrance closes with a gate: fence_gate,fence_gate,fence_gate
+  OK  no dark spots: 246 walkable blocks (198 inside, 48 apron/roof/wall tops), lowest light 8 (inside 8); 0 at light 0
+  OK  two boat slips: open water, 2 wide, clear above, reached through fence gates in the fishing rail
+  OK  lighthouse lamp pole: white/blue banded, lantern 10 above the deck
+  OK  covered deck roofed over both beds
+  OK  deck stands on log stilts down to the lake bed
+  OK  plaza has railings on 3 sides (west, east, south)
+materials (Survival, stacks of 64):
+  dirt                                          373  = 5 stacks + 53
+  water                                         190  = 2 stacks + 62
+  cobblestone                                   123  = 1 stack + 59
+  grass_block                                   113  = 1 stack + 49
+  oak_planks                                     80  = 1 stack + 16
+  oak_log                                        59  = 0 stacks + 59
+  oak_fence                                      56  = 0 stacks + 56
+  spruce_planks                                  47  = 0 stacks + 47
+  spruce_stairs                                  29  = 0 stacks + 29
+  lantern                                        28  = 0 stacks + 28
+  dirt_path (shovel on grass)                    27  = 0 stacks + 27
+  mossy_cobblestone                              24  = 0 stacks + 24
+  smooth_stone                                    9  = 0 stacks + 9
+  oak_fence_gate                                  5  = 0 stacks + 5
+  white_wool                                      4  = 0 stacks + 4
+  hay_block                                       3  = 0 stacks + 3
+  blue_wool                                       3  = 0 stacks + 3
+  bed (blue)                                      2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  chest                                           1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  spruce_slab                                     1  = 0 stacks + 1
+  spruce_fence                                    1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  barrel                                          1  = 0 stacks + 1
+  total: 1185 blocks
