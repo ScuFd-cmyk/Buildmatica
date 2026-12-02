@@ -47,7 +47,7 @@ class Structure {
   // resolve wall / fence / pane / bars connections for placeholders {name, pending:true}
   resolveConnections(solid) {
     const DIRS = [['north', 0, -1], ['south', 0, 1], ['west', -1, 0], ['east', 1, 0]];
-    const CONNECTS = { cobblestone_wall: ['cobblestone_wall'], spruce_fence: ['spruce_fence'], glass_pane: ['glass_pane', 'iron_bars'], iron_bars: ['glass_pane', 'iron_bars'] };
+    const CONNECTS = { cobblestone_wall: ['cobblestone_wall'], spruce_fence: ['spruce_fence', 'oak_fence'], oak_fence: ['oak_fence', 'spruce_fence'], glass_pane: ['glass_pane', 'iron_bars'], iron_bars: ['glass_pane', 'iron_bars'] };
     for (let x = 0; x < this.SX; x++) for (let y = 0; y < this.SY; y++) for (let z = 0; z < this.SZ; z++) {
       const b = this.get(x, y, z);
       if (!b || !b.pending) continue;
@@ -96,7 +96,7 @@ class Structure {
         if (e.id === 'Chest' || e.id === 'Barrel') d.Findable = T.byte(0);
         if (e.pairx !== undefined) { d.pairx = T.int(e.pairx); d.pairz = T.int(e.pairz); d.pairlead = T.byte(e.pairlead); }
         if (e.id === 'Hopper') d.TransferCooldown = T.int(0);
-        if (e.id === 'Furnace' || e.id === 'BlastFurnace') {
+        if (e.id === 'Furnace' || e.id === 'BlastFurnace' || e.id === 'Smoker') {
           d.BurnTime = T.short(0); d.CookTime = T.short(0); d.BurnDuration = T.short(0); d.StoredXPInt = T.int(0);
         }
       }

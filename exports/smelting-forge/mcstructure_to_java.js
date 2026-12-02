@@ -12,6 +12,18 @@ function j(p){const n=p.name.replace('minecraft:',''),s=p.states;
  case 'lantern':return `lantern[hanging=${!!s.hanging}]`;
  case 'barrel':return `barrel[facing=${F[s.facing_direction]}]`;
  case 'chest':return `chest[facing=${s['minecraft:cardinal_direction']}]`;
+ case 'stonecutter_block':return `stonecutter[facing=${s['minecraft:cardinal_direction']}]`;
+ case 'anvil':return `anvil[facing=${s['minecraft:cardinal_direction']}]`;
+ case 'grindstone':return `grindstone[face=floor,facing=${['south','west','north','east'][s.direction]}]`;
+ case 'loom':return `loom[facing=${['south','west','north','east'][s.direction]}]`;
+ case 'wooden_pressure_plate':return 'oak_pressure_plate';
+ case 'cauldron':return s.fill_level>0&&s.cauldron_liquid==='water'?`water_cauldron[level=${Math.ceil(s.fill_level/2)}]`:'cauldron';
+ case 'cake':return `cake[bites=${s.bite_counter}]`;
+ case 'oak_leaves':return `oak_leaves[persistent=${!!s.persistent_bit}]`;
+ case 'water':return `water[level=${s.liquid_depth}]`;
+ case 'spruce_stairs':return `spruce_stairs[facing=${W[s.weirdo_direction]},half=${s.upside_down_bit?'top':'bottom'}]`;
+ case 'oak_slab':return `oak_slab[type=${s['minecraft:vertical_half']}]`;
+ case 'smoker':
  case 'furnace':case 'blast_furnace':return `${n}[facing=${s['minecraft:cardinal_direction']}]`;
  case 'hopper':return `hopper[facing=${F[s.facing_direction]}]`;
  case 'campfire':return `campfire[lit=${!s.extinguished},facing=${s['minecraft:cardinal_direction']}]`;

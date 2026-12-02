@@ -1,0 +1,121 @@
+format_version: 1
+size: [31, 14, 31]
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 13454 (expected 13454), layer1 all -1: true
+palette: 65 entries
+  [0] minecraft:mossy_cobblestone {} v18168865
+  [1] minecraft:mossy_stone_bricks {} v18168865
+  [2] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [3] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":0} v18168865
+  [4] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [5] minecraft:air {} v18168865
+  [6] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":0} v18168865
+  [7] minecraft:grass_block {} v18168865
+  [8] minecraft:cobblestone {} v18168865
+  [9] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1} v18168865
+  [10] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2} v18168865
+  [11] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3} v18168865
+  [12] minecraft:spruce_slab {"minecraft:vertical_half":"bottom"} v18168865
+  [13] minecraft:oak_log {"pillar_axis":"y"} v18168865
+  [14] minecraft:oak_planks {} v18168865
+  [15] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0} v18168865
+  [16] minecraft:glass_pane {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0} v18168865
+  [17] minecraft:oak_slab {"minecraft:vertical_half":"bottom"} v18168865
+  [18] minecraft:spruce_planks {} v18168865
+  [19] minecraft:water {"liquid_depth":0} v18168865
+  [20] minecraft:fletching_table {} v18168865
+  [21] minecraft:barrel {"facing_direction":5,"open_bit":0} v18168865
+  [22] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"south"} v18168865
+  [23] minecraft:crafting_table {} v18168865
+  [24] minecraft:glass_pane {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1} v18168865
+  [25] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0} v18168865
+  [26] minecraft:lantern {"hanging":1} v18168865
+  [27] minecraft:iron_chain {"pillar_axis":"y"} v18168865
+  [28] minecraft:stonecutter_block {"minecraft:cardinal_direction":"south"} v18168865
+  [29] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0} v18168865
+  [30] minecraft:wooden_pressure_plate {"redstone_signal":0} v18168865
+  [31] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0} v18168865
+  [32] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0} v18168865
+  [33] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1} v18168865
+  [34] minecraft:gravel {} v18168865
+  [35] minecraft:smithing_table {} v18168865
+  [36] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1} v18168865
+  [37] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":1} v18168865
+  [38] minecraft:oak_log {"pillar_axis":"x"} v18168865
+  [39] minecraft:grindstone {"attachment":"standing","direction":0} v18168865
+  [40] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0} v18168865
+  [41] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [42] minecraft:lantern {"hanging":0} v18168865
+  [43] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1} v18168865
+  [44] minecraft:oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":1} v18168865
+  [45] minecraft:anvil {"minecraft:cardinal_direction":"south"} v18168865
+  [46] minecraft:stone_bricks {} v18168865
+  [47] minecraft:loom {"direction":0} v18168865
+  [48] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [49] minecraft:oak_log {"pillar_axis":"z"} v18168865
+  [50] minecraft:cartography_table {} v18168865
+  [51] minecraft:oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1} v18168865
+  [52] minecraft:barrel {"facing_direction":4,"open_bit":0} v18168865
+  [53] minecraft:smoker {"minecraft:cardinal_direction":"south"} v18168865
+  [54] minecraft:smooth_stone {} v18168865
+  [55] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1} v18168865
+  [56] minecraft:cake {"bite_counter":0} v18168865
+  [57] minecraft:spruce_log {"pillar_axis":"x"} v18168865
+  [58] minecraft:barrel {"facing_direction":3,"open_bit":0} v18168865
+  [59] minecraft:oak_leaves {"persistent_bit":1,"update_bit":0} v18168865
+  [60] minecraft:cauldron {"cauldron_liquid":"water","fill_level":6} v18168865
+  [61] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [62] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [63] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [64] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+block_position_data: 30 block entities {"Barrel":27,"Smoker":3}
+  every barrel/smoker has its entity: yes
+detail checks:
+  OK  well water source at (5,0,20), air above at y1
+  OK  cauldron (25,1,19) full of water
+  OK  cake on counter (22,2,22), lantern (20,2,22)
+  OK  campfires lit at (19,1,24) (21,1,24) (5,1,25)
+  OK  leaves all persistent
+  OK  workshop doorway x11..13 open y1..3, lintel y4
+  OK  north wall job blocks crafting_table@6 crafting_table@7 stonecutter_block@9 smithing_table@11 grindstone@13 anvil@15 loom@17 cartography_table@18
+  OK  fletching table (5,1,7)
+top-down plan vs CraftingCookingMap.ps1: 961/961 squares match
+materials (Survival, stacks of 64):
+  spruce_stairs            370  = 5 stacks + 50
+  oak_planks               312  = 4 stacks + 56
+  grass_block              299  = 4 stacks + 43
+  cobblestone              178  = 2 stacks + 50
+  oak_log                  157  = 2 stacks + 29
+  mossy_stone_bricks       146  = 2 stacks + 18
+  spruce_planks            120  = 1 stack + 56
+  cobblestone_wall         114  = 1 stack + 50
+  gravel                   102  = 1 stack + 38
+  stone_bricks              99  = 1 stack + 35
+  mossy_cobblestone         74  = 1 stack + 10
+  oak_leaves                54  = 0 stacks + 54
+  spruce_slab               51  = 0 stacks + 51
+  oak_fence                 30  = 0 stacks + 30
+  barrel                    27  = 0 stacks + 27
+  glass_pane                26  = 0 stacks + 26
+  spruce_log                15  = 0 stacks + 15
+  iron_chain                14  = 0 stacks + 14
+  wooden_pressure_plate     14  = 0 stacks + 14
+  lantern                   10  = 0 stacks + 10
+  spruce_fence              10  = 0 stacks + 10
+  oak_slab                   9  = 0 stacks + 9
+  smooth_stone               4  = 0 stacks + 4
+  campfire                   3  = 0 stacks + 3
+  smoker                     3  = 0 stacks + 3
+  crafting_table             2  = 0 stacks + 2
+  water                      1  = 0 stacks + 1
+  fletching_table            1  = 0 stacks + 1
+  stonecutter_block          1  = 0 stacks + 1
+  smithing_table             1  = 0 stacks + 1
+  grindstone                 1  = 0 stacks + 1
+  anvil                      1  = 0 stacks + 1
+  loom                       1  = 0 stacks + 1
+  cartography_table          1  = 0 stacks + 1
+  cake                       1  = 0 stacks + 1
+  cauldron                   1  = 0 stacks + 1
+  total blocks: 2253
