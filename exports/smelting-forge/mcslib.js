@@ -47,7 +47,7 @@ class Structure {
   // resolve wall / fence / pane / bars connections for placeholders {name, pending:true}
   resolveConnections(solid) {
     const DIRS = [['north', 0, -1], ['south', 0, 1], ['west', -1, 0], ['east', 1, 0]];
-    const CONNECTS = { cobblestone_wall: ['cobblestone_wall'], spruce_fence: ['spruce_fence', 'oak_fence'], oak_fence: ['oak_fence', 'spruce_fence'], glass_pane: ['glass_pane', 'iron_bars'], iron_bars: ['glass_pane', 'iron_bars'] };
+    const CONNECTS = { cobblestone_wall: ['cobblestone_wall'], spruce_fence: ['spruce_fence', 'oak_fence', 'fence_gate'], oak_fence: ['oak_fence', 'spruce_fence', 'fence_gate'], glass_pane: ['glass_pane', 'iron_bars', 'purple_stained_glass_pane'], iron_bars: ['glass_pane', 'iron_bars', 'purple_stained_glass_pane'], purple_stained_glass_pane: ['glass_pane', 'iron_bars', 'purple_stained_glass_pane'] };
     for (let x = 0; x < this.SX; x++) for (let y = 0; y < this.SY; y++) for (let z = 0; z < this.SZ; z++) {
       const b = this.get(x, y, z);
       if (!b || !b.pending) continue;
@@ -69,6 +69,42 @@ class Structure {
         this.grid[this.idx(x, y, z)] = blk(b.name, s);
       }
     }
+  }
+  // Stair corner shapes, same rule as the game (StairBlock.getStairsShape): look at the stair behind
+  // (on the tall side) for outer corners, then in front for inner corners. weirdo_direction = side of the tall back.
+  resolveStairCorners() {
+    const W2D = ['east', 'west', 'south', 'north'];
+    const V = { east: [1, 0], west: [-1, 0], south: [0, 1], north: [0, -1] };
+    const CW = { north: 'east', east: 'south', south: 'west', west: 'north' };
+    const CCW = { north: 'west', west: 'south', south: 'east', east: 'north' };
+    const OPP = { north: 'south', south: 'north', east: 'west', west: 'east' };
+    const axis = d => (d === 'east' || d === 'west') ? 'x' : 'z';
+    const isSt = b => b && b.name.endsWith('_stairs');
+    const fac = b => W2D[b.states.weirdo_direction.value];
+    const half = b => b.states.upside_down_bit.value;
+    const at = (x, y, z, d) => this.get(x + V[d][0], y, z + V[d][1]);
+    const canTake = (b, x, y, z, d) => { const n = at(x, y, z, d); return !(isSt(n) && fac(n) === fac(b) && half(n) === half(b)); };
+    const shapes = [];
+    for (let x = 0; x < this.SX; x++) for (let y = 0; y < this.SY; y++) for (let z = 0; z < this.SZ; z++) {
+      const b = this.get(x, y, z); if (!isSt(b)) continue;
+      const f = fac(b); let shape = 'none';
+      const back = at(x, y, z, f);
+      if (isSt(back) && half(back) === half(b) && axis(fac(back)) !== axis(f) && canTake(b, x, y, z, OPP[fac(back)])) {
+        shape = fac(back) === CCW[f] ? 'outer_left' : 'outer_right';
+      } else {
+        const front = at(x, y, z, OPP[f]);
+        if (isSt(front) && half(front) === half(b) && axis(fac(front)) !== axis(f) && canTake(b, x, y, z, fac(front))) {
+          shape = fac(front) === CCW[f] ? 'inner_left' : 'inner_right';
+        }
+      }
+      if (shape !== 'none') shapes.push([x, y, z, b, shape]);
+    }
+    for (const [x, y, z, b, shape] of shapes) {
+      const s = Object.fromEntries(Object.entries(b.states).map(([k, v]) => [k, v.value]));
+      s['minecraft:corner'] = shape;
+      this.grid[this.idx(x, y, z)] = blk(b.name, s);
+    }
+    return shapes.length;
   }
   write(file) {
     const palette = [], palIndex = new Map();
@@ -100,6 +136,7 @@ class Structure {
           d.BurnTime = T.short(0); d.CookTime = T.short(0); d.BurnDuration = T.short(0); d.StoredXPInt = T.int(0);
         }
       }
+      if (e.nbt) Object.assign(d, e.nbt);
       if (e.kind === 'sign') { d.FrontText = T.comp(textBlock(e.text)); d.BackText = T.comp(textBlock('')); d.IsWaxed = T.byte(0); }
       posData[String(i)] = T.comp({ block_entity_data: T.comp(d) });
     }
