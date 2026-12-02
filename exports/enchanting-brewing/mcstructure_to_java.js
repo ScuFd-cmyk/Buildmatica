@@ -35,6 +35,11 @@ function j(p){const n=p.name.replace('minecraft:',''),s=p.states;
  case 'lectern':return `lectern[facing=${s['minecraft:cardinal_direction']}]`;
  case 'lightning_rod':return `lightning_rod[facing=${F[s.facing_direction]}]`;
  case 'melon_block':return 'melon';
+ case 'farmland':return `farmland[moisture=${s.moisturized_amount}]`;
+ case 'wheat':return `wheat[age=${s.growth}]`;
+ case 'grass_path':return 'dirt_path';
+ case 'carved_pumpkin':return `carved_pumpkin[facing=${s['minecraft:cardinal_direction']}]`;
+ case 'composter':return `composter[level=${s.composter_fill_level}]`;
  default:return n;}}
 const bpd=r.structure.palette.default.block_position_data, beAt={};
 for(const k in bpd){const d=bpd[k].block_entity_data; beAt[`${d.x},${d.y},${d.z}`]=d;}
