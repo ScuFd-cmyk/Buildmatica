@@ -42,6 +42,7 @@ function j(p){const n=p.name.replace('minecraft:',''),s=p.states;
  case 'composter':return `composter[level=${s.composter_fill_level}]`;
  case 'carrots':case 'potatoes':return `${n}[age=${s.growth}]`;
  case 'beetroot':return `beetroots[age=${Math.min(3, Math.floor(s.growth / 2))}]`;
+ case 'spruce_fence_gate':return `spruce_fence_gate[facing=${s['minecraft:cardinal_direction']},in_wall=${!!s.in_wall_bit},open=${!!s.open_bit}]`;
  default:return n;}}
 const bpd=r.structure.palette.default.block_position_data, beAt={};
 for(const k in bpd){const d=bpd[k].block_entity_data; beAt[`${d.x},${d.y},${d.z}`]=d;}
