@@ -1,0 +1,79 @@
+format_version: 1
+size: [31, 20, 31]
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 19220 (expected 19220), layer1 all -1: true
+palette: 42 entries
+  [0] minecraft:mossy_cobblestone {} v18168865
+  [1] minecraft:mossy_stone_bricks {} v18168865
+  [2] minecraft:gravel {} v18168865
+  [3] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [4] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":0} v18168865
+  [5] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [6] minecraft:air {} v18168865
+  [7] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [8] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [9] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":0} v18168865
+  [10] minecraft:stone_bricks {} v18168865
+  [11] minecraft:cobblestone {} v18168865
+  [12] minecraft:dark_oak_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0} v18168865
+  [13] minecraft:spruce_log {"pillar_axis":"y"} v18168865
+  [14] minecraft:oak_log {"pillar_axis":"x"} v18168865
+  [15] minecraft:spruce_log {"pillar_axis":"x"} v18168865
+  [16] minecraft:spruce_planks {} v18168865
+  [17] minecraft:glass_pane {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0} v18168865
+  [18] minecraft:grass_block {} v18168865
+  [19] minecraft:barrel {"facing_direction":3,"open_bit":0} v18168865
+  [20] minecraft:chest {"minecraft:cardinal_direction":"east"} v18168865
+  [21] minecraft:barrel {"facing_direction":2,"open_bit":0} v18168865
+  [22] minecraft:cornflower {} v18168865
+  [23] minecraft:poppy {} v18168865
+  [24] minecraft:dandelion {} v18168865
+  [25] minecraft:glass_pane {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1} v18168865
+  [26] minecraft:chest {"minecraft:cardinal_direction":"west"} v18168865
+  [27] minecraft:standing_sign {"ground_sign_direction":0} v18168865
+  [28] minecraft:spruce_slab {"minecraft:vertical_half":"bottom"} v18168865
+  [29] minecraft:glass_pane {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1} v18168865
+  [30] minecraft:dark_oak_slab {"minecraft:vertical_half":"bottom"} v18168865
+  [31] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0} v18168865
+  [32] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [33] minecraft:lantern {"hanging":0} v18168865
+  [34] minecraft:lantern {"hanging":1} v18168865
+  [35] minecraft:iron_chain {"pillar_axis":"y"} v18168865
+  [36] minecraft:dark_oak_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1} v18168865
+  [37] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [38] minecraft:hay_block {"deprecated":0,"pillar_axis":"y"} v18168865
+  [39] minecraft:barrel {"facing_direction":1,"open_bit":0} v18168865
+  [40] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [41] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+block_position_data: 280 block entities
+  by id: {"Barrel":64,"Chest":208,"Sign":8}
+  chest pairs consistent: yes
+  signs west->east: (8,1,18) "Wood", (9,1,18) "Stone", (12,1,18) "Ores", (13,1,18) "Food", (17,1,18) "Mob Drops", (18,1,18) "Tools", (21,1,18) "Building", (22,1,18) "Misc"
+top-down plan vs StorageMap.ps1: 961/961 squares match
+materials (Survival, stacks of 64):
+  spruce_planks          924  = 14 stacks + 28
+  dark_oak_stairs        504  = 7 stacks + 56
+  stone_bricks           257  = 4 stacks + 1
+  chest                  208  = 3 stacks + 16
+  mossy_stone_bricks     142  = 2 stacks + 14
+  spruce_log             126  = 1 stack + 62
+  cobblestone_wall       111  = 1 stack + 47
+  gravel                  96  = 1 stack + 32
+  cobblestone             89  = 1 stack + 25
+  spruce_slab             80  = 1 stack + 16
+  mossy_cobblestone       72  = 1 stack + 8
+  barrel                  64  = 1 stack + 0
+  iron_chain              40  = 0 stacks + 40
+  dark_oak_slab           35  = 0 stacks + 35
+  glass_pane              34  = 0 stacks + 34
+  hay_block               32  = 0 stacks + 32
+  oak_log                 24  = 0 stacks + 24
+  grass_block             10  = 0 stacks + 10
+  lantern                  9  = 0 stacks + 9
+  standing_sign            8  = 0 stacks + 8
+  spruce_fence             8  = 0 stacks + 8
+  poppy                    4  = 0 stacks + 4
+  cornflower               3  = 0 stacks + 3
+  dandelion                3  = 0 stacks + 3
+  total blocks: 2883
