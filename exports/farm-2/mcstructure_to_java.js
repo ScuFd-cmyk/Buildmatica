@@ -6,7 +6,7 @@ const W={0:'east',1:'west',2:'south',3:'north'}, F={0:'down',1:'up',2:'north',3:
 function j(p){const n=p.name.replace('minecraft:',''),s=p.states;
  switch(n){case 'air':return null;
  case 'dark_oak_stairs':return `dark_oak_stairs[facing=${W[s.weirdo_direction]},half=${s.upside_down_bit?'top':'bottom'}]`;
- case 'dark_oak_slab':case 'spruce_slab':return `${n}[type=${s['minecraft:vertical_half']}]`;
+ case 'dark_oak_slab':case 'spruce_slab':case 'stone_brick_slab':return `${n}[type=${s['minecraft:vertical_half']}]`;
  case 'spruce_log':case 'oak_log':case 'dark_oak_log':case 'hay_block':return `${n}[axis=${s.pillar_axis}]`;
  case 'iron_chain':return `chain[axis=${s.pillar_axis}]`;
  case 'lantern':return `lantern[hanging=${!!s.hanging}]`;
@@ -43,6 +43,8 @@ function j(p){const n=p.name.replace('minecraft:',''),s=p.states;
  case 'carrots':case 'potatoes':return `${n}[age=${s.growth}]`;
  case 'beetroot':return `beetroots[age=${Math.min(3, Math.floor(s.growth / 2))}]`;
  case 'spruce_fence_gate':return `spruce_fence_gate[facing=${s['minecraft:cardinal_direction']},in_wall=${!!s.in_wall_bit},open=${!!s.open_bit}]`;
+ case 'stone_brick_stairs':return `stone_brick_stairs[facing=${W[s.weirdo_direction]},half=${s.upside_down_bit?'top':'bottom'}]`;
+ case 'wall_sign':return `oak_wall_sign[facing=${F[s.facing_direction]}]`;
  default:return n;}}
 const bpd=r.structure.palette.default.block_position_data, beAt={};
 for(const k in bpd){const d=bpd[k].block_entity_data; beAt[`${d.x},${d.y},${d.z}`]=d;}

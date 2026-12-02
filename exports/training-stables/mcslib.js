@@ -47,7 +47,7 @@ class Structure {
   // resolve wall / fence / pane / bars connections for placeholders {name, pending:true}
   resolveConnections(solid) {
     const DIRS = [['north', 0, -1], ['south', 0, 1], ['west', -1, 0], ['east', 1, 0]];
-    const CONNECTS = { cobblestone_wall: ['cobblestone_wall'], spruce_fence: ['spruce_fence', 'oak_fence', 'fence_gate', 'spruce_fence_gate'], oak_fence: ['oak_fence', 'spruce_fence', 'fence_gate', 'spruce_fence_gate'], glass_pane: ['glass_pane', 'iron_bars', 'purple_stained_glass_pane'], iron_bars: ['glass_pane', 'iron_bars', 'purple_stained_glass_pane'], purple_stained_glass_pane: ['glass_pane', 'iron_bars', 'purple_stained_glass_pane'] };
+    const CONNECTS = { cobblestone_wall: ['cobblestone_wall', 'stone_brick_wall'], stone_brick_wall: ['cobblestone_wall', 'stone_brick_wall'], spruce_fence: ['spruce_fence', 'oak_fence', 'fence_gate', 'spruce_fence_gate'], oak_fence: ['oak_fence', 'spruce_fence', 'fence_gate', 'spruce_fence_gate'], glass_pane: ['glass_pane', 'iron_bars', 'purple_stained_glass_pane'], iron_bars: ['glass_pane', 'iron_bars', 'purple_stained_glass_pane'], purple_stained_glass_pane: ['glass_pane', 'iron_bars', 'purple_stained_glass_pane'] };
     for (let x = 0; x < this.SX; x++) for (let y = 0; y < this.SY; y++) for (let z = 0; z < this.SZ; z++) {
       const b = this.get(x, y, z);
       if (!b || !b.pending) continue;
@@ -56,13 +56,13 @@ class Structure {
         const n = this.get(x + dx, y, z + dz); const nn = n && (n.pending ? n.name : n.name);
         conn[d] = !!nn && (CONNECTS[b.name].includes(nn) || solid.has(nn));
       }
-      if (b.name === 'cobblestone_wall') {
+      if (b.name.endsWith('_wall')) {
         const above = this.get(x, y + 1, z); const hasAbove = above && above.name !== 'air';
         const straight = (conn.north && conn.south && !conn.east && !conn.west) || (conn.east && conn.west && !conn.north && !conn.south);
         const s = {};
         for (const [d] of DIRS) s['wall_connection_type_' + d] = conn[d] ? (hasAbove ? 'tall' : 'short') : 'none';
         s.wall_post_bit = (straight && !hasAbove) ? 0 : 1;
-        this.grid[this.idx(x, y, z)] = blk('cobblestone_wall', s);
+        this.grid[this.idx(x, y, z)] = blk(b.name, s);
       } else {
         const s = {};
         for (const [d] of DIRS) s['minecraft:connection_' + d] = conn[d] ? 1 : 0;

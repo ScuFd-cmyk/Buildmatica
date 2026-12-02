@@ -1,0 +1,82 @@
+format_version: 1
+size: [31, 11, 31]
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 10571 (expected 10571), layer1 all -1: true
+palette: 30 entries
+  [0] minecraft:mossy_cobblestone {} v18168865
+  [1] minecraft:mossy_stone_bricks {} v18168865
+  [2] minecraft:gravel {} v18168865
+  [3] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [4] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":0} v18168865
+  [5] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [6] minecraft:air {} v18168865
+  [7] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [8] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [9] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":0} v18168865
+  [10] minecraft:stone_bricks {} v18168865
+  [11] minecraft:cracked_stone_bricks {} v18168865
+  [12] minecraft:stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [13] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"south"} v18168865
+  [14] minecraft:lantern {"hanging":0} v18168865
+  [15] minecraft:chiseled_stone_bricks {} v18168865
+  [16] minecraft:stone_brick_slab {"minecraft:vertical_half":"top"} v18168865
+  [17] minecraft:polished_andesite {} v18168865
+  [18] minecraft:stone_brick_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2} v18168865
+  [19] minecraft:wall_sign {"facing_direction":3} v18168865
+  [20] minecraft:iron_bars {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1} v18168865
+  [21] minecraft:lantern {"hanging":1} v18168865
+  [22] minecraft:iron_chain {"pillar_axis":"y"} v18168865
+  [23] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [24] minecraft:obsidian {} v18168865
+  [25] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1} v18168865
+  [26] minecraft:barrel {"facing_direction":4,"open_bit":0} v18168865
+  [27] minecraft:iron_bars {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0} v18168865
+  [28] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+  [29] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1} v18168865
+block_position_data: 9 block entities ["Sign@11,3,9","Barrel@21,1,10","Barrel@21,1,11","Barrel@21,1,12","Barrel@21,1,13","Barrel@21,2,10","Barrel@21,2,11","Barrel@21,2,12","Barrel@21,2,13"]
+  every barrel and the sign has its entity: yes
+entities: 0
+  sign @11,3,9 text: "Nether tips\nWear gold armor\nBring food + blocks\nFire resistance"
+detail checks:
+  OK  obsidian frame complete: 16/16 frame positions are obsidian (16 obsidian in the whole file)
+  OK  3 x 3 opening (x14..16, y2..4, z18) all air: air,air,air,air,air,air,air,air,air
+  OK  no portal blocks anywhere in the palette
+  OK  chiseled stone brick columns (12,18) (18,18) y1..5
+  OK  portal approach: north walkway x14..16, z9..17 is clear air at y1..4
+  OK  nothing burnable within 3 blocks of the portal frame (barrels at x21 z10..13, sign at (11,3,9))
+  OK  archways north (z8, x14..16) and west (x8, z14..16) open y1..4, chiseled lintel y5
+  OK  roof: top stone brick slabs at y7 over x8..22, z8..22 (except the 4 corner pillars)
+  OK  battlements: 24 stone brick wall blocks on every other roof-edge block at y8
+  OK  corner pillars y1..9 with a lantern on top at y10
+  OK  4 ceiling lanterns hang on chains (chain y6, lantern y5)
+  OK  benches (10,21) (11,21) (19,21) (20,21): back to the south wall (weirdo_direction 2), seat faces north
+  OK  braziers: lit campfire on a 2-high stone brick pillar at the 4 corners
+  OK  wall sign (11,3,9) faces south (facing_direction 3), on the north wall
+top-down plan vs NetherPortalMap.ps1: 961/961 squares match
+materials (Survival, stacks of 64):
+  stone_bricks             922  = 14 stacks + 26
+  stone_brick_slab         221  = 3 stacks + 29
+  mossy_stone_bricks       146  = 2 stacks + 18
+  cobblestone_wall         114  = 1 stack + 50
+  mossy_cobblestone         74  = 1 stack + 10
+  gravel                    48  = 0 stacks + 48
+  cracked_stone_bricks      47  = 0 stacks + 47
+  polished_andesite         42  = 0 stacks + 42
+  stone_brick_wall          32  = 0 stacks + 32
+  chiseled_stone_bricks     16  = 0 stacks + 16
+  obsidian                  16  = 0 stacks + 16
+  lantern                   12  = 0 stacks + 12
+  iron_bars                  8  = 0 stacks + 8
+  barrel                     8  = 0 stacks + 8
+  campfire                   4  = 0 stacks + 4
+  stone_brick_stairs         4  = 0 stacks + 4
+  iron_chain                 4  = 0 stacks + 4
+  wall_sign                  1  = 0 stacks + 1
+  total blocks: 1719
+notes:
+  the oak wall sign is minecraft:wall_sign in Bedrock (there is no minecraft:oak_wall_sign); facing_direction 3 = faces south
+  no portal blocks: the 3 x 3 opening is air, light it in game with flint and steel
+  the only burnable blocks (8 barrels, 1 sign) are 8+ blocks from the frame, so lighting the portal cannot set them on fire
+  benches: back against the south wall (weirdo_direction 2), so you sit facing north toward the portal
+  the roof is top-half slabs at y7 as briefed: the ceiling is flush, but from outside there is a half-block shadow line between the wall top (y6) and the slab
