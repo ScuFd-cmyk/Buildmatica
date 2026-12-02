@@ -1,0 +1,70 @@
+EXPEDITION MINI CAMP #01C: Meadow_Trailhead_Covered_Wagon_Circle
+
+STORY HOOK
+Where the trail leaves the meadow, the expedition's three supply wagons pull into a tight circle every night, wheels locked and canvas pulled down against the wind.
+Look for the blue-and-white banners on the flagpole: inside the ring there's a warm bunk in two of the wagons, a crackling campfire and a Waystone waiting in the middle.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 10) from the structure origin, i.e. standing on the floor block (10, 2, 10),
+          in the middle of the 3x3 air square x 9..11, z 9..11. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 1: oak and spruce wood, cobblestone, white and blue wool. Round 21 x 21 footprint (corners left empty) with the fence 1 block in from the edge and a 1-block grass apron outside it.
+- Entrance: 3 oak fence gates in a log gate arch (x 9..11, z 19); dirt path runs straight north into the plaza, so the Waystone is the first thing you see.
+- Waystone Plaza: 5x5 at x 8..12, z 8..12 in the middle of the wagon circle; cobblestone/mossy border, 4 fence-post corner lanterns, smooth stone centre; WAYSTONE / CAMP #01C sign at (12,3,13).
+- Wagons: west (x 3..5, z 7..11) and east (x 15..17, z 7..11) each carry a blue bed under the canopy; the north supply wagon (x 8..12, z 3..5) carries a chest and a barrel. Plank beds at y 3, white wool canopies with a blue band, spruce-log wheels (end grain out), lanterns on the driver's posts, a stair step up onto each front deck.
+- Landmark: stripped-spruce flagpole at (15, 3..13, 4) with a lantern on top, a real expedition banner on its north and south faces and a blue-over-white wool flag.
+- Campfire circle (south-west) with 4 spruce-stair seats; cook corner (south-east): crafting table, furnace, lantern on a log.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #01C at (13,3,20).
+- Safety: oak fence all the way round, 9 lanterns on fence posts plus gate, plaza, wagon and flagpole lanterns; every walkable block is lit (see the light map).
+- Placing it: set the grass floor (y 2) level with flat meadow ground; the 2-block cobblestone skirt (dirt core) fills dips. The empty corners of the 21x21 box clear terrain when pasted.
+
+SURVIVAL MATERIALS (stacks of 64)
+  dirt                                          514  = 8 stacks + 2
+  grass_block                                   321  = 5 stacks + 1
+  cobblestone                                   183  = 2 stacks + 55
+  oak_fence                                      55  = 0 stacks + 55
+  oak_planks                                     51  = 0 stacks + 51
+  mossy_cobblestone                              50  = 0 stacks + 50
+  white_wool                                     47  = 0 stacks + 47
+  dirt_path (shovel on grass)                    24  = 0 stacks + 24
+  lantern                                        23  = 0 stacks + 23
+  spruce_log                                     12  = 0 stacks + 12
+  stripped_spruce_log                            11  = 0 stacks + 11
+  oak_log                                        10  = 0 stacks + 10
+  smooth_stone                                    9  = 0 stacks + 9
+  spruce_stairs                                   7  = 0 stacks + 7
+  spruce_fence                                    6  = 0 stacks + 6
+  blue_wool                                       5  = 0 stacks + 5
+  oak_fence_gate                                  3  = 0 stacks + 3
+  banner (white, blue border + roundel; loom)     3  = 0 stacks + 3
+  hay_block                                       2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  barrel                                          2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  campfire                                        1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  total: 1346
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z9..11) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @12,3,13 "WAYSTONE / CAMP #01C"
+  OK  straight, level, open walk from the gate to the plaza (18 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #01C" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (219 cells reachable)
+  OK  entrance closes with a gate: fence_gate,fence_gate,fence_gate
+  OK  no dark spots: 328 walkable blocks (223 inside, 105 apron/roof/wall tops), lowest light 8 (inside 8); 0 at light 0
+  OK  3 covered wagons: blue canopy bands on the ridges
+  OK  12 log wheels on the 3 wagons
+  OK  flagpole landmark: 11-high pole, lantern on top (12 above the floor), 2 banners + wool flag
+  OK  each wagon has a step up to its front deck and 2-high headroom inside

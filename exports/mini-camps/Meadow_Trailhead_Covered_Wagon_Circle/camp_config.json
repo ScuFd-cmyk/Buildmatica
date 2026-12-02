@@ -1,0 +1,141 @@
+{
+  "name": "Meadow_Trailhead_Covered_Wagon_Circle",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Meadow_Trailhead_Covered_Wagon_Circle",
+  "number": "#01C",
+  "floorY": 2,
+  "plazaCenter": [
+    10,
+    10
+  ],
+  "gate": [
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      11,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      9,
+      13
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      9,
+      14
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      9,
+      15
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      11,
+      15
+    ],
+    [
+      9,
+      16
+    ],
+    [
+      10,
+      16
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      9,
+      17
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "white_wool",
+    "blue_wool",
+    "lantern",
+    "stripped_spruce_log",
+    "spruce_fence",
+    "wall_banner"
+  ],
+  "roofFromY": 5,
+  "wallNote": "perimeter is oak fence (1.5 high): mobs cannot jump it or stand on it",
+  "story": [
+    "Where the trail leaves the meadow, the expedition's three supply wagons pull into a tight circle every night, wheels locked and canvas pulled down against the wind.",
+    "Look for the blue-and-white banners on the flagpole: inside the ring there's a warm bunk in two of the wagons, a crackling campfire and a Waystone waiting in the middle."
+  ],
+  "extraChecks": [
+    {
+      "label": "3 covered wagons: blue canopy bands on the ridges",
+      "expr": "N(4,6,9)==='blue_wool' && N(16,6,9)==='blue_wool' && N(10,6,4)==='blue_wool'"
+    },
+    {
+      "label": "12 log wheels on the 3 wagons",
+      "expr": "[[2,8],[2,10],[6,8],[6,10],[14,8],[14,10],[18,8],[18,10]].every(([x,z])=>N(x,3,z)==='spruce_log') && [[9,2],[11,2],[9,6],[11,6]].every(([x,z])=>N(x,3,z)==='spruce_log')"
+    },
+    {
+      "label": "flagpole landmark: 11-high pole, lantern on top (12 above the floor), 2 banners + wool flag",
+      "expr": "N(15,14,4)==='lantern' && N(15,11,5)==='wall_banner' && N(15,11,3)==='wall_banner' && N(16,13,4)==='blue_wool'"
+    },
+    {
+      "label": "each wagon has a step up to its front deck and 2-high headroom inside",
+      "expr": "N(4,3,12).endsWith('stairs') && N(16,3,12).endsWith('stairs') && N(13,3,4).endsWith('stairs') && N(4,4,10)==='air' && N(4,5,10)==='air' && N(16,4,10)==='air' && N(16,5,10)==='air' && N(11,4,4)==='air' && N(11,5,4)==='air'"
+    }
+  ],
+  "notes": [
+    "Tier 1: oak and spruce wood, cobblestone, white and blue wool. Round 21 x 21 footprint (corners left empty) with the fence 1 block in from the edge and a 1-block grass apron outside it.",
+    "Entrance: 3 oak fence gates in a log gate arch (x 9..11, z 19); dirt path runs straight north into the plaza, so the Waystone is the first thing you see.",
+    "Waystone Plaza: 5x5 at x 8..12, z 8..12 in the middle of the wagon circle; cobblestone/mossy border, 4 fence-post corner lanterns, smooth stone centre; WAYSTONE / CAMP #01C sign at (12,3,13).",
+    "Wagons: west (x 3..5, z 7..11) and east (x 15..17, z 7..11) each carry a blue bed under the canopy; the north supply wagon (x 8..12, z 3..5) carries a chest and a barrel. Plank beds at y 3, white wool canopies with a blue band, spruce-log wheels (end grain out), lanterns on the driver's posts, a stair step up onto each front deck.",
+    "Landmark: stripped-spruce flagpole at (15, 3..13, 4) with a lantern on top, a real expedition banner on its north and south faces and a blue-over-white wool flag.",
+    "Campfire circle (south-west) with 4 spruce-stair seats; cook corner (south-east): crafting table, furnace, lantern on a log.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #01C at (13,3,20).",
+    "Safety: oak fence all the way round, 9 lanterns on fence posts plus gate, plaza, wagon and flagpole lanterns; every walkable block is lit (see the light map).",
+    "Placing it: set the grass floor (y 2) level with flat meadow ground; the 2-block cobblestone skirt (dirt core) fills dips. The empty corners of the 21x21 box clear terrain when pasted."
+  ]
+}
