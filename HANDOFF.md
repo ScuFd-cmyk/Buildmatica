@@ -29,7 +29,7 @@ git clone --depth 1 https://github.com/SimoneRecchia/minecraft-schematic-lab.git
 cd minecraft-schematic-lab
 corepack enable pnpm && corepack prepare pnpm@11.6.0 --activate
 pnpm install && pnpm build
-MSL_NO_BROWSER=1 PORT=8765 nohup pnpm --dir apps/server start > /home/user/vibeschem-src/server.log 2>&1 &
+NODE_USE_ENV_PROXY=1 MSL_NO_BROWSER=1 PORT=8765 nohup pnpm --dir apps/server start > /home/user/vibeschem-src/server.log 2>&1 &
 curl -s http://127.0.0.1:8765/api/health   # expect {"ok":true,...}
 ```
 
@@ -46,7 +46,7 @@ curl -s http://127.0.0.1:8765/api/health   # expect {"ok":true,...}
 
 ## Known limitations
 
-- The network blocks `piston-meta.mojang.com`, so renders show **flat colours, not real textures**. The blocks are still correct. (Allowing `piston-meta.mojang.com` and `piston-data.mojang.com` in the environment's network settings would fix this.)
+- Use the **"Buildmatica"** cloud environment. It allows `piston-meta.mojang.com` and `piston-data.mojang.com`, so the viewer gets real Minecraft textures. On the Default environment those hosts are blocked and renders show flat colours.
 - The live viewer at 127.0.0.1:8765 runs inside the container and **can't be opened from my browser**. Show me PNG renders instead.
 - `.schem` is a Java format. Build with `"minecraftVersion": "1.21.4"` and use only blocks that exist in Bedrock too. Avoid Java-only blocks.
 - Sign text and flowing water may not survive the Bedrock conversion.
