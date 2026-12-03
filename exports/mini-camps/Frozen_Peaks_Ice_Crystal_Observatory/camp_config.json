@@ -1,0 +1,94 @@
+{
+  "name": "Frozen_Peaks_Ice_Crystal_Observatory",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Frozen_Peaks_Ice_Crystal_Observatory",
+  "number": "#07C",
+  "floorY": 2,
+  "plazaCenter": [
+    10,
+    15
+  ],
+  "gate": [
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      11,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "spruce_planks",
+    "spruce_log",
+    "glass",
+    "light_blue_stained_glass",
+    "lantern",
+    "stripped_spruce_log",
+    "packed_ice",
+    "blue_ice",
+    "iron_chain"
+  ],
+  "roofFromY": 7,
+  "wallNote": "spruce fence (1.5 high) all round with lantern posts; the observatory has packed / blue ice walls on a spruce frame and a spruce door",
+  "story": [
+    "Star-watchers climbed above the clouds to where the nights are clearest, and built an observatory of ice on a spruce frame with a glass dome, so they could follow the stars without freezing.",
+    "From the slopes you will see the ice-crystal spire glittering with its lantern; come through the gate onto the snow terrace and the Waystone is right in front of you, the observatory door just beyond."
+  ],
+  "extraChecks": [
+    {
+      "label": "octagon observatory: spruce log frame, packed / blue ice walls, glass windows, spruce ring beam",
+      "expr": "N(15,4,8)==='spruce_log' && N(15,4,6)==='packed_ice' && N(15,5,7)==='blue_ice' && N(15,5,6)==='light_blue_stained_glass' && N(10,5,1)==='light_blue_stained_glass' && N(15,7,6)==='spruce_planks'"
+    },
+    {
+      "label": "glass dome with spruce ribs up to y12, lantern on top, lanterns hanging inside",
+      "expr": "N(7,11,4)==='glass' && N(10,12,6)==='spruce_planks' && N(10,13,6)==='lantern' && N(10,11,6)==='lantern' && N(8,8,4)==='lantern' && N(10,10,6)==='air'"
+    },
+    {
+      "label": "telescope: pedestal, stepped tube aimed through the dome, lens, eyepiece, tripod legs",
+      "expr": "N(10,3,6)==='stripped_spruce_log' && N(10,4,6)==='spruce_fence' && N(10,5,6)==='stripped_spruce_log' && N(10,6,5)==='stripped_spruce_log' && N(10,7,4)==='stripped_spruce_log' && N(10,8,3)==='light_blue_stained_glass'"
+    },
+    {
+      "label": "2 beds, chest, crafting table, furnace inside; star charts (cartography table, lectern)",
+      "expr": "N(7,3,5)==='bed' && N(6,3,7)==='bed' && N(14,3,5)==='chest' && N(14,3,6)==='crafting_table' && N(14,3,7)==='furnace' && N(13,3,3)==='cartography_table' && N(7,3,3)==='lectern'"
+    },
+    {
+      "label": "landmark: ice-crystal spire to y13 with a lantern top and lower crystal shards",
+      "expr": "[3,4,5,6,7,8,9,10,11,12,13].every(y=>N(17,y,15).includes('ice')) && N(17,14,15)==='lantern' && N(18,11,15)==='packed_ice' && N(18,9,16)==='blue_ice' && SY < 16"
+    },
+    {
+      "label": "campfire with spruce seats in the yard",
+      "expr": "N(4,3,15)==='campfire' && N(3,3,15)==='spruce_stairs'"
+    }
+  ],
+  "notes": [
+    "Tier 3: blue ice, packed ice, spruce (logs, stripped logs, planks, stairs, slabs, fence, gates, door), glass, light blue stained glass, snow, cartography table, lectern, lanterns. 21 x 21 footprint.",
+    "Ground: stone / packed ice skirt (y 0..1), snow floor at y 2, packed ice path from the gate to the door.",
+    "Observatory: octagon centred on (10,\u00b7,6) (x 5..15, z 1..11): spruce log sill and 8 corner posts, packed ice walls with a blue ice band and 4 light-blue glass windows, spruce ring beam at y 7; spruce / stripped spruce floor; spruce door at (10,3,11) under a log porch with 2 lanterns.",
+    "Dome: clear glass with 4 spruce ribs from y 8 to y 12, lantern on the very top (y 13), 5 lanterns hanging inside (one on a chain from each quarter, one under the crown).",
+    "Telescope: stripped spruce pedestal, spruce fence column and tripod legs, stepped stripped spruce tube aimed north and up through the dome with a light-blue glass lens and an upside-down stair eyepiece.",
+    "Inside: 2 blue beds on a light-blue rug (west), chest, crafting table, furnace, barrel (east), cartography table and lectern as star charts, 5 floor lanterns.",
+    "Waystone Plaza: snow terrace by the entrance (x 8..12, z 13..17), packed ice / spruce checker border, snow centre with open sky, lanterns on 4 spruce log corner posts, low fence wings; WAYSTONE / CAMP #07C sign at (13,3,13).",
+    "Yard: campfire with 3 spruce seats and a barrel (west), 4 small blue ice crystal shards with lanterns in the corners, fence lamp posts, snow drifts.",
+    "Landmark: ice-crystal spire (east yard, x 16..18, z 14..16): a blue / packed ice core to y 13 with 8 shorter shards around it (y 4..11), lantern on top at y 14 and 4 lamp posts round its base.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #07C at (13,3,20).",
+    "Placing it: any snowy flat, ideally a peak with open sky; the gate faces south."
+  ]
+}

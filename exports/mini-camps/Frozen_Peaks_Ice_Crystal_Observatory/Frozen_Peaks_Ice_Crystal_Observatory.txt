@@ -1,0 +1,76 @@
+EXPEDITION MINI CAMP #07C: Frozen_Peaks_Ice_Crystal_Observatory
+
+STORY HOOK
+Star-watchers climbed above the clouds to where the nights are clearest, and built an observatory of ice on a spruce frame with a glass dome, so they could follow the stars without freezing.
+From the slopes you will see the ice-crystal spire glittering with its lantern; come through the gate onto the snow terrace and the Waystone is right in front of you, the observatory door just beyond.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 15) from the structure origin, i.e. standing on the floor block (10, 2, 15),
+          in the middle of the 3x3 air square x 9..11, z 14..16. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 3: blue ice, packed ice, spruce (logs, stripped logs, planks, stairs, slabs, fence, gates, door), glass, light blue stained glass, snow, cartography table, lectern, lanterns. 21 x 21 footprint.
+- Ground: stone / packed ice skirt (y 0..1), snow floor at y 2, packed ice path from the gate to the door.
+- Observatory: octagon centred on (10,·,6) (x 5..15, z 1..11): spruce log sill and 8 corner posts, packed ice walls with a blue ice band and 4 light-blue glass windows, spruce ring beam at y 7; spruce / stripped spruce floor; spruce door at (10,3,11) under a log porch with 2 lanterns.
+- Dome: clear glass with 4 spruce ribs from y 8 to y 12, lantern on the very top (y 13), 5 lanterns hanging inside (one on a chain from each quarter, one under the crown).
+- Telescope: stripped spruce pedestal, spruce fence column and tripod legs, stepped stripped spruce tube aimed north and up through the dome with a light-blue glass lens and an upside-down stair eyepiece.
+- Inside: 2 blue beds on a light-blue rug (west), chest, crafting table, furnace, barrel (east), cartography table and lectern as star charts, 5 floor lanterns.
+- Waystone Plaza: snow terrace by the entrance (x 8..12, z 13..17), packed ice / spruce checker border, snow centre with open sky, lanterns on 4 spruce log corner posts, low fence wings; WAYSTONE / CAMP #07C sign at (13,3,13).
+- Yard: campfire with 3 spruce seats and a barrel (west), 4 small blue ice crystal shards with lanterns in the corners, fence lamp posts, snow drifts.
+- Landmark: ice-crystal spire (east yard, x 16..18, z 14..16): a blue / packed ice core to y 13 with 8 shorter shards around it (y 4..11), lantern on top at y 14 and 4 lamp posts round its base.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #07C at (13,3,20).
+- Placing it: any snowy flat, ideally a peak with open sky; the gate faces south.
+
+SURVIVAL MATERIALS (stacks of 64)
+  stone                                         784  = 12 stacks + 16
+  snow                                          316  = 4 stacks + 60
+  packed_ice                                    185  = 2 stacks + 57
+  spruce_planks                                 109  = 1 stack + 45
+  spruce_fence                                   86  = 1 stack + 22
+  spruce_log                                     76  = 1 stack + 12
+  glass                                          76  = 1 stack + 12
+  blue_ice                                       52  = 0 stacks + 52
+  lantern                                        41  = 0 stacks + 41
+  stripped_spruce_log                            41  = 0 stacks + 41
+  snow_layer                                      7  = 0 stacks + 7
+  spruce_stairs                                   4  = 0 stacks + 4
+  light_blue_stained_glass                        4  = 0 stacks + 4
+  chain                                           4  = 0 stacks + 4
+  spruce_fence_gate                               3  = 0 stacks + 3
+  barrel                                          2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  light_blue_carpet                               2  = 0 stacks + 2
+  spruce_door                                     2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  campfire                                        1  = 0 stacks + 1
+  lectern                                         1  = 0 stacks + 1
+  spruce_slab                                     1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  cartography_table                               1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  total: 1806
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z14..16) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: snow
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,13 "WAYSTONE / CAMP #07C"
+  OK  straight, level, open walk from the gate to the plaza (3 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #07C" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (213 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 448 walkable blocks (213 inside, 235 apron/roof/wall tops), lowest light 8 (inside 8); 0 at light 0
+  OK  octagon observatory: spruce log frame, packed / blue ice walls, glass windows, spruce ring beam
+  OK  glass dome with spruce ribs up to y12, lantern on top, lanterns hanging inside
+  OK  telescope: pedestal, stepped tube aimed through the dome, lens, eyepiece, tripod legs
+  OK  2 beds, chest, crafting table, furnace inside; star charts (cartography table, lectern)
+  OK  landmark: ice-crystal spire to y13 with a lantern top and lower crystal shards
+  OK  campfire with spruce seats in the yard

@@ -1,0 +1,117 @@
+file: Frozen_Peaks_Ice_Crystal_Observatory.mcstructure (59598 bytes)
+format_version: 1
+size: [21, 15, 21]  (footprint 21 x 21, height 15)
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 6615 (expected 6615), layer1 all -1: true
+entities: 0
+palette: 47 entries
+  [0] minecraft:stone {}
+  [1] minecraft:packed_ice {}
+  [2] minecraft:snow {}
+  [3] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [4] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [5] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [6] minecraft:air {}
+  [7] minecraft:lantern {"hanging":0}
+  [8] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [9] minecraft:snow_layer {"covered_bit":0,"height":0}
+  [10] minecraft:blue_ice {}
+  [11] minecraft:barrel {"facing_direction":1,"open_bit":0}
+  [12] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [13] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [14] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"east"}
+  [15] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [16] minecraft:spruce_planks {}
+  [17] minecraft:spruce_log {"pillar_axis":"z"}
+  [18] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [19] minecraft:spruce_log {"pillar_axis":"y"}
+  [20] minecraft:light_blue_stained_glass {}
+  [21] minecraft:glass {}
+  [22] minecraft:stripped_spruce_log {"pillar_axis":"y"}
+  [23] minecraft:bed {"direction":1,"head_piece_bit":1,"occupied_bit":0}
+  [24] minecraft:light_blue_carpet {}
+  [25] minecraft:lectern {"minecraft:cardinal_direction":"south","powered_bit":0}
+  [26] minecraft:bed {"direction":1,"head_piece_bit":0,"occupied_bit":0}
+  [27] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [28] minecraft:spruce_log {"pillar_axis":"x"}
+  [29] minecraft:lantern {"hanging":1}
+  [30] minecraft:iron_chain {"pillar_axis":"y"}
+  [31] minecraft:spruce_fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"south","open_bit":0}
+  [32] minecraft:spruce_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"north","open_bit":0,"upper_block_bit":0}
+  [33] minecraft:spruce_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"north","open_bit":0,"upper_block_bit":1}
+  [34] minecraft:stripped_spruce_log {"pillar_axis":"z"}
+  [35] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":2}
+  [36] minecraft:spruce_slab {"minecraft:vertical_half":"top"}
+  [37] minecraft:wall_banner {"facing_direction":3}
+  [38] minecraft:cartography_table {}
+  [39] minecraft:spruce_standing_sign {"ground_sign_direction":0}
+  [40] minecraft:chest {"minecraft:cardinal_direction":"west"}
+  [41] minecraft:crafting_table {}
+  [42] minecraft:furnace {"minecraft:cardinal_direction":"west"}
+  [43] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [44] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [45] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [46] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":1}
+block_position_data: 11 block entities {"Barrel":2,"Bed":4,"Banner":1,"Sign":2,"Chest":1,"Furnace":1}, all matched to their blocks: yes
+  sign @13,3,13: "WAYSTONE\nCAMP #07C"
+  sign @13,3,20: "EXPEDITION CAMP\n#07C"
+  banner @10,5,20: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  bed half @6,3,5: color 11
+  bed half @6,3,7: color 11
+  bed half @7,3,5: color 11
+  bed half @7,3,7: color 11
+  plaza center open to the sky all the way up: true
+  inside light levels: 8,9,10,11,12,13,14 (hostile mobs only spawn at block light 0 in Bedrock)
+  spruce fence (1.5 high) all round with lantern posts; the observatory has packed / blue ice walls on a spruce frame and a spruce door
+detail checks:
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z14..16) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: snow
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,13 "WAYSTONE / CAMP #07C"
+  OK  straight, level, open walk from the gate to the plaza (3 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #07C" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (213 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 448 walkable blocks (213 inside, 235 apron/roof/wall tops), lowest light 8 (inside 8); 0 at light 0
+  OK  octagon observatory: spruce log frame, packed / blue ice walls, glass windows, spruce ring beam
+  OK  glass dome with spruce ribs up to y12, lantern on top, lanterns hanging inside
+  OK  telescope: pedestal, stepped tube aimed through the dome, lens, eyepiece, tripod legs
+  OK  2 beds, chest, crafting table, furnace inside; star charts (cartography table, lectern)
+  OK  landmark: ice-crystal spire to y13 with a lantern top and lower crystal shards
+  OK  campfire with spruce seats in the yard
+materials (Survival, stacks of 64):
+  stone                                         784  = 12 stacks + 16
+  snow                                          316  = 4 stacks + 60
+  packed_ice                                    185  = 2 stacks + 57
+  spruce_planks                                 109  = 1 stack + 45
+  spruce_fence                                   86  = 1 stack + 22
+  spruce_log                                     76  = 1 stack + 12
+  glass                                          76  = 1 stack + 12
+  blue_ice                                       52  = 0 stacks + 52
+  lantern                                        41  = 0 stacks + 41
+  stripped_spruce_log                            41  = 0 stacks + 41
+  snow_layer                                      7  = 0 stacks + 7
+  spruce_stairs                                   4  = 0 stacks + 4
+  light_blue_stained_glass                        4  = 0 stacks + 4
+  chain                                           4  = 0 stacks + 4
+  spruce_fence_gate                               3  = 0 stacks + 3
+  barrel                                          2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  light_blue_carpet                               2  = 0 stacks + 2
+  spruce_door                                     2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  campfire                                        1  = 0 stacks + 1
+  lectern                                         1  = 0 stacks + 1
+  spruce_slab                                     1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  cartography_table                               1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  total: 1806 blocks
