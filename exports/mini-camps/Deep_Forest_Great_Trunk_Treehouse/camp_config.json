@@ -1,0 +1,119 @@
+{
+  "name": "Deep_Forest_Great_Trunk_Treehouse",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Deep_Forest_Great_Trunk_Treehouse",
+  "number": "#03A",
+  "floorY": 2,
+  "plazaCenter": [
+    10,
+    12
+  ],
+  "gate": [
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      11,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      9,
+      15
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      11,
+      15
+    ],
+    [
+      9,
+      16
+    ],
+    [
+      10,
+      16
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      9,
+      17
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "dark_oak_leaves",
+    "lantern"
+  ],
+  "roofFromY": 11,
+  "wallNote": "perimeter is a stone brick wall (1.5 high): mobs cannot jump it or stand on it",
+  "story": [
+    "Deep in the old forest the expedition found one tree wider than a wagon, and built a lookout platform around its trunk under a roof of dark leaves.",
+    "Look for the crown of lanterns glowing on top of the canopy; the Waystone sits safe on the ground at the foot of the trunk, and the stone stair winds up from there to the beds above."
+  ],
+  "extraChecks": [
+    {
+      "label": "great trunk: 3x3 dark oak logs from the ground up into the canopy",
+      "expr": "[9,10,11].every(x => [4,5,6].every(z => [3,7,12].every(y => N(x,y,z)==='dark_oak_log')))"
+    },
+    {
+      "label": "raised platform at y7 around the trunk, railed on every edge",
+      "expr": "N(7,7,3)==='spruce_planks' && N(14,7,8)==='spruce_planks' && [5,10,15].every(x => N(x,8,1)!=='air' && N(x,8,9)!=='air') && [1,5,9].every(z => N(5,8,z)!=='air' && N(15,8,z)!=='air')"
+    },
+    {
+      "label": "spiral stair: 4 steps + landing + 1 step from the ground to the platform, 2+ headroom on each, railed outer side",
+      "expr": "[[8,3,7],[9,4,7],[10,5,7],[11,6,7],[12,7,6]].every(([x,y,z]) => N(x,y,z)==='stone_brick_stairs' && N(x,y+1,z)==='air' && N(x,y+2,z)==='air') && N(12,6,7)==='stone_bricks' && N(12,7,7)==='air' && N(12,8,7)==='air' && [[8,4,8],[9,5,8],[10,6,8]].every(([x,y,z]) => N(x,y,z)==='spruce_fence') && N(12,7,5)==='spruce_planks'"
+    },
+    {
+      "label": "leaf canopy (persistent) over the platform with 3 blocks of headroom, lantern crown of 9 on top",
+      "expr": "N(10,11,2)==='dark_oak_leaves' && N(10,13,5)==='dark_oak_leaves' && [8,9,10].every(y => N(8,y,5)==='air') && [[10,2],[13,5],[10,8],[7,5],[8,3],[12,3],[12,7],[8,7],[10,5]].every(([x,z]) => N(x,14,z)==='lantern')"
+    },
+    {
+      "label": "2 beds + chest up in the treehouse, smoker kitchen and campfire on the ground",
+      "expr": "N(6,8,3)==='bed' && N(7,8,4)==='bed' && N(6,8,6)==='chest' && N(15,3,13)==='smoker' && N(4,3,14)==='campfire'"
+    }
+  ],
+  "notes": [
+    "Tier 2: stone bricks (some mossy), dark oak and oak logs, spruce planks, iron chains and lanterns, smoker, barrels. Square 21 x 21 footprint with a 1-block apron outside the south wall for the gate arch, banner and series sign.",
+    "Ground: 2-block stone brick skirt (dirt core) under a grass floor at y 2 with patches of coarse dirt. Perimeter: stone brick wall with 12 lanterns on it.",
+    "Entrance: 3 spruce fence gates between stone brick pillars with a brick lintel (x 9..11, z 19). The path runs straight north to the plaza at the foot of the great trunk.",
+    "Waystone Plaza: 5x5 on the ground at the trunk's base (x 8..12, z 10..14), open to the sky; stone brick / mossy border, smooth stone centre, 4 lanterns on stone brick wall posts; WAYSTONE / CAMP #03A sign at (13,3,15).",
+    "Great trunk: 3x3 dark oak logs (x 9..11, z 4..6) from the ground to y 12 with log roots spreading at its foot.",
+    "Spiral stair: stone brick stairs wind east along the trunk's south side (y 3..6), turn on a landing at the south-east corner and step up onto the platform on the east side; stone brick balustrade with spruce fence rails on the outer side, railed opening in the platform above.",
+    "Platform (y 7, x 5..15, z 1..9): spruce floor on 6 oak-log posts, spruce fence railing all round, 7 lanterns on the rail posts; 2 blue beds, chest, crafting table, barrel and 2 lookout seats up top.",
+    "Landmark: dark oak leaf canopy (persistent, will not decay) in 3 layers (y 11..13) over the platform, with a crown of 9 lanterns on top (12 above the ground floor) and 6 lanterns hanging under its rim.",
+    "Under the platform: 4 lanterns on iron chains. Ground camp: campfire with 4 stair seats (south-west), smoker, barrel and woodpile (south-east), 4 lamp posts.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #03A at (13,3,20).",
+    "Placing it: set the grass floor (y 2) level with the forest floor; clear any real trees inside the 21 x 21 area first so their leaves don't poke into the canopy."
+  ]
+}

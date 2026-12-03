@@ -1,0 +1,75 @@
+EXPEDITION MINI CAMP #03A: Deep_Forest_Great_Trunk_Treehouse
+
+STORY HOOK
+Deep in the old forest the expedition found one tree wider than a wagon, and built a lookout platform around its trunk under a roof of dark leaves.
+Look for the crown of lanterns glowing on top of the canopy; the Waystone sits safe on the ground at the foot of the trunk, and the stone stair winds up from there to the beds above.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 12) from the structure origin, i.e. standing on the floor block (10, 2, 12),
+          in the middle of the 3x3 air square x 9..11, z 11..13. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 2: stone bricks (some mossy), dark oak and oak logs, spruce planks, iron chains and lanterns, smoker, barrels. Square 21 x 21 footprint with a 1-block apron outside the south wall for the gate arch, banner and series sign.
+- Ground: 2-block stone brick skirt (dirt core) under a grass floor at y 2 with patches of coarse dirt. Perimeter: stone brick wall with 12 lanterns on it.
+- Entrance: 3 spruce fence gates between stone brick pillars with a brick lintel (x 9..11, z 19). The path runs straight north to the plaza at the foot of the great trunk.
+- Waystone Plaza: 5x5 on the ground at the trunk's base (x 8..12, z 10..14), open to the sky; stone brick / mossy border, smooth stone centre, 4 lanterns on stone brick wall posts; WAYSTONE / CAMP #03A sign at (13,3,15).
+- Great trunk: 3x3 dark oak logs (x 9..11, z 4..6) from the ground to y 12 with log roots spreading at its foot.
+- Spiral stair: stone brick stairs wind east along the trunk's south side (y 3..6), turn on a landing at the south-east corner and step up onto the platform on the east side; stone brick balustrade with spruce fence rails on the outer side, railed opening in the platform above.
+- Platform (y 7, x 5..15, z 1..9): spruce floor on 6 oak-log posts, spruce fence railing all round, 7 lanterns on the rail posts; 2 blue beds, chest, crafting table, barrel and 2 lookout seats up top.
+- Landmark: dark oak leaf canopy (persistent, will not decay) in 3 layers (y 11..13) over the platform, with a crown of 9 lanterns on top (12 above the ground floor) and 6 lanterns hanging under its rim.
+- Under the platform: 4 lanterns on iron chains. Ground camp: campfire with 4 stair seats (south-west), smoker, barrel and woodpile (south-east), 4 lamp posts.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #03A at (13,3,20).
+- Placing it: set the grass floor (y 2) level with the forest floor; clear any real trees inside the 21 x 21 area first so their leaves don't poke into the canopy.
+
+SURVIVAL MATERIALS (stacks of 64)
+  dirt                                          578  = 9 stacks + 2
+  grass_block                                   346  = 5 stacks + 26
+  stone_bricks                                  272  = 4 stacks + 16
+  dark_oak_leaves                               234  = 3 stacks + 42
+  dark_oak_log                                   95  = 1 stack + 31
+  spruce_planks                                  86  = 1 stack + 22
+  mossy_stone_bricks                             84  = 1 stack + 20
+  stone_brick_wall                               81  = 1 stack + 17
+  lantern                                        49  = 0 stacks + 49
+  spruce_fence                                   44  = 0 stacks + 44
+  dirt_path (shovel on grass)                    30  = 0 stacks + 30
+  coarse_dirt                                    27  = 0 stacks + 27
+  oak_log                                        25  = 0 stacks + 25
+  cobblestone                                     9  = 0 stacks + 9
+  smooth_stone                                    9  = 0 stacks + 9
+  spruce_stairs                                   6  = 0 stacks + 6
+  stone_brick_stairs                              5  = 0 stacks + 5
+  chain                                           4  = 0 stacks + 4
+  spruce_fence_gate                               3  = 0 stacks + 3
+  bed (blue)                                      2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  barrel                                          2  = 0 stacks + 2
+  campfire                                        1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  hay_block                                       1  = 0 stacks + 1
+  total: 1999
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z11..13) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,15 "WAYSTONE / CAMP #03A"
+  OK  straight, level, open walk from the gate to the plaza (12 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #03A" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 0, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (310 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 510 walkable blocks (446 inside, 64 apron/roof/wall tops), lowest light 8 (inside 8); 0 at light 0
+  OK  great trunk: 3x3 dark oak logs from the ground up into the canopy
+  OK  raised platform at y7 around the trunk, railed on every edge
+  OK  spiral stair: 4 steps + landing + 1 step from the ground to the platform, 2+ headroom on each, railed outer side
+  OK  leaf canopy (persistent) over the platform with 3 blocks of headroom, lantern crown of 9 on top
+  OK  2 beds + chest up in the treehouse, smoker kitchen and campfire on the ground
