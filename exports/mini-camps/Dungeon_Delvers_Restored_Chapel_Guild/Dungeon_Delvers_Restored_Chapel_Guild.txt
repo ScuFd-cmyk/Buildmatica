@@ -1,0 +1,97 @@
+EXPEDITION MINI CAMP #08B: Dungeon_Delvers_Restored_Chapel_Guild
+
+STORY HOOK
+An adventurers' guild found this little chapel in ruins on the road to the dungeons, patched its walls, put new stained glass in the windows and turned the nave into a guild hall with a board of contracts for every dungeon and boss.
+From afar you will see the bell tower; come through the garden gate and the Waystone is right there in the walled garden, the chapel doors straight ahead.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (9, 3, 15) from the structure origin, i.e. standing on the floor block (9, 2, 15),
+          in the middle of the 3x3 air square x 8..10, z 14..16. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 3: stone bricks (plain, mossy, cracked, chiseled, stairs, slabs, walls), polished andesite, stained glass (blue, yellow, red, purple), dark oak (door, stairs, gates), bookshelves, bell, candles, oak and flowering azalea hedges, flowers, lanterns. 21 x 21 footprint.
+- Ground: stone / dirt skirt (y 0..1), grass at y 2, a stone brick and path lane from the gate to the chapel door.
+- Chapel (x 5..13, z 1..10): stone / mossy / cracked brick walls y 3..6 with 8 buttresses, 6 tall stained glass windows, stepped stone and mossy brick stair roof from the eaves (y 7) to a ridge at y 12 with a one-block overhang; stained glass rose windows in both gables; dark oak door at (9,3,10) under a chiseled arch with 2 lamp posts.
+- Guild hall inside: guild desk (lectern) with bookshelves, a quest board of 6 item frames (contracts, maps, sword, bow) and a sign GUILD BOARD / Dungeons & Bosses, 2 guild banners (red / gold), a long table with dark oak seats and lit candles, red aisle runner, 2 blue beds, chest, crafting table, furnace, barrel, anvil, 2 lantern chandeliers on chains, 4 floor lanterns.
+- Waystone Plaza: walled garden yard (x 7..11, z 13..17), mossy / chiseled stone brick border, stone brick centre with open sky, lanterns on 4 mossy wall posts; WAYSTONE / CAMP #08B sign at (12,3,13).
+- Garden: low mossy wall with 2 lamp piers between the garden and the chapel grounds, oak and flowering azalea hedges, flower rows, a little stone fountain (west), campfire with 3 dark oak seats (east), lamp posts.
+- Landmark: bell tower (x 15..19, z 6..10) beside the chapel: stone brick shaft with chiseled corners, open belfry (y 9..10) with arched openings and a bell hanging in the middle, 2 lanterns, pyramid roof (y 12..13), corner lanterns and a lantern finial at y 14. Sealed at the base.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (9,5,20); spruce sign EXPEDITION CAMP / #08B at (12,3,20).
+- Placing it: any flat ground; the gate faces south.
+
+SURVIVAL MATERIALS (stacks of 64)
+  stone_bricks                                  471  = 7 stacks + 23
+  stone                                         441  = 6 stacks + 57
+  dirt                                          330  = 5 stacks + 10
+  grass_block                                   280  = 4 stacks + 24
+  cobblestone                                   111  = 1 stack + 47
+  stone_brick_stairs                             94  = 1 stack + 30
+  mossy_stone_brick_wall                         91  = 1 stack + 27
+  mossy_stone_bricks                             61  = 0 stacks + 61
+  mossy_stone_brick_stairs                       60  = 0 stacks + 60
+  chiseled_stone_bricks                          51  = 0 stacks + 51
+  lantern                                        42  = 0 stacks + 42
+  polished_andesite                              32  = 0 stacks + 32
+  cracked_stone_bricks                           27  = 0 stacks + 27
+  stone_brick_slab                               19  = 0 stacks + 19
+  oak_leaves                                     16  = 0 stacks + 16
+  stone_brick_wall                               11  = 0 stacks + 11
+  azalea_leaves_flowered                          8  = 0 stacks + 8
+  purple_stained_glass                            8  = 0 stacks + 8
+  bookshelf                                       8  = 0 stacks + 8
+  dirt_path (shovel on grass)                     8  = 0 stacks + 8
+  red_carpet                                      7  = 0 stacks + 7
+  dark_oak_stairs                                 6  = 0 stacks + 6
+  frame                                           6  = 0 stacks + 6
+  yellow_stained_glass                            6  = 0 stacks + 6
+  chain                                           6  = 0 stacks + 6
+  dandelion                                       5  = 0 stacks + 5
+  allium                                          4  = 0 stacks + 4
+  blue_stained_glass                              4  = 0 stacks + 4
+  red_stained_glass                               4  = 0 stacks + 4
+  lily_of_the_valley                              3  = 0 stacks + 3
+  banner (white, blue border + roundel; loom)     3  = 0 stacks + 3
+  dark_oak_fence_gate                             3  = 0 stacks + 3
+  poppy                                           2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  white_candle                                    2  = 0 stacks + 2
+  dark_oak_door                                   2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  torch                                           2  = 0 stacks + 2
+  water                                           1  = 0 stacks + 1
+  cornflower                                      1  = 0 stacks + 1
+  oxeye_daisy                                     1  = 0 stacks + 1
+  red_tulip                                       1  = 0 stacks + 1
+  lectern                                         1  = 0 stacks + 1
+  spruce_wall_sign                                1  = 0 stacks + 1
+  anvil                                           1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  barrel                                          1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  bell                                            1  = 0 stacks + 1
+  total: 2251
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x8..10, z14..16) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: stone_bricks
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @12,3,13 "WAYSTONE / CAMP #08B"
+  OK  straight, level, open walk from the gate to the plaza (3 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #08B" (spruce): @12,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (112 cells reachable)
+  OK  entrance closes with a gate: dark_oak_fence_gate,dark_oak_fence_gate,dark_oak_fence_gate
+  OK  no dark spots: 453 walkable blocks (105 inside, 348 apron/roof/wall tops), lowest light 3 (inside 6); 0 at light 0
+  OK  chapel: stone brick walls with buttresses, stained glass windows, stepped stone brick gable roof (ridge y12)
+  OK  rose windows of stained glass in both gables
+  OK  guild hall: lectern desk, bookshelves, quest board of item frames, guild banners, table with candles
+  OK  2 beds, chest, crafting table, furnace in the hall
+  OK  landmark: bell tower with open belfry, hanging bell, pyramid roof and lantern finial at y14
+  OK  walled garden yard: hedges, flowers, fountain, campfire with seats

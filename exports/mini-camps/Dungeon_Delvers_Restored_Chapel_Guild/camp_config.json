@@ -1,0 +1,96 @@
+{
+  "name": "Dungeon_Delvers_Restored_Chapel_Guild",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Dungeon_Delvers_Restored_Chapel_Guild",
+  "number": "#08B",
+  "floorY": 2,
+  "plazaCenter": [
+    9,
+    15
+  ],
+  "gate": [
+    [
+      8,
+      19
+    ],
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      8,
+      18
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "stone_brick_stairs",
+    "mossy_stone_brick_stairs",
+    "stone_brick_slab",
+    "stone_bricks",
+    "mossy_stone_bricks",
+    "cracked_stone_bricks",
+    "chiseled_stone_bricks",
+    "lantern",
+    "bell",
+    "blue_stained_glass",
+    "yellow_stained_glass",
+    "red_stained_glass",
+    "purple_stained_glass"
+  ],
+  "roofFromY": 7,
+  "wallNote": "stone / mossy / cracked brick wall with a mossy wall cap (2 high) all round, lanterns on top; a low mossy wall separates the garden yard from the chapel grounds; the chapel closes with a dark oak door",
+  "story": [
+    "An adventurers' guild found this little chapel in ruins on the road to the dungeons, patched its walls, put new stained glass in the windows and turned the nave into a guild hall with a board of contracts for every dungeon and boss.",
+    "From afar you will see the bell tower; come through the garden gate and the Waystone is right there in the walled garden, the chapel doors straight ahead."
+  ],
+  "extraChecks": [
+    {
+      "label": "chapel: stone brick walls with buttresses, stained glass windows, stepped stone brick gable roof (ridge y12)",
+      "expr": "N(5,4,3).includes('stained_glass') && N(13,5,9).includes('stained_glass') && N(4,4,4)==='stone_bricks' && N(9,12,5)==='stone_brick_slab' && N(4,7,5).includes('stairs') && N(9,3,5)==='red_carpet'"
+    },
+    {
+      "label": "rose windows of stained glass in both gables",
+      "expr": "[1,10].every(z=>[[9,8],[8,9],[10,9],[9,10],[9,9]].every(([x,y])=>N(x,y,z).includes('stained_glass')))"
+    },
+    {
+      "label": "guild hall: lectern desk, bookshelves, quest board of item frames, guild banners, table with candles",
+      "expr": "N(9,3,2)==='lectern' && N(6,4,2)==='bookshelf' && [6,7,8,10,11,12].every(x=>N(x,5,2)==='frame') && N(9,5,2)==='spruce_wall_sign' && N(6,5,4)==='wall_banner' && N(7,4,4)==='white_candle'"
+    },
+    {
+      "label": "2 beds, chest, crafting table, furnace in the hall",
+      "expr": "N(7,3,8)==='bed' && N(6,3,9)==='bed' && N(12,3,5)==='chest' && N(12,3,6)==='crafting_table' && N(12,3,7)==='furnace'"
+    },
+    {
+      "label": "landmark: bell tower with open belfry, hanging bell, pyramid roof and lantern finial at y14",
+      "expr": "N(17,10,8)==='bell' && N(17,11,8)==='stone_bricks' && N(17,9,6)==='air' && N(15,9,6)==='stone_bricks' && N(17,14,8)==='lantern' && N(17,13,8)==='chiseled_stone_bricks' && SY < 16"
+    },
+    {
+      "label": "walled garden yard: hedges, flowers, fountain, campfire with seats",
+      "expr": "N(1,3,17).includes('leaves') && N(3,2,15)==='water' && N(16,3,15)==='campfire' && N(1,3,12)==='mossy_stone_brick_wall'"
+    }
+  ],
+  "notes": [
+    "Tier 3: stone bricks (plain, mossy, cracked, chiseled, stairs, slabs, walls), polished andesite, stained glass (blue, yellow, red, purple), dark oak (door, stairs, gates), bookshelves, bell, candles, oak and flowering azalea hedges, flowers, lanterns. 21 x 21 footprint.",
+    "Ground: stone / dirt skirt (y 0..1), grass at y 2, a stone brick and path lane from the gate to the chapel door.",
+    "Chapel (x 5..13, z 1..10): stone / mossy / cracked brick walls y 3..6 with 8 buttresses, 6 tall stained glass windows, stepped stone and mossy brick stair roof from the eaves (y 7) to a ridge at y 12 with a one-block overhang; stained glass rose windows in both gables; dark oak door at (9,3,10) under a chiseled arch with 2 lamp posts.",
+    "Guild hall inside: guild desk (lectern) with bookshelves, a quest board of 6 item frames (contracts, maps, sword, bow) and a sign GUILD BOARD / Dungeons & Bosses, 2 guild banners (red / gold), a long table with dark oak seats and lit candles, red aisle runner, 2 blue beds, chest, crafting table, furnace, barrel, anvil, 2 lantern chandeliers on chains, 4 floor lanterns.",
+    "Waystone Plaza: walled garden yard (x 7..11, z 13..17), mossy / chiseled stone brick border, stone brick centre with open sky, lanterns on 4 mossy wall posts; WAYSTONE / CAMP #08B sign at (12,3,13).",
+    "Garden: low mossy wall with 2 lamp piers between the garden and the chapel grounds, oak and flowering azalea hedges, flower rows, a little stone fountain (west), campfire with 3 dark oak seats (east), lamp posts.",
+    "Landmark: bell tower (x 15..19, z 6..10) beside the chapel: stone brick shaft with chiseled corners, open belfry (y 9..10) with arched openings and a bell hanging in the middle, 2 lanterns, pyramid roof (y 12..13), corner lanterns and a lantern finial at y 14. Sealed at the base.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (9,5,20); spruce sign EXPEDITION CAMP / #08B at (12,3,20).",
+    "Placing it: any flat ground; the gate faces south."
+  ]
+}
