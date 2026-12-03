@@ -1,0 +1,150 @@
+file: Frozen_Peaks_Northern_Longhouse.mcstructure (63474 bytes)
+format_version: 1
+size: [21, 15, 21]  (footprint 21 x 21, height 15)
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 6615 (expected 6615), layer1 all -1: true
+entities: 0
+palette: 64 entries
+  [0] minecraft:stone {}
+  [1] minecraft:cobblestone {}
+  [2] minecraft:snow {}
+  [3] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [4] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [5] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [6] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [7] minecraft:air {}
+  [8] minecraft:lantern {"hanging":0}
+  [9] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [10] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [11] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [12] minecraft:snow_layer {"covered_bit":0,"height":0}
+  [13] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [14] minecraft:dark_oak_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [15] minecraft:dark_oak_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3}
+  [16] minecraft:dark_oak_planks {}
+  [17] minecraft:dark_oak_log {"pillar_axis":"y"}
+  [18] minecraft:snow_layer {"covered_bit":0,"height":1}
+  [19] minecraft:dark_oak_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":2}
+  [20] minecraft:dark_oak_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":3}
+  [21] minecraft:stone_bricks {}
+  [22] minecraft:mossy_cobblestone {}
+  [23] minecraft:spruce_planks {}
+  [24] minecraft:dark_oak_log {"pillar_axis":"x"}
+  [25] minecraft:dark_oak_log {"pillar_axis":"z"}
+  [26] minecraft:bed {"direction":1,"head_piece_bit":1,"occupied_bit":0}
+  [27] minecraft:red_carpet {}
+  [28] minecraft:chest {"minecraft:cardinal_direction":"east"}
+  [29] minecraft:spruce_log {"pillar_axis":"x"}
+  [30] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [31] minecraft:bed {"direction":1,"head_piece_bit":0,"occupied_bit":0}
+  [32] minecraft:glass_pane {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [33] minecraft:wall_banner {"facing_direction":3}
+  [34] minecraft:lantern {"hanging":1}
+  [35] minecraft:iron_chain {"pillar_axis":"y"}
+  [36] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [37] minecraft:chiseled_stone_bricks {}
+  [38] minecraft:stripped_dark_oak_log {"pillar_axis":"y"}
+  [39] minecraft:dark_oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [40] minecraft:dark_oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [41] minecraft:dark_oak_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [42] minecraft:stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [43] minecraft:gravel {}
+  [44] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3}
+  [45] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [46] minecraft:spruce_fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"south","open_bit":0}
+  [47] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"east"}
+  [48] minecraft:spruce_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"north","open_bit":0,"upper_block_bit":0}
+  [49] minecraft:stone_brick_slab {"minecraft:vertical_half":"bottom"}
+  [50] minecraft:spruce_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"north","open_bit":0,"upper_block_bit":1}
+  [51] minecraft:spruce_slab {"minecraft:vertical_half":"top"}
+  [52] minecraft:spruce_standing_sign {"ground_sign_direction":0}
+  [53] minecraft:dark_oak_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [54] minecraft:crafting_table {}
+  [55] minecraft:furnace {"minecraft:cardinal_direction":"west"}
+  [56] minecraft:smoker {"minecraft:cardinal_direction":"west"}
+  [57] minecraft:barrel {"facing_direction":1,"open_bit":0}
+  [58] minecraft:hay_block {"deprecated":0,"pillar_axis":"y"}
+  [59] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [60] minecraft:dark_oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [61] minecraft:dark_oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [62] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [63] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":1}
+block_position_data: 20 block entities {"Bed":4,"Chest":1,"Banner":8,"Sign":2,"Furnace":1,"Smoker":1,"Barrel":3}, all matched to their blocks: yes
+  sign @13,3,12: "WAYSTONE\nCAMP #07B"
+  sign @13,3,20: "EXPEDITION CAMP\n#07B"
+  banner @4,5,10: base 1, patterns [{"Color":11,"Pattern":"mc"},{"Color":0,"Pattern":"bo"}]
+  banner @5,5,4: base 11, patterns [{"Color":1,"Pattern":"cr"},{"Color":0,"Pattern":"bo"}]
+  banner @7,5,10: base 11, patterns [{"Color":1,"Pattern":"cr"},{"Color":0,"Pattern":"bo"}]
+  banner @10,5,4: base 4, patterns [{"Color":15,"Pattern":"mc"},{"Color":3,"Pattern":"bo"}]
+  banner @10,5,20: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  banner @13,5,10: base 4, patterns [{"Color":15,"Pattern":"mc"},{"Color":3,"Pattern":"bo"}]
+  banner @15,5,4: base 15, patterns [{"Color":1,"Pattern":"sc"},{"Color":3,"Pattern":"bo"}]
+  banner @16,5,10: base 15, patterns [{"Color":1,"Pattern":"sc"},{"Color":3,"Pattern":"bo"}]
+  bed half @3,3,4: color 11
+  bed half @3,3,8: color 11
+  bed half @4,3,4: color 11
+  bed half @4,3,8: color 11
+  plaza center open to the sky all the way up: true
+  inside light levels: 9,10,11,12,13,14,15 (hostile mobs only spawn at block light 0 in Bedrock)
+  spruce fence (1.5 high) all round the yard with lantern posts; the longhouse has stone brick footings, spruce plank walls and a spruce door
+detail checks:
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z13..15) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: stone_bricks
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,12 "WAYSTONE / CAMP #07B"
+  OK  straight, level, open walk from the gate to the plaza (6 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #07B" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (203 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 491 walkable blocks (258 inside, 233 apron/roof/wall tops), lowest light 4 (inside 9); 0 at light 0
+  OK  longhouse: stone brick footing, spruce walls, dark oak log posts and top plate
+  OK  stepped dark oak roof with snow on every step, ridge y10
+  OK  central sunken fire pit with a smoke hole in the ridge
+  OK  7 shield banners (4 outside, 3 inside) plus the expedition banner
+  OK  2 beds, chest, crafting table, furnace + smoker
+  OK  two carved posts flanking the plaza
+  OK  landmark: tall carved gable post at the east end to y13 with lantern horns and crown
+materials (Survival, stacks of 64):
+  stone                                         771  = 12 stacks + 3
+  snow                                          282  = 4 stacks + 26
+  dark_oak_planks                               145  = 2 stacks + 17
+  snow_layer                                    135  = 2 stacks + 7
+  spruce_planks                                 134  = 2 stacks + 6
+  cobblestone                                   128  = 2 stacks + 0
+  dark_oak_log                                  111  = 1 stack + 47
+  stone_bricks                                   86  = 1 stack + 22
+  spruce_fence                                   81  = 1 stack + 17
+  dark_oak_stairs                                48  = 0 stacks + 48
+  lantern                                        45  = 0 stacks + 45
+  mossy_cobblestone                              13  = 0 stacks + 13
+  chiseled_stone_bricks                          10  = 0 stacks + 10
+  banner (white, blue border + roundel; loom)     8  = 0 stacks + 8
+  spruce_stairs                                   8  = 0 stacks + 8
+  chain                                           7  = 0 stacks + 7
+  glass_pane                                      6  = 0 stacks + 6
+  dark_oak_fence                                  6  = 0 stacks + 6
+  gravel                                          6  = 0 stacks + 6
+  red_carpet                                      5  = 0 stacks + 5
+  spruce_log                                      4  = 0 stacks + 4
+  stripped_dark_oak_log                           4  = 0 stacks + 4
+  stone_brick_wall                                4  = 0 stacks + 4
+  spruce_fence_gate                               3  = 0 stacks + 3
+  spruce_slab                                     3  = 0 stacks + 3
+  barrel                                          3  = 0 stacks + 3
+  hay_block                                       3  = 0 stacks + 3
+  bed (blue)                                      2  = 0 stacks + 2
+  spruce_door                                     2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  chest                                           1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  stone_brick_slab                                1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  total: 2071 blocks

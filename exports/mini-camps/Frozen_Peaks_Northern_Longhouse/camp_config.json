@@ -1,0 +1,110 @@
+{
+  "name": "Frozen_Peaks_Northern_Longhouse",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Frozen_Peaks_Northern_Longhouse",
+  "number": "#07B",
+  "floorY": 2,
+  "plazaCenter": [
+    10,
+    14
+  ],
+  "gate": [
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      11,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      9,
+      17
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "dark_oak_planks",
+    "dark_oak_stairs",
+    "spruce_planks",
+    "snow_layer",
+    "dark_oak_log",
+    "stripped_dark_oak_log",
+    "lantern",
+    "dark_oak_fence",
+    "iron_chain"
+  ],
+  "roofFromY": 6,
+  "wallNote": "spruce fence (1.5 high) all round the yard with lantern posts; the longhouse has stone brick footings, spruce plank walls and a spruce door",
+  "story": [
+    "Northern traders who crossed the peaks each winter raised this longhouse at the head of the pass, hung their clan shields along the walls and never let the fire in the middle of the hall go out.",
+    "From the slopes you will see the tall carved gable post with its lantern horns; come through the gate and the Waystone stands in the front yard between the two carved posts, the hall door straight ahead."
+  ],
+  "extraChecks": [
+    {
+      "label": "longhouse: stone brick footing, spruce walls, dark oak log posts and top plate",
+      "expr": "['stone_bricks','mossy_cobblestone'].includes(N(5,3,3)) && N(3,4,3)==='spruce_planks' && N(6,4,3)==='dark_oak_log' && N(8,6,3)==='dark_oak_log'"
+    },
+    {
+      "label": "stepped dark oak roof with snow on every step, ridge y10",
+      "expr": "[3,4,5,7,8,9].every(z=>N(5,{3:7,4:8,5:9,7:9,8:8,9:7}[z],z)==='dark_oak_planks' && N(5,{3:7,4:8,5:9,7:9,8:8,9:7}[z]+1,z)==='snow_layer') && N(5,10,6)==='spruce_planks' && N(5,6,2)==='dark_oak_stairs'"
+    },
+    {
+      "label": "central sunken fire pit with a smoke hole in the ridge",
+      "expr": "N(10,2,6)==='campfire' && N(9,2,5)==='cobblestone' && N(10,10,6)==='air' && N(10,3,6)==='air'"
+    },
+    {
+      "label": "7 shield banners (4 outside, 3 inside) plus the expedition banner",
+      "expr": "[4,7,13,16].every(x=>N(x,5,10)==='wall_banner') && [5,10,15].every(x=>N(x,5,4)==='wall_banner') && N(10,5,20)==='wall_banner'"
+    },
+    {
+      "label": "2 beds, chest, crafting table, furnace + smoker",
+      "expr": "N(4,3,4)==='bed' && N(3,3,8)==='bed' && N(3,3,6)==='chest' && N(17,3,4)==='crafting_table' && N(17,3,5)==='furnace' && N(17,3,6)==='smoker'"
+    },
+    {
+      "label": "two carved posts flanking the plaza",
+      "expr": "[6,14].every(x=>N(x,4,14)==='dark_oak_log' && N(x,6,14)==='stripped_dark_oak_log' && N(x,10,14)==='lantern')"
+    },
+    {
+      "label": "landmark: tall carved gable post at the east end to y13 with lantern horns and crown",
+      "expr": "[3,4,5,6,8,9,10,12,13].every(y=>N(19,y,6)==='dark_oak_log') && N(19,14,6)==='lantern' && N(19,13,5)==='lantern' && N(19,13,7)==='lantern' && SY < 16"
+    }
+  ],
+  "notes": [
+    "Tier 3: spruce (planks, logs, stairs, slabs, fence, gates, door), dark oak (planks, logs, stripped logs, stairs, fence), stone, cobblestone, mossy cobblestone, stone bricks, chiseled stone bricks, snow, glass panes, lanterns. 21 x 21 footprint.",
+    "Ground: stone / cobblestone skirt (y 0..1), snow floor at y 2, gravel and cobble path from the gate to the door.",
+    "Longhouse (x 2..18, z 3..9): stone brick / mossy footing, spruce plank walls between dark oak log posts, dark oak log top plate and 2 tie beams, 6 glass pane windows, spruce door at (10,3,9) under a little log porch with 2 lanterns.",
+    "Roof: stepped dark oak planks from the eaves (dark oak stairs at y 6) to a spruce ridge at y 10, a snow layer on every step; overhangs one block at both gables. Smoke hole in the ridge over the fire.",
+    "Inside: sunken central fire pit (campfire set into a cobble hearth) with spruce benches; west end: 2 blue beds, red rug, chest; east end: crafting table, furnace, smoker, 2 barrels; long table with a lantern; lanterns on chains from the roof.",
+    "Shield banners: 4 on the south wall outside, 3 inside on the north wall (red / gold, gold / red saltire, blue / white boss, white / red cross).",
+    "Waystone Plaza: front yard between two carved dark oak posts (x 8..12, z 12..16), spruce / chiseled stone brick border, stone brick centre with open sky above, lanterns on 4 stone brick wall posts at the corners; WAYSTONE / CAMP #07B sign at (13,3,12).",
+    "Yard: woodpile, hay, barrel, 9 fence lamp posts, snow drifts; spruce fence round the edge.",
+    "Landmark: tall carved dark oak gable post at the east end (x 19) rising from the ground to y 13 through the roof overhang, stripped bands, dragon-head stair horns with lanterns at y 13, a lantern crown at y 14 and 2 hanging lanterns; a shorter carved post at the west gable.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #07B at (13,3,20).",
+    "Placing it: any snowy flat; the gate faces south."
+  ]
+}
