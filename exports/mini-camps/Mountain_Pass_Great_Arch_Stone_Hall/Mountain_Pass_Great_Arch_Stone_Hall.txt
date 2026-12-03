@@ -1,0 +1,89 @@
+EXPEDITION MINI CAMP #06B: Mountain_Pass_Great_Arch_Stone_Hall
+
+STORY HOOK
+Miners who found the pass blocked by snow carved this hall straight into the mountain, behind an arch tall enough to bring a laden wagon through, and kept a forge burning in the corner all winter.
+From the valley you will see the arch of lanterns glowing on the cliff; walk in under the great arch and the Waystone is right there under the arch, with the long table and the forge beyond.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 11) from the structure origin, i.e. standing on the floor block (10, 2, 11),
+          in the middle of the 3x3 air square x 9..11, z 10..12. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 3: deepslate (cobbled, polished, bricks, cracked, tiles, chiseled), stone, tuff, andesite, chiseled stone bricks, waxed copper (block, cut, lanterns), spruce, iron chains, blast furnace, smithing table, anvil, grindstone. 21 x 21 footprint.
+- Cliff (z 0..14): layered deepslate, tuff, stone and andesite up to y 12 at the face (y 13 behind), grass with snow drifts on top with 12 lanterns; a polished deepslate wall railing along the cliff edge at y 13.
+- Courtyard (z 15..20): 2-block cobbled deepslate skirt, stone / gravel / andesite floor at y 2; cobbled deepslate wall round it; entrance: 3 spruce fence gates between polished deepslate pillars with copper lanterns (x 9..11, z 19). Polished deepslate path straight through the arch.
+- Great arch (x 7..13 in the deepslate brick face at z 14): round top 7 high, double ring of polished deepslate voussoirs, chiseled deepslate keystone, an expedition banner on each jamb.
+- Hall (x 3..17, z 2..13, y 3..10): polished deepslate / deepslate tile floor, deepslate brick walls with a polished wainscot and an upside-down stair corbel ring, brick ceiling at y 11; 6 carved pillars (chiseled deepslate, tiles, copper band, chiseled stone brick capital with stair brackets); 7 copper lanterns on chains.
+- Waystone Plaza: 5x5 just inside the great doors (x 8..12, z 9..13), under the arch, cut copper / deepslate brick checker border, polished deepslate centre (8 blocks of headroom), copper lanterns on 4 deepslate wall posts; WAYSTONE / CAMP #06B sign at (13,3,13).
+- Forge corner (north-west): blast furnace, 2 campfires as the forge fire under a deepslate brick hood, smithing table, anvil, grindstone, quench cauldron, barrel, 2 lanterns on chains.
+- East side: 2 blue beds on a red rug, chest, 2 barrels, crafting table, furnace. Centre: a long polished deepslate feast table with 10 spruce stair seats and 2 lanterns.
+- Landmark: 7 copper lanterns on polished deepslate ledges stepping up the cliff face in an arch over the doorway, plus a row of 7 lanterns on the cliff-edge railing at y 14.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #06B at (13,3,20).
+- Placing it: push the cliff (north) into a mountainside; the courtyard faces the valley.
+
+SURVIVAL MATERIALS (stacks of 64)
+  cobbled_deepslate                             906  = 14 stacks + 10
+  deepslate_bricks                              553  = 8 stacks + 41
+  stone                                         538  = 8 stacks + 26
+  grass_block                                   315  = 4 stacks + 59
+  deepslate                                     270  = 4 stacks + 14
+  polished_deepslate                            185  = 2 stacks + 57
+  tuff                                          132  = 2 stacks + 4
+  deepslate_tiles                                96  = 1 stack + 32
+  andesite                                       77  = 1 stack + 13
+  snow_layer                                     45  = 0 stacks + 45
+  cracked_deepslate_bricks                       40  = 0 stacks + 40
+  deepslate_brick_stairs                         37  = 0 stacks + 37
+  lantern                                        32  = 0 stacks + 32
+  polished_deepslate_wall                        29  = 0 stacks + 29
+  cobbled_deepslate_wall                         24  = 0 stacks + 24
+  polished_deepslate_stairs                      24  = 0 stacks + 24
+  chain                                          22  = 0 stacks + 22
+  waxed_copper_lantern                           21  = 0 stacks + 21
+  spruce_stairs                                  14  = 0 stacks + 14
+  gravel                                         13  = 0 stacks + 13
+  polished_deepslate_slab                        12  = 0 stacks + 12
+  chiseled_deepslate                              8  = 0 stacks + 8
+  waxed_cut_copper                                8  = 0 stacks + 8
+  waxed_copper                                    6  = 0 stacks + 6
+  chiseled_stone_bricks                           6  = 0 stacks + 6
+  red_carpet                                      5  = 0 stacks + 5
+  barrel                                          4  = 0 stacks + 4
+  banner (white, blue border + roundel; loom)     3  = 0 stacks + 3
+  spruce_fence_gate                               3  = 0 stacks + 3
+  campfire                                        2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  hay_block                                       1  = 0 stacks + 1
+  blast_furnace                                   1  = 0 stacks + 1
+  smithing_table                                  1  = 0 stacks + 1
+  grindstone                                      1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  anvil                                           1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  total: 3443
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z10..12) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: polished_deepslate
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,13 "WAYSTONE / CAMP #06B"
+  OK  straight, level, open walk from the gate to the plaza (15 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #06B" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 2, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (245 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 565 walkable blocks (408 inside, 157 apron/roof/wall tops), lowest light 7 (inside 7); 0 at light 0
+  OK  cliff face with a great deepslate arch 7 wide and 7 high, chiseled keystone
+  OK  hall carved into the rock (y3..10), deepslate brick lining, ceiling at y11
+  OK  6 carved pillars (chiseled deepslate, tiles, copper band, chiseled stone capital)
+  OK  forge corner: blast furnace, campfire forge under a brick hood, smithing table, anvil, grindstone, quench cauldron
+  OK  2 beds, chest, crafting table, furnace (east side)
+  OK  landmark: copper lanterns on ledges stepping up the cliff above the arch, and a lantern row on the cliff edge

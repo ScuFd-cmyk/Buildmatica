@@ -1,0 +1,145 @@
+file: Mountain_Pass_Great_Arch_Stone_Hall.mcstructure (62052 bytes)
+format_version: 1
+size: [21, 15, 21]  (footprint 21 x 21, height 15)
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 6615 (expected 6615), layer1 all -1: true
+entities: 0
+palette: 60 entries
+  [0] minecraft:cobbled_deepslate {}
+  [1] minecraft:deepslate {"pillar_axis":"y"}
+  [2] minecraft:tuff {}
+  [3] minecraft:andesite {}
+  [4] minecraft:stone {}
+  [5] minecraft:air {}
+  [6] minecraft:cobbled_deepslate_wall {"wall_connection_type_east":"none","wall_connection_type_north":"tall","wall_connection_type_south":"tall","wall_connection_type_west":"none","wall_post_bit":1}
+  [7] minecraft:cobbled_deepslate_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":0}
+  [8] minecraft:cobbled_deepslate_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"tall","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [9] minecraft:lantern {"hanging":0}
+  [10] minecraft:grass_block {}
+  [11] minecraft:snow_layer {"covered_bit":0,"height":1}
+  [12] minecraft:polished_deepslate_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [13] minecraft:cobbled_deepslate_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":0}
+  [14] minecraft:polished_deepslate_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"tall","wall_post_bit":1}
+  [15] minecraft:gravel {}
+  [16] minecraft:polished_deepslate {}
+  [17] minecraft:deepslate_bricks {}
+  [18] minecraft:hay_block {"deprecated":0,"pillar_axis":"y"}
+  [19] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [20] minecraft:cracked_deepslate_bricks {}
+  [21] minecraft:polished_deepslate_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":0}
+  [22] minecraft:deepslate_tiles {}
+  [23] minecraft:blast_furnace {"minecraft:cardinal_direction":"east"}
+  [24] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"east"}
+  [25] minecraft:smithing_table {}
+  [26] minecraft:barrel {"facing_direction":1,"open_bit":0}
+  [27] minecraft:polished_deepslate_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [28] minecraft:deepslate_brick_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":0}
+  [29] minecraft:polished_deepslate_slab {"minecraft:vertical_half":"top"}
+  [30] minecraft:waxed_copper_lantern {"hanging":0}
+  [31] minecraft:deepslate_brick_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":1}
+  [32] minecraft:grindstone {"attachment":"standing","direction":1}
+  [33] minecraft:cobbled_deepslate_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"tall","wall_post_bit":1}
+  [34] minecraft:lantern {"hanging":1}
+  [35] minecraft:iron_chain {"pillar_axis":"y"}
+  [36] minecraft:waxed_copper_lantern {"hanging":1}
+  [37] minecraft:cauldron {"cauldron_liquid":"water","fill_level":6}
+  [38] minecraft:anvil {"minecraft:cardinal_direction":"east"}
+  [39] minecraft:deepslate_brick_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":3}
+  [40] minecraft:polished_deepslate_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":0}
+  [41] minecraft:chiseled_deepslate {}
+  [42] minecraft:wall_banner {"facing_direction":3}
+  [43] minecraft:waxed_copper {}
+  [44] minecraft:chiseled_stone_bricks {}
+  [45] minecraft:polished_deepslate_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":2}
+  [46] minecraft:polished_deepslate_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":3}
+  [47] minecraft:polished_deepslate_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":1}
+  [48] minecraft:waxed_cut_copper {}
+  [49] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3}
+  [50] minecraft:spruce_fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"south","open_bit":0}
+  [51] minecraft:spruce_standing_sign {"ground_sign_direction":0}
+  [52] minecraft:red_carpet {}
+  [53] minecraft:bed {"direction":3,"head_piece_bit":0,"occupied_bit":0}
+  [54] minecraft:bed {"direction":3,"head_piece_bit":1,"occupied_bit":0}
+  [55] minecraft:chest {"minecraft:cardinal_direction":"west"}
+  [56] minecraft:crafting_table {}
+  [57] minecraft:furnace {"minecraft:cardinal_direction":"west"}
+  [58] minecraft:cobbled_deepslate_wall {"wall_connection_type_east":"none","wall_connection_type_north":"tall","wall_connection_type_south":"none","wall_connection_type_west":"tall","wall_post_bit":1}
+  [59] minecraft:polished_deepslate_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1}
+block_position_data: 16 block entities {"BlastFurnace":1,"Barrel":4,"Banner":3,"Sign":2,"Bed":4,"Chest":1,"Furnace":1}, all matched to their blocks: 1 problems
+  sign @13,3,13: "WAYSTONE\nCAMP #06B"
+  sign @13,3,20: "EXPEDITION CAMP\n#06B"
+  banner @6,6,15: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  banner @10,5,20: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  banner @14,6,15: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  bed half @16,3,2: color 11
+  bed half @16,3,5: color 11
+  bed half @17,3,2: color 11
+  bed half @17,3,5: color 11
+  plaza center open to the sky all the way up: false
+  inside light levels: 7,8,9,10,11,12,13,14,15 (hostile mobs only spawn at block light 0 in Bedrock)
+  the cliff closes the north; cobbled deepslate + cobbled deepslate wall (2 high) round the courtyard; deepslate wall railing along the cliff edge above the arch
+detail checks:
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z10..12) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: polished_deepslate
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,13 "WAYSTONE / CAMP #06B"
+  OK  straight, level, open walk from the gate to the plaza (15 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #06B" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 2, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (245 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 565 walkable blocks (408 inside, 157 apron/roof/wall tops), lowest light 7 (inside 7); 0 at light 0
+  OK  cliff face with a great deepslate arch 7 wide and 7 high, chiseled keystone
+  OK  hall carved into the rock (y3..10), deepslate brick lining, ceiling at y11
+  OK  6 carved pillars (chiseled deepslate, tiles, copper band, chiseled stone capital)
+  OK  forge corner: blast furnace, campfire forge under a brick hood, smithing table, anvil, grindstone, quench cauldron
+  OK  2 beds, chest, crafting table, furnace (east side)
+  OK  landmark: copper lanterns on ledges stepping up the cliff above the arch, and a lantern row on the cliff edge
+materials (Survival, stacks of 64):
+  cobbled_deepslate                             906  = 14 stacks + 10
+  deepslate_bricks                              553  = 8 stacks + 41
+  stone                                         538  = 8 stacks + 26
+  grass_block                                   315  = 4 stacks + 59
+  deepslate                                     270  = 4 stacks + 14
+  polished_deepslate                            185  = 2 stacks + 57
+  tuff                                          132  = 2 stacks + 4
+  deepslate_tiles                                96  = 1 stack + 32
+  andesite                                       77  = 1 stack + 13
+  snow_layer                                     45  = 0 stacks + 45
+  cracked_deepslate_bricks                       40  = 0 stacks + 40
+  deepslate_brick_stairs                         37  = 0 stacks + 37
+  lantern                                        32  = 0 stacks + 32
+  polished_deepslate_wall                        29  = 0 stacks + 29
+  cobbled_deepslate_wall                         24  = 0 stacks + 24
+  polished_deepslate_stairs                      24  = 0 stacks + 24
+  chain                                          22  = 0 stacks + 22
+  waxed_copper_lantern                           21  = 0 stacks + 21
+  spruce_stairs                                  14  = 0 stacks + 14
+  gravel                                         13  = 0 stacks + 13
+  polished_deepslate_slab                        12  = 0 stacks + 12
+  chiseled_deepslate                              8  = 0 stacks + 8
+  waxed_cut_copper                                8  = 0 stacks + 8
+  waxed_copper                                    6  = 0 stacks + 6
+  chiseled_stone_bricks                           6  = 0 stacks + 6
+  red_carpet                                      5  = 0 stacks + 5
+  barrel                                          4  = 0 stacks + 4
+  banner (white, blue border + roundel; loom)     3  = 0 stacks + 3
+  spruce_fence_gate                               3  = 0 stacks + 3
+  campfire                                        2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  hay_block                                       1  = 0 stacks + 1
+  blast_furnace                                   1  = 0 stacks + 1
+  smithing_table                                  1  = 0 stacks + 1
+  grindstone                                      1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  anvil                                           1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  total: 3443 blocks

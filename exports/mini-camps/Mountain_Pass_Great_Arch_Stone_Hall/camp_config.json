@@ -1,0 +1,147 @@
+{
+  "name": "Mountain_Pass_Great_Arch_Stone_Hall",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Mountain_Pass_Great_Arch_Stone_Hall",
+  "number": "#06B",
+  "floorY": 2,
+  "plazaCenter": [
+    10,
+    11
+  ],
+  "gate": [
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      11,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      9,
+      14
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      9,
+      15
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      11,
+      15
+    ],
+    [
+      9,
+      16
+    ],
+    [
+      10,
+      16
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      9,
+      17
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "stone",
+    "andesite",
+    "deepslate",
+    "tuff",
+    "grass_block",
+    "snow_layer",
+    "deepslate_bricks",
+    "cracked_deepslate_bricks",
+    "polished_deepslate",
+    "chiseled_deepslate",
+    "polished_deepslate_wall",
+    "lantern",
+    "waxed_copper_lantern",
+    "polished_deepslate_slab"
+  ],
+  "roofFromY": 11,
+  "story": [
+    "Miners who found the pass blocked by snow carved this hall straight into the mountain, behind an arch tall enough to bring a laden wagon through, and kept a forge burning in the corner all winter.",
+    "From the valley you will see the arch of lanterns glowing on the cliff; walk in under the great arch and the Waystone is right there under the arch, with the long table and the forge beyond."
+  ],
+  "extraChecks": [
+    {
+      "label": "cliff face with a great deepslate arch 7 wide and 7 high, chiseled keystone",
+      "expr": "[7,8,9,10,11,12,13].every(x=>N(x,3,14)==='air' && N(x,7,14)==='air') && N(10,9,14)==='air' && N(10,10,14)==='chiseled_deepslate' && N(6,5,14)==='polished_deepslate' && N(14,5,14)==='polished_deepslate' && N(10,12,14)!=='air' && N(10,12,6)!=='air'"
+    },
+    {
+      "label": "hall carved into the rock (y3..10), deepslate brick lining, ceiling at y11",
+      "expr": "N(10,10,6)==='air' && N(10,11,6)==='deepslate_bricks' && N(2,6,6).includes('deepslate') && N(10,6,1).includes('deepslate')"
+    },
+    {
+      "label": "6 carved pillars (chiseled deepslate, tiles, copper band, chiseled stone capital)",
+      "expr": "[6,14].every(x=>[4,8,12].every(z=>N(x,4,z)==='deepslate_tiles' && N(x,5,z)==='chiseled_deepslate' && N(x,7,z)==='waxed_copper' && N(x,9,z)==='chiseled_stone_bricks'))"
+    },
+    {
+      "label": "forge corner: blast furnace, campfire forge under a brick hood, smithing table, anvil, grindstone, quench cauldron",
+      "expr": "N(3,3,2)==='blast_furnace' && N(3,3,3)==='campfire' && N(3,6,3)==='deepslate_bricks' && N(3,3,5)==='smithing_table' && N(5,3,3)==='anvil' && N(4,3,2)==='grindstone' && N(5,3,2)==='cauldron'"
+    },
+    {
+      "label": "2 beds, chest, crafting table, furnace (east side)",
+      "expr": "N(16,3,2)==='bed' && N(17,3,5)==='bed' && N(17,3,4)==='chest' && N(17,3,7)==='crafting_table' && N(17,3,8)==='furnace'"
+    },
+    {
+      "label": "landmark: copper lanterns on ledges stepping up the cliff above the arch, and a lantern row on the cliff edge",
+      "expr": "[[5,10],[7,12],[10,13],[13,12],[15,10]].every(([x,y])=>N(x,y,15)==='waxed_copper_lantern' && N(x,y-1,15)==='polished_deepslate_slab') && N(10,14,14)==='waxed_copper_lantern' && N(4,14,14)==='lantern' && SY < 16"
+    }
+  ],
+  "notes": [
+    "Tier 3: deepslate (cobbled, polished, bricks, cracked, tiles, chiseled), stone, tuff, andesite, chiseled stone bricks, waxed copper (block, cut, lanterns), spruce, iron chains, blast furnace, smithing table, anvil, grindstone. 21 x 21 footprint.",
+    "Cliff (z 0..14): layered deepslate, tuff, stone and andesite up to y 12 at the face (y 13 behind), grass with snow drifts on top with 12 lanterns; a polished deepslate wall railing along the cliff edge at y 13.",
+    "Courtyard (z 15..20): 2-block cobbled deepslate skirt, stone / gravel / andesite floor at y 2; cobbled deepslate wall round it; entrance: 3 spruce fence gates between polished deepslate pillars with copper lanterns (x 9..11, z 19). Polished deepslate path straight through the arch.",
+    "Great arch (x 7..13 in the deepslate brick face at z 14): round top 7 high, double ring of polished deepslate voussoirs, chiseled deepslate keystone, an expedition banner on each jamb.",
+    "Hall (x 3..17, z 2..13, y 3..10): polished deepslate / deepslate tile floor, deepslate brick walls with a polished wainscot and an upside-down stair corbel ring, brick ceiling at y 11; 6 carved pillars (chiseled deepslate, tiles, copper band, chiseled stone brick capital with stair brackets); 7 copper lanterns on chains.",
+    "Waystone Plaza: 5x5 just inside the great doors (x 8..12, z 9..13), under the arch, cut copper / deepslate brick checker border, polished deepslate centre (8 blocks of headroom), copper lanterns on 4 deepslate wall posts; WAYSTONE / CAMP #06B sign at (13,3,13).",
+    "Forge corner (north-west): blast furnace, 2 campfires as the forge fire under a deepslate brick hood, smithing table, anvil, grindstone, quench cauldron, barrel, 2 lanterns on chains.",
+    "East side: 2 blue beds on a red rug, chest, 2 barrels, crafting table, furnace. Centre: a long polished deepslate feast table with 10 spruce stair seats and 2 lanterns.",
+    "Landmark: 7 copper lanterns on polished deepslate ledges stepping up the cliff face in an arch over the doorway, plus a row of 7 lanterns on the cliff-edge railing at y 14.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #06B at (13,3,20).",
+    "Placing it: push the cliff (north) into a mountainside; the courtyard faces the valley."
+  ],
+  "wallNote": "the cliff closes the north; cobbled deepslate + cobbled deepslate wall (2 high) round the courtyard; deepslate wall railing along the cliff edge above the arch"
+}
