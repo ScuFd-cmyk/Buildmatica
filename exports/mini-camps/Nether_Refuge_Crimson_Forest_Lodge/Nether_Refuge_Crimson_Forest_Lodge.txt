@@ -1,0 +1,99 @@
+EXPEDITION MINI CAMP #09B: Nether_Refuge_Crimson_Forest_Lodge
+
+STORY HOOK
+Expedition foresters who followed the BetterNether trails into the crimson forests built a lodge that looks like any other blackstone ruin from outside, but inside is warm crimson and warped wood under a tall vaulted hall lit by shroomlights.
+From the forest you will see the glowing shroomlight lantern tower on the corner of the lodge; come through the iron door and walk up the red runner, and the Waystone stands under the high vault in the middle of the hall.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 11) from the structure origin, i.e. standing on the floor block (10, 2, 11),
+          in the middle of the 3x3 air square x 9..11, z 10..12. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 4, for INSIDE the Nether: blackstone (plain, polished, bricks, cracked, chiseled, gilded), nether bricks (plain, red, chiseled, stairs, fence), crimson and warped planks / slabs / stairs / fence, stripped crimson and warped stems, nether wart and warped wart blocks, shroomlights, basalt, soul soil, iron door. 21 x 21 footprint.
+- Ghast-proof shell: outer walls x 0..20 / z 0..19 (y 3..7) of polished blackstone bricks, blackstone, cracked bricks and nether brick with chiseled pilasters and a red nether brick band; nether brick rim at y 8; blackstone slab roof decks at y 9 (aisles) and y 11 (nave) with blackstone brick wall parapets; nave clerestory walls of the same stone. NO glass and no wooden doors; the only opening is an iron door at (10,3,19) with buttons outside (11,4,20) and inside (9,4,17).
+- Planks only inside: a lining of crimson and warped planks with stripped crimson stem posts covers the inner face of every wall; plank ceilings in the aisles sit under the stone roof.
+- Spawn-proof: every open floor cell inside is a bottom slab (crimson, warped, polished blackstone), as are the roof decks.
+- NO beds and NO respawn anchor (sign: respawn at the hub, then take the waystone).
+- Waystone Plaza: under the high vaulted nave (x 8..12, z 9..13): 7 clear blocks up to a stepped nether brick vault with shroomlights set in the ceiling; gilded blackstone corners; shroomlights on 4 blackstone brick wall posts; WAYSTONE / CAMP #09B sign at (13,3,13). A red runner leads straight to it from the iron door.
+- Arcades: stripped warped stem columns with chiseled capitals and upside-down blackstone brick stair arches separate the nave from the side aisles.
+- West aisle: campfire nook with crimson and warped stair seats and a crimson fence; double chest, 2 barrels, brewing stand, water cauldron, a warped table with seats, signs. East aisle: crafting table, furnace, smoker, blast furnace, smithing table, anvil, chest, barrel, a corner of nether wart blocks.
+- Light: 8 shroomlights in the aisle ceilings, 5 in the vault, 4 on the plaza posts, 3 on posts outside the door, plus the campfire.
+- Landmark: shroomlight lantern tower on the south-east corner (x 17..20, z 16..19): a blackstone base on the roof, then a 2 x 2 x 3 core of shroomlights inside a nether brick post and fence cage (y 11..13), capped with chiseled nether bricks and slabs at y 14.
+- Series signature: real banner (white, blue border + roundel) over the iron door at (10,5,20); spruce sign EXPEDITION CAMP / #09B at (13,3,20).
+- Placing it: in a crimson or warped forest clearing on flat ground; the door faces south. The apron row (z 20) is open, everything else is under the roof.
+
+SURVIVAL MATERIALS (stacks of 64)
+  blackstone                                    596  = 9 stacks + 20
+  basalt                                        441  = 6 stacks + 57
+  polished_blackstone_brick_slab                353  = 5 stacks + 33
+  crimson_planks                                298  = 4 stacks + 42
+  nether_brick                                  274  = 4 stacks + 18
+  polished_blackstone_bricks                    238  = 3 stacks + 46
+  warped_planks                                 158  = 2 stacks + 30
+  polished_blackstone_brick_wall                114  = 1 stack + 50
+  soul_soil                                     111  = 1 stack + 47
+  chiseled_polished_blackstone                  103  = 1 stack + 39
+  stripped_crimson_stem                          92  = 1 stack + 28
+  warped_slab                                    90  = 1 stack + 26
+  crimson_slab                                   83  = 1 stack + 19
+  nether_brick_stairs                            64  = 1 stack + 0
+  red_nether_brick                               62  = 0 stacks + 62
+  polished_blackstone_slab                       53  = 0 stacks + 53
+  cracked_polished_blackstone_bricks             48  = 0 stacks + 48
+  stripped_warped_stem                           36  = 0 stacks + 36
+  shroomlight                                    32  = 0 stacks + 32
+  nether_brick_fence                             24  = 0 stacks + 24
+  polished_blackstone_brick_stairs               20  = 0 stacks + 20
+  gilded_blackstone                               5  = 0 stacks + 5
+  crimson_stairs                                  4  = 0 stacks + 4
+  red_carpet                                      4  = 0 stacks + 4
+  cyan_carpet                                     4  = 0 stacks + 4
+  chiseled_nether_bricks                          4  = 0 stacks + 4
+  crimson_fence                                   3  = 0 stacks + 3
+  chest                                           3  = 0 stacks + 3
+  barrel                                          3  = 0 stacks + 3
+  warped_stairs                                   2  = 0 stacks + 2
+  crimson_wall_sign                               2  = 0 stacks + 2
+  polished_blackstone_button                      2  = 0 stacks + 2
+  iron_door                                       2  = 0 stacks + 2
+  nether_wart_block                               2  = 0 stacks + 2
+  brewing_stand                                   1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  warped_standing_sign                            1  = 0 stacks + 1
+  spruce_sign                                     1  = 0 stacks + 1
+  anvil                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  blast_furnace                                   1  = 0 stacks + 1
+  smithing_table                                  1  = 0 stacks + 1
+  warped_wart_block                               1  = 0 stacks + 1
+  total: 3343
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z10..12) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: polished_blackstone_slab
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,13 "WAYSTONE / CAMP #09B"
+  OK  straight, level, open walk from the gate to the plaza (5 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #09B" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has chest, crafting table, furnace/smoker, campfire: beds 0, chest 3, crafting_table 1, campfire 1, furnace 1, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (253 cells reachable)
+  OK  entrance closes with a gate: iron_door
+  OK  no dark spots: 574 walkable blocks (478 inside, 96 apron/roof/wall tops), lowest light 6 (inside 6); 0 at light 0
+  OK  ghast-proof: no glass, glass panes or wooden doors anywhere in the build
+  OK  blackstone / nether brick shell all round (y3..8), nether brick nave ceiling, slab roof decks over the aisles
+  OK  planks only on the inside: no crimson / warped wood on the outer walls or anywhere on the roof (y9 and up)
+  OK  spawn-proof interior: every open floor cell inside is a bottom slab
+  OK  NO beds, NO respawn anchor
+  OK  high vaulted nave over the plaza: 7 clear blocks (y3..9), stepped nether brick vault, shroomlights in the ceiling
+  OK  crimson / warped plank lining, stripped stem posts, arcades of stripped warped stem columns
+  OK  iron door with buttons; chest, crafting table, furnace, smoker; campfire nook
+  OK  landmark: shroomlight lantern tower (SE corner) - 2x2x3 shroomlight core in a nether brick cage, y11..13, cap at y14

@@ -1,0 +1,110 @@
+{
+  "name": "Nether_Refuge_Crimson_Forest_Lodge",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Nether_Refuge_Crimson_Forest_Lodge",
+  "number": "#09B",
+  "floorY": 2,
+  "nether": true,
+  "plazaCenter": [
+    10,
+    11
+  ],
+  "gate": [
+    [
+      10,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      11,
+      14
+    ],
+    [
+      11,
+      15
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      10,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "polished_blackstone_brick_slab",
+    "polished_blackstone_brick_wall",
+    "nether_brick",
+    "polished_blackstone_bricks",
+    "blackstone",
+    "cracked_polished_blackstone_bricks",
+    "chiseled_polished_blackstone",
+    "chiseled_nether_bricks",
+    "nether_brick_fence",
+    "shroomlight",
+    "red_nether_brick"
+  ],
+  "roofFromY": 9,
+  "wallNote": "fully enclosed: blackstone / polished blackstone brick / nether brick shell, crimson and warped planks lining the inside only, slab roofs with blackstone brick wall parapets; no glass anywhere; one iron door with buttons",
+  "story": [
+    "Expedition foresters who followed the BetterNether trails into the crimson forests built a lodge that looks like any other blackstone ruin from outside, but inside is warm crimson and warped wood under a tall vaulted hall lit by shroomlights.",
+    "From the forest you will see the glowing shroomlight lantern tower on the corner of the lodge; come through the iron door and walk up the red runner, and the Waystone stands under the high vault in the middle of the hall."
+  ],
+  "extraChecks": [
+    {
+      "label": "ghast-proof: no glass, glass panes or wooden doors anywhere in the build",
+      "expr": "(()=>{for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){const n=N(x,y,z);if(/glass|_door$/.test(n)&&n!=='iron_door')return false;}return true;})()"
+    },
+    {
+      "label": "blackstone / nether brick shell all round (y3..8), nether brick nave ceiling, slab roof decks over the aisles",
+      "expr": "(()=>{for(let x=0;x<=20;x++)for(let z=0;z<=19;z++){const w=x===0||x===20||z===0||z===19;if(w){for(let y=3;y<=8;y++){const n=N(x,y,z);if(!(/blackstone|basalt|nether_brick|iron_door/.test(n)))return false;}}}for(let x=7;x<=13;x++)for(let z=1;z<=18;z++)if(N(x,10,z)!=='nether_brick'&&N(x,10,z)!=='shroomlight')return false;for(let x=1;x<=19;x++)for(let z=1;z<=18;z++){if(x>=6&&x<=14)continue;if(!/slab|blackstone|nether/.test(N(x,9,z)))return false;}return true;})()"
+    },
+    {
+      "label": "planks only on the inside: no crimson / warped wood on the outer walls or anywhere on the roof (y9 and up)",
+      "expr": "(()=>{for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){const n=N(x,y,z);if(!/crimson|warped/.test(n)||/sign|wart/.test(n))continue;if(x===0||x===20||z===0||z===19)return false;if(y>=9&&!(x>=7&&x<=13&&y<=9))return false;}return true;})()"
+    },
+    {
+      "label": "spawn-proof interior: every open floor cell inside is a bottom slab",
+      "expr": "(()=>{for(let x=2;x<=18;x++)for(let z=2;z<=17;z++){if(N(x,3,z)==='air'&&!/slab/.test(N(x,2,z)))return false;}return true;})()"
+    },
+    {
+      "label": "NO beds, NO respawn anchor",
+      "expr": "(()=>{for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){if(/^bed$|respawn_anchor/.test(N(x,y,z)))return false;}return true;})()"
+    },
+    {
+      "label": "high vaulted nave over the plaza: 7 clear blocks (y3..9), stepped nether brick vault, shroomlights in the ceiling",
+      "expr": "[3,4,5,6,7,8,9].every(y=>N(10,y,11)==='air') && N(7,8,11)==='nether_brick_stairs' && N(8,9,11)==='nether_brick_stairs' && N(10,10,12)==='shroomlight' && N(10,10,9)==='shroomlight'"
+    },
+    {
+      "label": "crimson / warped plank lining, stripped stem posts, arcades of stripped warped stem columns",
+      "expr": "/crimson_planks|warped_planks|stripped_crimson_stem/.test(N(1,5,6)) && N(6,5,8)==='stripped_warped_stem' && N(6,7,9).includes('stairs') && N(3,8,7)==='shroomlight'"
+    },
+    {
+      "label": "iron door with buttons; chest, crafting table, furnace, smoker; campfire nook",
+      "expr": "N(10,3,19)==='iron_door' && N(11,4,20)==='polished_blackstone_button' && N(9,4,17)==='polished_blackstone_button' && N(18,3,3)==='crafting_table' && N(18,3,4)==='furnace' && N(18,3,5)==='smoker' && N(2,3,9)==='chest' && N(3,3,4)==='campfire'"
+    },
+    {
+      "label": "landmark: shroomlight lantern tower (SE corner) - 2x2x3 shroomlight core in a nether brick cage, y11..13, cap at y14",
+      "expr": "[11,12,13].every(y=>N(18,y,17)==='shroomlight' && N(19,y,18)==='shroomlight' && N(17,y,16)==='nether_brick' && N(18,y,16)==='nether_brick_fence') && N(17,14,16)==='chiseled_nether_bricks' && SY < 16"
+    }
+  ],
+  "notes": [
+    "Tier 4, for INSIDE the Nether: blackstone (plain, polished, bricks, cracked, chiseled, gilded), nether bricks (plain, red, chiseled, stairs, fence), crimson and warped planks / slabs / stairs / fence, stripped crimson and warped stems, nether wart and warped wart blocks, shroomlights, basalt, soul soil, iron door. 21 x 21 footprint.",
+    "Ghast-proof shell: outer walls x 0..20 / z 0..19 (y 3..7) of polished blackstone bricks, blackstone, cracked bricks and nether brick with chiseled pilasters and a red nether brick band; nether brick rim at y 8; blackstone slab roof decks at y 9 (aisles) and y 11 (nave) with blackstone brick wall parapets; nave clerestory walls of the same stone. NO glass and no wooden doors; the only opening is an iron door at (10,3,19) with buttons outside (11,4,20) and inside (9,4,17).",
+    "Planks only inside: a lining of crimson and warped planks with stripped crimson stem posts covers the inner face of every wall; plank ceilings in the aisles sit under the stone roof.",
+    "Spawn-proof: every open floor cell inside is a bottom slab (crimson, warped, polished blackstone), as are the roof decks.",
+    "NO beds and NO respawn anchor (sign: respawn at the hub, then take the waystone).",
+    "Waystone Plaza: under the high vaulted nave (x 8..12, z 9..13): 7 clear blocks up to a stepped nether brick vault with shroomlights set in the ceiling; gilded blackstone corners; shroomlights on 4 blackstone brick wall posts; WAYSTONE / CAMP #09B sign at (13,3,13). A red runner leads straight to it from the iron door.",
+    "Arcades: stripped warped stem columns with chiseled capitals and upside-down blackstone brick stair arches separate the nave from the side aisles.",
+    "West aisle: campfire nook with crimson and warped stair seats and a crimson fence; double chest, 2 barrels, brewing stand, water cauldron, a warped table with seats, signs. East aisle: crafting table, furnace, smoker, blast furnace, smithing table, anvil, chest, barrel, a corner of nether wart blocks.",
+    "Light: 8 shroomlights in the aisle ceilings, 5 in the vault, 4 on the plaza posts, 3 on posts outside the door, plus the campfire.",
+    "Landmark: shroomlight lantern tower on the south-east corner (x 17..20, z 16..19): a blackstone base on the roof, then a 2 x 2 x 3 core of shroomlights inside a nether brick post and fence cage (y 11..13), capped with chiseled nether bricks and slabs at y 14.",
+    "Series signature: real banner (white, blue border + roundel) over the iron door at (10,5,20); spruce sign EXPEDITION CAMP / #09B at (13,3,20).",
+    "Placing it: in a crimson or warped forest clearing on flat ground; the door faces south. The apron row (z 20) is open, everything else is under the roof."
+  ]
+}

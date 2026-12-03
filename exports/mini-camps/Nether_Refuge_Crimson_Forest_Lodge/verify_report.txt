@@ -1,0 +1,162 @@
+file: Nether_Refuge_Crimson_Forest_Lodge.mcstructure (64696 bytes)
+format_version: 1
+size: [21, 15, 21]  (footprint 21 x 21, height 15)
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 6615 (expected 6615), layer1 all -1: true
+entities: 0
+palette: 72 entries
+  [0] minecraft:basalt {"pillar_axis":"y"}
+  [1] minecraft:soul_soil {}
+  [2] minecraft:blackstone {}
+  [3] minecraft:chiseled_polished_blackstone {}
+  [4] minecraft:polished_blackstone_bricks {}
+  [5] minecraft:cracked_polished_blackstone_bricks {}
+  [6] minecraft:air {}
+  [7] minecraft:nether_brick {}
+  [8] minecraft:red_nether_brick {}
+  [9] minecraft:polished_blackstone_brick_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1}
+  [10] minecraft:polished_blackstone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":0}
+  [11] minecraft:polished_blackstone_brick_wall {"wall_connection_type_east":"short","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [12] minecraft:crimson_planks {}
+  [13] minecraft:stripped_crimson_stem {"pillar_axis":"y"}
+  [14] minecraft:warped_planks {}
+  [15] minecraft:polished_blackstone_brick_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":0}
+  [16] minecraft:polished_blackstone_brick_slab {"minecraft:vertical_half":"bottom"}
+  [17] minecraft:warped_slab {"minecraft:vertical_half":"bottom"}
+  [18] minecraft:crimson_slab {"minecraft:vertical_half":"bottom"}
+  [19] minecraft:crimson_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [20] minecraft:crimson_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [21] minecraft:chest {"minecraft:cardinal_direction":"east"}
+  [22] minecraft:barrel {"facing_direction":1,"open_bit":0}
+  [23] minecraft:brewing_stand {"brewing_stand_slot_a_bit":0,"brewing_stand_slot_b_bit":0,"brewing_stand_slot_c_bit":0}
+  [24] minecraft:cauldron {"cauldron_liquid":"water","fill_level":6}
+  [25] minecraft:warped_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3}
+  [26] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"east"}
+  [27] minecraft:warped_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [28] minecraft:crimson_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [29] minecraft:crimson_wall_sign {"facing_direction":3}
+  [30] minecraft:shroomlight {}
+  [31] minecraft:crimson_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [32] minecraft:warped_slab {"minecraft:vertical_half":"top"}
+  [33] minecraft:polished_blackstone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"tall","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [34] minecraft:stripped_warped_stem {"pillar_axis":"y"}
+  [35] minecraft:polished_blackstone_brick_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":3}
+  [36] minecraft:polished_blackstone_brick_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":2}
+  [37] minecraft:polished_blackstone_brick_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1}
+  [38] minecraft:polished_blackstone_brick_wall {"wall_connection_type_east":"short","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1}
+  [39] minecraft:polished_blackstone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1}
+  [40] minecraft:polished_blackstone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [41] minecraft:polished_blackstone_slab {"minecraft:vertical_half":"bottom"}
+  [42] minecraft:nether_brick_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":1}
+  [43] minecraft:polished_blackstone_brick_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [44] minecraft:gilded_blackstone {}
+  [45] minecraft:polished_blackstone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [46] minecraft:polished_blackstone_button {"button_pressed_bit":0,"facing_direction":2}
+  [47] minecraft:red_carpet {}
+  [48] minecraft:iron_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"north","open_bit":0,"upper_block_bit":0}
+  [49] minecraft:iron_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"north","open_bit":0,"upper_block_bit":1}
+  [50] minecraft:wall_banner {"facing_direction":3}
+  [51] minecraft:polished_blackstone_button {"button_pressed_bit":0,"facing_direction":3}
+  [52] minecraft:nether_brick_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":0}
+  [53] minecraft:warped_standing_sign {"ground_sign_direction":0}
+  [54] minecraft:spruce_standing_sign {"ground_sign_direction":0}
+  [55] minecraft:polished_blackstone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1}
+  [56] minecraft:cyan_carpet {}
+  [57] minecraft:anvil {"minecraft:cardinal_direction":"west"}
+  [58] minecraft:nether_wart_block {}
+  [59] minecraft:nether_brick_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [60] minecraft:nether_brick_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [61] minecraft:chiseled_nether_bricks {}
+  [62] minecraft:crafting_table {}
+  [63] minecraft:furnace {"minecraft:cardinal_direction":"west"}
+  [64] minecraft:smoker {"minecraft:cardinal_direction":"west"}
+  [65] minecraft:blast_furnace {"minecraft:cardinal_direction":"west"}
+  [66] minecraft:smithing_table {}
+  [67] minecraft:chest {"minecraft:cardinal_direction":"west"}
+  [68] minecraft:warped_wart_block {}
+  [69] minecraft:nether_brick_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [70] minecraft:nether_brick_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [71] minecraft:polished_blackstone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1}
+block_position_data: 15 block entities {"Chest":3,"Barrel":3,"BrewingStand":1,"Sign":4,"Banner":1,"Furnace":1,"Smoker":1,"BlastFurnace":1}, all matched to their blocks: 5 problems
+  sign @3,5,2: "CRIMSON LODGE\nBetterNether\nexpedition"
+  sign @5,5,2: "NO BEDS HERE!\nRespawn at hub,\nthen waystone"
+  sign @13,3,13: "WAYSTONE\nCAMP #09B"
+  sign @13,3,20: "EXPEDITION CAMP\n#09B"
+  banner @10,5,20: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  plaza center open to the sky all the way up: false
+  inside light levels: 6,7,8,9,10,11,12,13 (hostile mobs only spawn at block light 0 in Bedrock)
+  fully enclosed: blackstone / polished blackstone brick / nether brick shell, crimson and warped planks lining the inside only, slab roofs with blackstone brick wall parapets; no glass anywhere; one iron door with buttons
+detail checks:
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z10..12) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: polished_blackstone_slab
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,13 "WAYSTONE / CAMP #09B"
+  OK  straight, level, open walk from the gate to the plaza (5 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #09B" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has chest, crafting table, furnace/smoker, campfire: beds 0, chest 3, crafting_table 1, campfire 1, furnace 1, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (253 cells reachable)
+  OK  entrance closes with a gate: iron_door
+  OK  no dark spots: 574 walkable blocks (478 inside, 96 apron/roof/wall tops), lowest light 6 (inside 6); 0 at light 0
+  OK  ghast-proof: no glass, glass panes or wooden doors anywhere in the build
+  OK  blackstone / nether brick shell all round (y3..8), nether brick nave ceiling, slab roof decks over the aisles
+  OK  planks only on the inside: no crimson / warped wood on the outer walls or anywhere on the roof (y9 and up)
+  OK  spawn-proof interior: every open floor cell inside is a bottom slab
+  OK  NO beds, NO respawn anchor
+  OK  high vaulted nave over the plaza: 7 clear blocks (y3..9), stepped nether brick vault, shroomlights in the ceiling
+  OK  crimson / warped plank lining, stripped stem posts, arcades of stripped warped stem columns
+  OK  iron door with buttons; chest, crafting table, furnace, smoker; campfire nook
+  OK  landmark: shroomlight lantern tower (SE corner) - 2x2x3 shroomlight core in a nether brick cage, y11..13, cap at y14
+materials (Survival, stacks of 64):
+  blackstone                                    596  = 9 stacks + 20
+  basalt                                        441  = 6 stacks + 57
+  polished_blackstone_brick_slab                353  = 5 stacks + 33
+  crimson_planks                                298  = 4 stacks + 42
+  nether_brick                                  274  = 4 stacks + 18
+  polished_blackstone_bricks                    238  = 3 stacks + 46
+  warped_planks                                 158  = 2 stacks + 30
+  polished_blackstone_brick_wall                114  = 1 stack + 50
+  soul_soil                                     111  = 1 stack + 47
+  chiseled_polished_blackstone                  103  = 1 stack + 39
+  stripped_crimson_stem                          92  = 1 stack + 28
+  warped_slab                                    90  = 1 stack + 26
+  crimson_slab                                   83  = 1 stack + 19
+  nether_brick_stairs                            64  = 1 stack + 0
+  red_nether_brick                               62  = 0 stacks + 62
+  polished_blackstone_slab                       53  = 0 stacks + 53
+  cracked_polished_blackstone_bricks             48  = 0 stacks + 48
+  stripped_warped_stem                           36  = 0 stacks + 36
+  shroomlight                                    32  = 0 stacks + 32
+  nether_brick_fence                             24  = 0 stacks + 24
+  polished_blackstone_brick_stairs               20  = 0 stacks + 20
+  gilded_blackstone                               5  = 0 stacks + 5
+  crimson_stairs                                  4  = 0 stacks + 4
+  red_carpet                                      4  = 0 stacks + 4
+  cyan_carpet                                     4  = 0 stacks + 4
+  chiseled_nether_bricks                          4  = 0 stacks + 4
+  crimson_fence                                   3  = 0 stacks + 3
+  chest                                           3  = 0 stacks + 3
+  barrel                                          3  = 0 stacks + 3
+  warped_stairs                                   2  = 0 stacks + 2
+  crimson_wall_sign                               2  = 0 stacks + 2
+  polished_blackstone_button                      2  = 0 stacks + 2
+  iron_door                                       2  = 0 stacks + 2
+  nether_wart_block                               2  = 0 stacks + 2
+  brewing_stand                                   1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  warped_standing_sign                            1  = 0 stacks + 1
+  spruce_sign                                     1  = 0 stacks + 1
+  anvil                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  blast_furnace                                   1  = 0 stacks + 1
+  smithing_table                                  1  = 0 stacks + 1
+  warped_wart_block                               1  = 0 stacks + 1
+  total: 3343 blocks
