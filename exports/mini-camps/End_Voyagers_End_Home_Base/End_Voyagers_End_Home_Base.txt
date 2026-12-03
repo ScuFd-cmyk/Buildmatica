@@ -1,0 +1,103 @@
+EXPEDITION MINI CAMP #10C: End_Voyagers_End_Home_Base
+
+STORY HOOK
+At the end of the journey the expedition built its last and biggest camp on an island facing the dragon's: a purpur fortress with a vault for every treasure, an enchanting room, a hall of empty frames waiting for boss trophies, and a chorus garden under a beacon spire.
+From anywhere in the End you will see the beacon beam rising from the purpur spire; come through the iron door at the south and the Waystone is right ahead in the arrival hall.
+
+SIZE: 48 x 24 x 48 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (12, 3, 35) from the structure origin, i.e. standing on the floor block (12, 2, 35),
+          in the middle of the 3x3 air square x 11..13, z 34..36. Structure-block save: offset 0,0,0, size 48 24 48.
+
+NOTES
+- Tier 5, SIZE OVERRIDE: the whole base is 48 x 48, 24 tall, saved as 4 modules of 24 x 24 x 24 (each fits one structure block). Shared origin = the north-west bottom corner of the base (x east, z south).
+- MODULES and their offsets from the shared origin: End_Voyagers_End_Home_Base_Storage_Workshop at (0,0,0); End_Voyagers_End_Home_Base_Trophy_Observatory at (24,0,0); End_Voyagers_End_Home_Base_Gatehouse at (0,0,24); End_Voyagers_End_Home_Base_Garden_Spire at (24,0,24). Load each with its structure block at origin + offset, all with the same rotation (none) and no mirroring.
+- Fully enclosed: purpur outer walls (x 2..45, z 2..45) with purpur pillars, end stone brick partitions, ceiling at y 9, purpur slab roof at y 10 with a parapet. Glass ONLY in the bottom row (y 3) of the outer room walls: below eye level, no enderman stares. Rooms connect through 3-wide arches.
+- Railing on every void edge: an end stone brick wall round the whole platform edge with purpur pillar posts and end rods; the only gap is 3 wide on the south between two lamp posts. NO beds and NO respawn anchor.
+- Arrival gatehouse (south-west): iron door at (12,3,45) in an obsidian frame, buttons outside (13,4,46) and inside (11,4,44); Waystone Plaza x 10..14, z 33..37, centre (12,35), 6 blocks of headroom, obsidian corners with end rods on wall posts, WAYSTONE / CAMP #10C sign at (15,3,37); campfire nook with 4 purpur seats; benches; direction signs.
+- Storage hall (north-west): 2 ender chests, 14 labelled double chests (ores, blocks, food, tools, mob drops, end loot, nether, brewing), 7 barrels.
+- Crafting & enchanting room: enchanting table with 30 bookshelves on a 5 x 5 ring (max level), lectern, crafting table, furnace, blast furnace, smoker, smithing table, stonecutter, grindstone, anvil, loom, cartography table, brewing stand, water cauldron, double chest.
+- Observation gallery (north-east, north side): a low window band along the whole north wall with 18 purpur bench seats facing it and a spyglass frame. PLACE THE BASE SO ITS NORTH SIDE FACES THE MAIN END ISLAND (or rotate all 4 modules together).
+- Boss trophy hall: 16 EMPTY item frames (marked trophy spots) each labelled with the boss and the trophy (ender dragon breath, elytra, shulker shell, wither nether star and skull, elder guardian sponge, trident, heart of the sea, warden echo shard, heavy core and more) plus crying obsidian pedestals marked for the dragon egg and a dragon head.
+- Chorus garden (south-east): open to the sky, walled in purpur, end stone beds of chorus trees (flowers fully aged so they never outgrow the walls), end stone brick and purpur paths, 11 end rod lamp posts.
+- Landmark: purpur and end rod beacon spire in the garden (x 24..28, z 24..28): 5 x 5 purpur shaft to y 12, end rod ledge at y 13, 3 x 3 shaft to y 21, 9 iron blocks at y 22 under a BEACON at y 23 (needs a nether star), 4 end rods round it; the beam shoots up into the End sky.
+- Series signature: real banner (white, blue border + roundel) over the iron door at (12,5,46); spruce sign EXPEDITION CAMP / #10C / END HOME BASE at (8,3,46).
+- The file End_Voyagers_End_Home_Base_ASSEMBLED_check.mcstructure is the whole base in one piece, used to check that the modules line up (it is 48 x 24 x 48 and would also fit one structure block).
+
+SURVIVAL MATERIALS (stacks of 64)
+  end_stone                                    5068  = 79 stacks + 12
+  end_bricks                                   3254  = 50 stacks + 54
+  purpur_block                                 1647  = 25 stacks + 47
+  purpur_slab                                  1285  = 20 stacks + 5
+  purpur_pillar                                 450  = 7 stacks + 2
+  end_stone_brick_wall                          411  = 6 stacks + 27
+  end_rod                                       112  = 1 stack + 48
+  purple_stained_glass                           90  = 1 stack + 26
+  chorus_plant                                   42  = 0 stacks + 42
+  purple_carpet                                  36  = 0 stacks + 36
+  spruce_wall_sign                               34  = 0 stacks + 34
+  lantern                                        31  = 0 stacks + 31
+  chest                                          30  = 0 stacks + 30
+  bookshelf                                      30  = 0 stacks + 30
+  purpur_stairs                                  28  = 0 stacks + 28
+  chorus_flower                                  25  = 0 stacks + 25
+  magenta_carpet                                 20  = 0 stacks + 20
+  obsidian                                       19  = 0 stacks + 19
+  frame                                          17  = 0 stacks + 17
+  end_stone_brick_slab                           12  = 0 stacks + 12
+  iron_block                                      9  = 0 stacks + 9
+  barrel                                          7  = 0 stacks + 7
+  white_carpet                                    6  = 0 stacks + 6
+  spruce_sign                                     5  = 0 stacks + 5
+  crying_obsidian                                 3  = 0 stacks + 3
+  stone_button                                    2  = 0 stacks + 2
+  ender_chest                                     2  = 0 stacks + 2
+  iron_door                                       2  = 0 stacks + 2
+  lectern                                         2  = 0 stacks + 2
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  blast_furnace                                   1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  smithing_table                                  1  = 0 stacks + 1
+  stonecutter_block                               1  = 0 stacks + 1
+  grindstone                                      1  = 0 stacks + 1
+  anvil                                           1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  end_brick_stairs                                1  = 0 stacks + 1
+  loom                                            1  = 0 stacks + 1
+  cartography_table                               1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  brewing_stand                                   1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  enchanting_table                                1  = 0 stacks + 1
+  beacon                                          1  = 0 stacks + 1
+  total: 12696
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 24 is under 32, footprint 48x48 within 1..48 (size override)
+  OK  Waystone Plaza center 3x3 (x11..13, z34..36) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: purpur_block
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @15,3,37 "WAYSTONE / CAMP #10C"
+  OK  straight, level, open walk from the gate to the plaza (8 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #10C" (spruce): @8,3,46 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has chest, crafting table, furnace/smoker, campfire: beds 0, chest 30, crafting_table 1, campfire 1, furnace 1, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (1574 cells reachable)
+  OK  entrance closes with a gate: iron_door
+  OK  no dark spots: 3124 walkable blocks (2743 inside, 381 apron/roof/wall tops), lowest light 2 (inside 2); 0 at light 0
+  OK  4 modules (24 x 24 x 24 each, fit one structure block) reassemble exactly into the whole base at offsets (0,0,0) (24,0,0) (0,0,24) (24,0,24), blocks and block entities
+  OK  windows below eye level: glass only at y3 anywhere; outer room walls solid from y4 to y8
+  OK  fully enclosed rooms: solid ceiling (y9) over every building cell outside the open-air garden
+  OK  railing on every void edge: platform edge (x0/x47/z0/z47) at y3 is wall, pillar or post except the 3-wide south gap
+  OK  NO beds, NO respawn anchor
+  OK  storage hall: 2 ender chests + 14 double chests (28 chest blocks) + barrels
+  OK  crafting & enchanting room: enchanting table with 15+ bookshelves on the 5x5 ring (y3..4), air gap round the table; crafting table, furnace, blast furnace, smoker, smithing table, anvil, grindstone, stonecutter, brewing stand
+  OK  boss trophy hall: 16 marked (empty) item-frame spots, each with a label sign, + dragon egg and dragon head pedestals
+  OK  observation gallery facing north: low window band all along the north wall, 18 purpur bench seats facing it
+  OK  chorus garden: open to the sky, chorus plants on end stone with fully aged flowers, end rod lamp posts
+  OK  campfire nook with 4 purpur seats in the gatehouse
+  OK  iron door with buttons inside and out, obsidian frame
+  OK  landmark: purpur + end rod beacon spire (x24..28, z24..28) to y23: 9 iron blocks under a beacon with clear sky above, end rods on both ledges

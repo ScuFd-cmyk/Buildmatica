@@ -6,7 +6,7 @@ const { createCanvas } = require('@napi-rs/canvas');
 const { readMcstructure } = require('./mcslib');
 
 const CFG = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
-const FILE = path.join(CFG.dir, CFG.name + '.mcstructure');
+const FILE = CFG.file || path.join(CFG.dir, CFG.name + '.mcstructure');
 const R = readMcstructure(FILE);
 const { root, SX, SY, SZ, st, pal, L0, at, isVoid, ents } = R;
 const nm = b => b.name.replace('minecraft:', '');
@@ -16,7 +16,7 @@ const chk = (label, ok) => { spot.push(`  ${ok ? 'OK ' : 'BAD'} ${label}`); if (
 const Y = CFG.floorY + 1;
 
 // ---------- header / palette / entities ----------
-out.push(`file: ${CFG.name}.mcstructure (${fs.statSync(FILE).size} bytes)`);
+out.push(`file: ${path.basename(FILE)} (${fs.statSync(FILE).size} bytes)`);
 out.push(`format_version: ${root.format_version}`);
 out.push(`size: [${root.size.join(', ')}]  (footprint ${SX} x ${SZ}, height ${SY})`);
 out.push(`structure_world_origin: [${root.structure_world_origin.join(', ')}]`);
@@ -25,7 +25,7 @@ out.push(`block_indices: ${st.block_indices.length} layers, layer0 ${L0.length} 
 out.push(`entities: ${st.entities.length}`);
 out.push(`palette: ${pal.length} entries`);
 for (const [i, p] of pal.entries()) out.push(`  [${i}] ${p.name} ${JSON.stringify(p.states)}`);
-const BE = { Chest: ['chest'], Barrel: ['barrel'], Furnace: ['furnace'], Smoker: ['smoker'], Sign: ['standing_sign', 'wall_sign', 'spruce_standing_sign', 'spruce_wall_sign'], Bed: ['bed'], Banner: ['wall_banner', 'standing_banner'], EnderChest: ['ender_chest'], BrewingStand: ['brewing_stand'], BlastFurnace: ['blast_furnace'], Barrel: ['barrel'] };
+const BE = { Chest: ['chest'], Barrel: ['barrel'], Furnace: ['furnace'], Smoker: ['smoker'], Sign: ['standing_sign', 'wall_sign', 'spruce_standing_sign', 'spruce_wall_sign'], Bed: ['bed'], Banner: ['wall_banner', 'standing_banner'], EnderChest: ['ender_chest'], Beacon: ['beacon'], EnchantTable: ['enchanting_table'], ItemFrame: ['frame'], Lectern: ['lectern'], BrewingStand: ['brewing_stand'], BlastFurnace: ['blast_furnace'], Barrel: ['barrel'] };
 const needBE = new Set(Object.values(BE).flat());
 let beBad = 0;
 for (const e of ents) if (!(BE[e.id] || []).includes(N(e.x, e.y, e.z))) beBad++;
@@ -36,7 +36,8 @@ for (const e of ents.filter(e => e.id === 'Banner')) out.push(`  banner @${e.x},
 for (const e of ents.filter(e => e.id === 'Bed')) out.push(`  bed half @${e.x},${e.y},${e.z}: color ${e.color}`);
 const banned = ['barrier', 'light_block', 'structure_block', 'structure_void', 'command_block', 'respawn_anchor', 'portal', 'lava', 'flowing_lava', 'fire'];
 chk(`no banned blocks (${banned.join(', ')}) and no entities`, !pal.some(p => banned.includes(nm(p)) || nm(p).startsWith('light_block')) && st.entities.length === 0);
-chk(`height ${SY} is under 16, footprint ${SX}x${SZ} within 15..21`, SY < 16 && SX >= 15 && SX <= 21 && SZ >= 15 && SZ <= 21);
+const MAXF = CFG.maxFootprint || 21, MINF = CFG.maxFootprint ? 1 : 15, MAXH = CFG.maxHeight || 16;
+chk(`height ${SY} is under ${MAXH}, footprint ${SX}x${SZ} within ${MINF}..${MAXF}${CFG.maxFootprint ? ' (size override)' : ''}`, SY < MAXH && SX >= MINF && SX <= MAXF && SZ >= MINF && SZ <= MAXF);
 
 // ---------- block classes ----------
 const TRANSPARENT = n => n === 'air' || /fence|_gate$|lantern|campfire|sign|banner|^bed$|chest|carpet|torch|flower|grass$|^tall_grass/.test(n);

@@ -1,0 +1,137 @@
+{
+  "name": "End_Voyagers_End_Home_Base",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/End_Voyagers_End_Home_Base",
+  "file": "/home/user/Buildmatica/exports/mini-camps/End_Voyagers_End_Home_Base/End_Voyagers_End_Home_Base_ASSEMBLED_check.mcstructure",
+  "number": "#10C",
+  "floorY": 2,
+  "end": true,
+  "maxFootprint": 48,
+  "maxHeight": 32,
+  "plazaCenter": [
+    12,
+    35
+  ],
+  "gate": [
+    [
+      12,
+      45
+    ]
+  ],
+  "approach": [
+    [
+      12,
+      38
+    ],
+    [
+      12,
+      39
+    ],
+    [
+      12,
+      40
+    ],
+    [
+      12,
+      41
+    ],
+    [
+      12,
+      42
+    ],
+    [
+      12,
+      43
+    ],
+    [
+      12,
+      44
+    ],
+    [
+      12,
+      46
+    ]
+  ],
+  "roofBlocks": [
+    "purpur_slab",
+    "end_stone_brick_wall",
+    "end_rod",
+    "lantern",
+    "end_bricks",
+    "purpur_block"
+  ],
+  "roofFromY": 9,
+  "wallNote": "fully enclosed rooms: purpur outer walls with purpur pillars (y3..8), end stone brick partitions, end stone brick ceiling (y9), purpur slab roof (y10) with an end stone brick wall parapet; glass ONLY in the bottom row (y3); open-air chorus garden walled in purpur (y3..8); one iron door with buttons",
+  "story": [
+    "At the end of the journey the expedition built its last and biggest camp on an island facing the dragon's: a purpur fortress with a vault for every treasure, an enchanting room, a hall of empty frames waiting for boss trophies, and a chorus garden under a beacon spire.",
+    "From anywhere in the End you will see the beacon beam rising from the purpur spire; come through the iron door at the south and the Waystone is right ahead in the arrival hall."
+  ],
+  "extraChecks": [
+    {
+      "label": "4 modules (24 x 24 x 24 each, fit one structure block) reassemble exactly into the whole base at offsets (0,0,0) (24,0,0) (0,0,24) (24,0,24), blocks and block entities",
+      "expr": "(()=>{const {readMcstructure}=require('./mcslib');const pn=b=>b.name+JSON.stringify(b.states);let be=0;for(const [p,ox,oz] of [['Storage_Workshop',0,0],['Trophy_Observatory',24,0],['Gatehouse',0,24],['Garden_Spire',24,24]]){const M=readMcstructure(CFG.dir+'/'+CFG.name+'_'+p+'.mcstructure');if(M.SX!==24||M.SZ!==24||M.SY!==SY)return false;for(let x=0;x<24;x++)for(let y=0;y<SY;y++)for(let z=0;z<24;z++)if(pn(M.at(x,y,z))!==pn(at(ox+x,y,oz+z)))return false;be+=M.ents.length;for(const e of M.ents){const a=ents.find(f=>f.x===e.x+ox&&f.y===e.y&&f.z===e.z+oz);if(!a||a.id!==e.id)return false;}}return be===ents.length;})()"
+    },
+    {
+      "label": "windows below eye level: glass only at y3 anywhere; outer room walls solid from y4 to y8",
+      "expr": "(()=>{for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){if(/glass/.test(N(x,y,z))&&y!==3)return false;}for(let i=2;i<=45;i++)for(let y=4;y<=8;y++){for(const [x,z] of [[i,2],[i,45],[2,i],[45,i]]){const n=N(x,y,z);if(!/purpur|end_bricks|obsidian|iron_door|crying/.test(n))return false;}}return true;})()"
+    },
+    {
+      "label": "fully enclosed rooms: solid ceiling (y9) over every building cell outside the open-air garden",
+      "expr": "(()=>{for(let x=2;x<=45;x++)for(let z=2;z<=45;z++){if(x>=24&&x<=44&&z>=24&&z<=44)continue;if(!/purpur|end_bricks/.test(N(x,9,z)))return false;}return true;})()"
+    },
+    {
+      "label": "railing on every void edge: platform edge (x0/x47/z0/z47) at y3 is wall, pillar or post except the 3-wide south gap",
+      "expr": "(()=>{for(let x=0;x<=47;x++)for(let z=0;z<=47;z++){if(!(x===0||x===47||z===0||z===47))continue;if(z===47&&x>=11&&x<=13)continue;if(!/end_stone_brick_wall|purpur_pillar/.test(N(x,3,z)))return false;}return true;})()"
+    },
+    {
+      "label": "NO beds, NO respawn anchor",
+      "expr": "(()=>{for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){if(/^bed$|respawn_anchor/.test(N(x,y,z)))return false;}return true;})()"
+    },
+    {
+      "label": "storage hall: 2 ender chests + 14 double chests (28 chest blocks) + barrels",
+      "expr": "(()=>{let e=0,c=0,b=0;for(let x=0;x<24;x++)for(let z=0;z<24;z++){const n=N(x,3,z);if(n==='ender_chest')e++;if(n==='chest')c++;if(n==='barrel')b++;}return e===2&&c>=28&&b>=6;})()"
+    },
+    {
+      "label": "crafting & enchanting room: enchanting table with 15+ bookshelves on the 5x5 ring (y3..4), air gap round the table; crafting table, furnace, blast furnace, smoker, smithing table, anvil, grindstone, stonecutter, brewing stand",
+      "expr": "(()=>{if(N(17,3,17)!=='enchanting_table')return false;let s=0;for(let x=15;x<=19;x++)for(let z=15;z<=19;z++)for(const y of [3,4]){const d=Math.max(Math.abs(x-17),Math.abs(z-17));if(d===1&&N(x,y,z)!=='air')return false;if(d===2&&N(x,y,z)==='bookshelf')s++;}return s>=15&&N(3,3,14)==='crafting_table'&&N(3,3,15)==='furnace'&&N(3,3,16)==='blast_furnace'&&N(3,3,17)==='smoker'&&N(3,3,18)==='smithing_table'&&N(5,3,22)==='anvil'&&N(9,3,22)==='brewing_stand';})()"
+    },
+    {
+      "label": "boss trophy hall: 16 marked (empty) item-frame spots, each with a label sign, + dragon egg and dragon head pedestals",
+      "expr": "(()=>{let f=0;for(const x of [25,27,29,31,37,39,41,43]){if(N(x,5,13)==='frame'&&/wall_sign/.test(N(x,4,13)))f++;if(N(x,5,22)==='frame'&&/wall_sign/.test(N(x,4,22)))f++;}return f===16&&N(29,3,17)==='crying_obsidian'&&N(39,3,17)==='crying_obsidian'&&ents.filter(e=>e.id==='ItemFrame').every(e=>!e.Item);})()"
+    },
+    {
+      "label": "observation gallery facing north: low window band all along the north wall, 18 purpur bench seats facing it",
+      "expr": "(()=>{let g=0,s=0;for(let x=24;x<=44;x++){if(N(x,3,2)==='purple_stained_glass')g++;if(N(x,3,5)==='purpur_stairs')s++;}return g>=15&&s===18;})()"
+    },
+    {
+      "label": "chorus garden: open to the sky, chorus plants on end stone with fully aged flowers, end rod lamp posts",
+      "expr": "(()=>{let p=0,f=0,l=0;for(let x=24;x<=44;x++)for(let z=24;z<=44;z++){for(let y=3;y<SY;y++){const n=N(x,y,z);if(n==='chorus_plant'){p++;if(y===3&&N(x,2,z)!=='end_stone')return false;}if(n==='chorus_flower')f++;}if(N(x,7,z)==='end_rod'&&N(x,3,z)==='purpur_pillar')l++;}return p>=25&&f>=15&&l>=10;})()"
+    },
+    {
+      "label": "campfire nook with 4 purpur seats in the gatehouse",
+      "expr": "N(5,3,27)==='campfire' && ['4,27','6,27','5,26','5,28'].every(p=>{const [x,z]=p.split(',');return N(+x,3,+z)==='purpur_stairs'})"
+    },
+    {
+      "label": "iron door with buttons inside and out, obsidian frame",
+      "expr": "N(12,3,45)==='iron_door' && N(12,4,45)==='iron_door' && N(13,4,46)==='stone_button' && N(11,4,44)==='stone_button' && N(11,3,45)==='obsidian'"
+    },
+    {
+      "label": "landmark: purpur + end rod beacon spire (x24..28, z24..28) to y23: 9 iron blocks under a beacon with clear sky above, end rods on both ledges",
+      "expr": "N(26,23,26)==='beacon' && (()=>{for(let x=25;x<=27;x++)for(let z=25;z<=27;z++)if(N(x,22,z)!=='iron_block')return false;for(let y=24;y<SY;y++)if(N(26,y,26)!=='air')return false;return true;})() && [[24,24],[28,24],[24,28],[28,28]].every(([x,z])=>N(x,13,z)==='end_rod') && [[25,25],[27,25],[25,27],[27,27]].every(([x,z])=>N(x,23,z)==='end_rod') && [3,8,12,16,21].every(y=>/purpur|end_bricks/.test(N(26,y,26))) && SY<32"
+    }
+  ],
+  "notes": [
+    "Tier 5, SIZE OVERRIDE: the whole base is 48 x 48, 24 tall, saved as 4 modules of 24 x 24 x 24 (each fits one structure block). Shared origin = the north-west bottom corner of the base (x east, z south).",
+    "MODULES and their offsets from the shared origin: End_Voyagers_End_Home_Base_Storage_Workshop at (0,0,0); End_Voyagers_End_Home_Base_Trophy_Observatory at (24,0,0); End_Voyagers_End_Home_Base_Gatehouse at (0,0,24); End_Voyagers_End_Home_Base_Garden_Spire at (24,0,24). Load each with its structure block at origin + offset, all with the same rotation (none) and no mirroring.",
+    "Fully enclosed: purpur outer walls (x 2..45, z 2..45) with purpur pillars, end stone brick partitions, ceiling at y 9, purpur slab roof at y 10 with a parapet. Glass ONLY in the bottom row (y 3) of the outer room walls: below eye level, no enderman stares. Rooms connect through 3-wide arches.",
+    "Railing on every void edge: an end stone brick wall round the whole platform edge with purpur pillar posts and end rods; the only gap is 3 wide on the south between two lamp posts. NO beds and NO respawn anchor.",
+    "Arrival gatehouse (south-west): iron door at (12,3,45) in an obsidian frame, buttons outside (13,4,46) and inside (11,4,44); Waystone Plaza x 10..14, z 33..37, centre (12,35), 6 blocks of headroom, obsidian corners with end rods on wall posts, WAYSTONE / CAMP #10C sign at (15,3,37); campfire nook with 4 purpur seats; benches; direction signs.",
+    "Storage hall (north-west): 2 ender chests, 14 labelled double chests (ores, blocks, food, tools, mob drops, end loot, nether, brewing), 7 barrels.",
+    "Crafting & enchanting room: enchanting table with 30 bookshelves on a 5 x 5 ring (max level), lectern, crafting table, furnace, blast furnace, smoker, smithing table, stonecutter, grindstone, anvil, loom, cartography table, brewing stand, water cauldron, double chest.",
+    "Observation gallery (north-east, north side): a low window band along the whole north wall with 18 purpur bench seats facing it and a spyglass frame. PLACE THE BASE SO ITS NORTH SIDE FACES THE MAIN END ISLAND (or rotate all 4 modules together).",
+    "Boss trophy hall: 16 EMPTY item frames (marked trophy spots) each labelled with the boss and the trophy (ender dragon breath, elytra, shulker shell, wither nether star and skull, elder guardian sponge, trident, heart of the sea, warden echo shard, heavy core and more) plus crying obsidian pedestals marked for the dragon egg and a dragon head.",
+    "Chorus garden (south-east): open to the sky, walled in purpur, end stone beds of chorus trees (flowers fully aged so they never outgrow the walls), end stone brick and purpur paths, 11 end rod lamp posts.",
+    "Landmark: purpur and end rod beacon spire in the garden (x 24..28, z 24..28): 5 x 5 purpur shaft to y 12, end rod ledge at y 13, 3 x 3 shaft to y 21, 9 iron blocks at y 22 under a BEACON at y 23 (needs a nether star), 4 end rods round it; the beam shoots up into the End sky.",
+    "Series signature: real banner (white, blue border + roundel) over the iron door at (12,5,46); spruce sign EXPEDITION CAMP / #10C / END HOME BASE at (8,3,46).",
+    "The file End_Voyagers_End_Home_Base_ASSEMBLED_check.mcstructure is the whole base in one piece, used to check that the modules line up (it is 48 x 24 x 48 and would also fit one structure block)."
+  ]
+}

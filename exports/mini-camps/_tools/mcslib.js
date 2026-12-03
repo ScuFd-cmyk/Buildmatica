@@ -35,6 +35,25 @@ class Structure {
   // structure void: written as index -1, so loading keeps whatever the world already has in that cell
   void(x, y, z) { this.set(x, y, z, this.AIR); this.voids.add(this.idx(x, y, z)); }
   get(x, y, z) { return this.inb(x, y, z) ? this.grid[this.idx(x, y, z)] : null; }
+  // copy a box (x0..x0+w-1, all y, z0..z0+d-1) into a new Structure: blocks, voids and block entities (coords made local)
+  slice(x0, z0, w, d) {
+    const R = new Structure(w, this.SY, d);
+    for (let x = 0; x < w; x++) for (let y = 0; y < this.SY; y++) for (let z = 0; z < d; z++) {
+      const i = this.idx(x0 + x, y, z0 + z), j = R.idx(x, y, z);
+      R.grid[j] = this.grid[i];
+      if (this.voids.has(i)) R.voids.add(j);
+      const e = this.be.get(i);
+      if (e) {
+        const c = { ...e, x, y, z };
+        if (e.pairx !== undefined) {
+          c.pairx = e.pairx - x0; c.pairz = e.pairz - z0;
+          if (c.pairx < 0 || c.pairx >= w || c.pairz < 0 || c.pairz >= d) throw new Error(`double chest split by module edge at ${x0 + x},${y},${z0 + z}`);
+        }
+        R.be.set(j, c);
+      }
+    }
+    return R;
+  }
   entity(x, y, z, data) { this.be.set(this.idx(x, y, z), { x, y, z, ...data }); }
   container(id, x, y, z, extra = {}) { this.entity(x, y, z, { id, kind: 'container', ...extra }); }
   sign(x, y, z, text) { this.entity(x, y, z, { id: 'Sign', kind: 'sign', text }); }
