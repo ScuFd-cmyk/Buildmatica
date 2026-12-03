@@ -1,0 +1,123 @@
+{
+  "name": "Mountain_Pass_Cliff_Gondola_Station",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Mountain_Pass_Cliff_Gondola_Station",
+  "number": "#06C",
+  "floorY": 2,
+  "plazaCenter": [
+    15,
+    13
+  ],
+  "gate": [
+    [
+      14,
+      19
+    ],
+    [
+      15,
+      19
+    ],
+    [
+      16,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      14,
+      16
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      14,
+      17
+    ],
+    [
+      15,
+      17
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      14,
+      18
+    ],
+    [
+      15,
+      18
+    ],
+    [
+      16,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "deepslate_tile_stairs",
+    "deepslate_tiles",
+    "waxed_cut_copper",
+    "waxed_cut_copper_slab",
+    "waxed_copper",
+    "waxed_chiseled_copper",
+    "waxed_copper_grate",
+    "waxed_copper_lantern",
+    "lantern",
+    "iron_chain",
+    "polished_deepslate_wall",
+    "grass_block",
+    "stone",
+    "snow_layer",
+    "spruce_planks",
+    "dark_oak_planks",
+    "dark_oak_log",
+    "glass_pane"
+  ],
+  "roofFromY": 6,
+  "story": [
+    "Before the pass road was cut, the only way across the gorge was this little cable car; the station still stands on its ledge with the old gondola parked at the platform, polished and waiting.",
+    "Look for the copper pylon and its lanterns at the cliff edge: the Waystone stands in the middle of the railed boarding platform, right in front of the gondola's door."
+  ],
+  "extraChecks": [
+    {
+      "label": "wooden station house with 2 beds, chest, crafting table, furnace and a ticket counter",
+      "expr": "N(3,3,6)==='bed' && N(4,3,7)==='bed' && N(3,3,11)==='chest' && N(4,3,11)==='crafting_table' && N(5,3,11)==='furnace' && N(9,3,7)==='spruce_slab' && N(10,3,10)==='spruce_door' && N(6,9,8)==='deepslate_tiles'"
+    },
+    {
+      "label": "decorative chain cable at y12 from the roof anchor out past the pylon to the edge",
+      "expr": "[11,12,13,14,15,16,17,19,20].every(x=>N(x,12,7)==='iron_chain') && N(10,12,7)==='waxed_copper_grate' && N(18,12,7)==='waxed_copper'"
+    },
+    {
+      "label": "parked gondola car: dark oak frame, glass, copper roof, hung by chains from the cable (no moving parts)",
+      "expr": "N(13,4,6)==='dark_oak_log' && N(14,5,6)==='glass_pane' && N(14,6,7)==='waxed_cut_copper' && [8,9,10,11].every(y=>N(14,y,7)==='iron_chain') && N(14,4,8)==='air' && N(15,5,8)==='air'"
+    },
+    {
+      "label": "railed boarding platform round the plaza (railing on all 4 sides, gaps only for the path, approach and car door)",
+      "expr": "N(12,3,12)==='dark_oak_fence' && N(18,3,12)==='dark_oak_fence' && N(13,3,16)==='dark_oak_fence' && N(17,3,9)==='dark_oak_fence' && N(15,3,16)==='air' && N(14,3,9)==='air'"
+    },
+    {
+      "label": "landmark pylon: deepslate base, copper-banded mast, crossarm and lanterns up to y14",
+      "expr": "N(18,3,7)==='polished_deepslate' && N(18,6,7)==='waxed_cut_copper' && N(18,13,5)==='waxed_cut_copper' && N(18,13,7)==='waxed_chiseled_copper' && N(18,14,7)==='waxed_copper_lantern' && N(18,12,5)==='waxed_copper_lantern' && SY < 16"
+    }
+  ],
+  "notes": [
+    "Tier 3: stone, deepslate (polished, bricks, tiles), tuff, andesite, waxed copper (block, cut, slab, chiseled, grate, lanterns), spruce and dark oak, glass panes, iron chains. 21 x 21 footprint. All copper is waxed.",
+    "Cliff wall (z 0..3) up to y 12 with grass, snow and 6 lanterns on top and a deepslate wall railing along its edge (lanterns at y 14).",
+    "Ledge (z 4..20): 2-block stone skirt under a grass / gravel / andesite floor at y 2; dark oak fence along the edges; entrance: 3 spruce fence gates between dark oak log posts with copper lanterns (x 14..16, z 19).",
+    "Station house (x 2..10, z 5..12): polished andesite footing, spruce walls, dark oak log corners, glass windows, deepslate tile gable roof; 2 blue beds, chest, crafting table, furnace, barrel, a spruce ticket counter with a copper lantern, blue rug, 3 hanging lanterns; door east onto the platform.",
+    "Cable: iron chains along x at y 12 from a copper anchor on the station roof, over the pylon and out past the ledge edge (decorative, no moving parts).",
+    "Gondola car (x 13..16, z 6..8), parked at the dock: dark oak floor and frame, glass sides, cut copper roof with a slab ridge, two chain hangers up to the cable, a bench and 2 copper lanterns inside, doorway facing the platform.",
+    "Waystone Plaza: on the boarding platform (x 13..17, z 11..15): cut copper / deepslate tile checker border, polished deepslate centre open to the sky, copper lanterns on 4 deepslate wall posts; dark oak fence railing all round the platform (x 12..18, z 9..16) with gaps only for the path from the gate, the station door and the car door. WAYSTONE / CAMP #06C sign at (17,3,10).",
+    "Landmark: chain pylon on the east edge: deepslate brick base with 4 copper lanterns, polished deepslate mast banded with cut copper, cable saddle, cut copper crossarm at y 13 with copper lanterns hanging from both ends, chiseled copper cap and a copper lantern on top (y 14).",
+    "Yard (south-west): campfire with 4 stair seats, a woodpile, hay and a barrel, 6 lamp posts.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (15,5,20); spruce sign EXPEDITION CAMP / #06C at (12,3,20).",
+    "Placing it: set the cliff (north) against a mountain wall; the east side with the pylon and cable should face the open gorge."
+  ],
+  "wallNote": "dark oak fence (1.5 high) along the ledge edges, deepslate wall railing on the cliff top; the cliff closes the north"
+}

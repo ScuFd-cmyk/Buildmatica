@@ -1,0 +1,90 @@
+EXPEDITION MINI CAMP #06C: Mountain_Pass_Cliff_Gondola_Station
+
+STORY HOOK
+Before the pass road was cut, the only way across the gorge was this little cable car; the station still stands on its ledge with the old gondola parked at the platform, polished and waiting.
+Look for the copper pylon and its lanterns at the cliff edge: the Waystone stands in the middle of the railed boarding platform, right in front of the gondola's door.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (15, 3, 13) from the structure origin, i.e. standing on the floor block (15, 2, 13),
+          in the middle of the 3x3 air square x 14..16, z 12..14. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 3: stone, deepslate (polished, bricks, tiles), tuff, andesite, waxed copper (block, cut, slab, chiseled, grate, lanterns), spruce and dark oak, glass panes, iron chains. 21 x 21 footprint. All copper is waxed.
+- Cliff wall (z 0..3) up to y 12 with grass, snow and 6 lanterns on top and a deepslate wall railing along its edge (lanterns at y 14).
+- Ledge (z 4..20): 2-block stone skirt under a grass / gravel / andesite floor at y 2; dark oak fence along the edges; entrance: 3 spruce fence gates between dark oak log posts with copper lanterns (x 14..16, z 19).
+- Station house (x 2..10, z 5..12): polished andesite footing, spruce walls, dark oak log corners, glass windows, deepslate tile gable roof; 2 blue beds, chest, crafting table, furnace, barrel, a spruce ticket counter with a copper lantern, blue rug, 3 hanging lanterns; door east onto the platform.
+- Cable: iron chains along x at y 12 from a copper anchor on the station roof, over the pylon and out past the ledge edge (decorative, no moving parts).
+- Gondola car (x 13..16, z 6..8), parked at the dock: dark oak floor and frame, glass sides, cut copper roof with a slab ridge, two chain hangers up to the cable, a bench and 2 copper lanterns inside, doorway facing the platform.
+- Waystone Plaza: on the boarding platform (x 13..17, z 11..15): cut copper / deepslate tile checker border, polished deepslate centre open to the sky, copper lanterns on 4 deepslate wall posts; dark oak fence railing all round the platform (x 12..18, z 9..16) with gaps only for the path from the gate, the station door and the car door. WAYSTONE / CAMP #06C sign at (17,3,10).
+- Landmark: chain pylon on the east edge: deepslate brick base with 4 copper lanterns, polished deepslate mast banded with cut copper, cable saddle, cut copper crossarm at y 13 with copper lanterns hanging from both ends, chiseled copper cap and a copper lantern on top (y 14).
+- Yard (south-west): campfire with 4 stair seats, a woodpile, hay and a barrel, 6 lamp posts.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (15,5,20); spruce sign EXPEDITION CAMP / #06C at (12,3,20).
+- Placing it: set the cliff (north) against a mountain wall; the east side with the pylon and cable should face the open gorge.
+
+SURVIVAL MATERIALS (stacks of 64)
+  stone                                        1231  = 19 stacks + 15
+  deepslate                                     252  = 3 stacks + 60
+  grass_block                                   230  = 3 stacks + 38
+  andesite                                      182  = 2 stacks + 54
+  spruce_planks                                 169  = 2 stacks + 41
+  deepslate_tile_stairs                          88  = 1 stack + 24
+  tuff                                           84  = 1 stack + 20
+  dark_oak_planks                                73  = 1 stack + 9
+  dark_oak_fence                                 66  = 1 stack + 2
+  gravel                                         40  = 0 stacks + 40
+  lantern                                        35  = 0 stacks + 35
+  polished_andesite                              32  = 0 stacks + 32
+  polished_deepslate_wall                        31  = 0 stacks + 31
+  deepslate_tiles                                30  = 0 stacks + 30
+  dark_oak_log                                   29  = 0 stacks + 29
+  waxed_cut_copper                               26  = 0 stacks + 26
+  waxed_copper_lantern                           17  = 0 stacks + 17
+  chain                                          17  = 0 stacks + 17
+  polished_deepslate                             16  = 0 stacks + 16
+  snow_layer                                     11  = 0 stacks + 11
+  cobbled_deepslate                               9  = 0 stacks + 9
+  blue_carpet                                     9  = 0 stacks + 9
+  glass_pane                                      8  = 0 stacks + 8
+  deepslate_bricks                                8  = 0 stacks + 8
+  spruce_log                                      4  = 0 stacks + 4
+  spruce_stairs                                   4  = 0 stacks + 4
+  waxed_cut_copper_slab                           4  = 0 stacks + 4
+  spruce_slab                                     3  = 0 stacks + 3
+  spruce_fence_gate                               3  = 0 stacks + 3
+  barrel                                          2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  spruce_door                                     2  = 0 stacks + 2
+  waxed_copper                                    2  = 0 stacks + 2
+  waxed_chiseled_copper                           2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  dark_oak_stairs                                 2  = 0 stacks + 2
+  hay_block                                       1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  waxed_copper_grate                              1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  total: 2732
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x14..16, z12..14) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: polished_deepslate
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @17,3,10 "WAYSTONE / CAMP #06C"
+  OK  straight, level, open walk from the gate to the plaza (9 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #06C" (spruce): @12,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (171 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 491 walkable blocks (214 inside, 277 apron/roof/wall tops), lowest light 5 (inside 6); 0 at light 0
+  OK  wooden station house with 2 beds, chest, crafting table, furnace and a ticket counter
+  OK  decorative chain cable at y12 from the roof anchor out past the pylon to the edge
+  OK  parked gondola car: dark oak frame, glass, copper roof, hung by chains from the cable (no moving parts)
+  OK  railed boarding platform round the plaza (railing on all 4 sides, gaps only for the path, approach and car door)
+  OK  landmark pylon: deepslate base, copper-banded mast, crossarm and lanterns up to y14
