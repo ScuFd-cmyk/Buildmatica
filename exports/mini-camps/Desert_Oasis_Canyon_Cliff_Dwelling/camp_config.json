@@ -1,0 +1,113 @@
+{
+  "name": "Desert_Oasis_Canyon_Cliff_Dwelling",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Desert_Oasis_Canyon_Cliff_Dwelling",
+  "number": "#04C",
+  "floorY": 2,
+  "plazaCenter": [
+    10,
+    14
+  ],
+  "gate": [
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      11,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      9,
+      17
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "hardened_clay",
+    "orange_terracotta",
+    "yellow_terracotta",
+    "white_terracotta",
+    "red_terracotta",
+    "brown_terracotta",
+    "light_gray_terracotta",
+    "smooth_red_sandstone",
+    "lantern",
+    "red_sandstone_wall",
+    "cut_red_sandstone",
+    "chiseled_red_sandstone",
+    "red_sandstone_stairs",
+    "red_sandstone",
+    "hay_block",
+    "sandstone_stairs",
+    "smooth_sandstone",
+    "glass_pane",
+    "barrel",
+    "bed"
+  ],
+  "roofFromY": 7,
+  "story": [
+    "Long before the expedition came, someone carved these rooms straight into the banded canyon wall, cool storerooms at the bottom and a sleeping room high up where nothing could reach it.",
+    "Find the painted totem pole at the foot of the cliff: the Waystone sits on the terrace beside it, and the railed stair up the cliff face takes you to the ledge and the beds."
+  ],
+  "extraChecks": [
+    {
+      "label": "banded badlands cliff: lower tier to y7, upper tier to y11..13, several terracotta colours",
+      "expr": "new Set([2,3,4,5,6,7,8,9,10].map(y=>N(0,y,0))).size>=4 && N(10,13,2)!=='air' && N(2,11,1)!=='air' && N(18,12,1)!=='air' && N(10,14,0)==='lantern'"
+    },
+    {
+      "label": "two ground rooms carved into the cliff with doors onto the terrace; storehouse (chest, crafting table) and kitchen (furnace, smoker)",
+      "expr": "N(5,3,9)==='air' && N(5,4,9)==='air' && N(12,3,9)==='air' && N(5,4,5)==='air' && N(14,4,5)==='air' && N(2,3,2)==='chest' && N(3,3,2)==='crafting_table' && N(17,3,2)==='furnace' && N(17,3,3)==='smoker' && N(5,6,5)!=='air'"
+    },
+    {
+      "label": "railed stair (no ladders) climbs the cliff face to a railed ledge at y8",
+      "expr": "[[14,3],[15,4],[16,5],[17,6]].every(([x,y])=>N(x,y,10)==='red_sandstone_stairs' && N(x,y+1,11)==='red_sandstone_wall' && N(x,y+1,10)==='air' && N(x,y+2,10)==='air') && N(18,7,10)==='smooth_red_sandstone' && N(18,8,9)==='air' && N(10,8,9)==='red_sandstone_wall' && N(0,8,7)==='red_sandstone_wall' && !Array.from({length:SX*SY*SZ}).some((_,i)=>N(Math.floor(i/(SY*SZ)),Math.floor(i/SZ)%SY,i%SZ)==='ladder')"
+    },
+    {
+      "label": "upper room carved into the cliff with 2 beds, door off the ledge",
+      "expr": "N(10,8,5)==='air' && N(10,9,5)==='air' && N(8,8,2)==='bed' && N(12,8,1)==='bed' && N(10,9,3)==='air' && N(10,11,3)!=='air'"
+    },
+    {
+      "label": "painted glazed terracotta totem pole with wings and a lantern on top at y14",
+      "expr": "[3,4,5,6,7,8,9,10,11,12].every(y=>N(4,y,14).endsWith('glazed_terracotta')) && N(2,10,14).endsWith('glazed_terracotta') && N(6,10,14).endsWith('glazed_terracotta') && N(4,14,14)==='lantern'"
+    }
+  ],
+  "notes": [
+    "Tier 2: red sandstone (plain, cut, smooth, chiseled), sandstone, terracotta in 8 colours, glazed terracotta, red sandstone walls, iron lanterns, glass panes, smoker, loom, cauldron, decorated pot, barrels, spruce gates. 21 x 21 footprint.",
+    "Cliff (z 0..9, full width): banded terracotta strata (orange, yellow, white, red, brown, light gray, plain). Lower tier up to y 7 with a smooth red sandstone ledge on top (z 6..9, you stand at y 8); upper tier (z 0..5) rises to y 11 / 13 / 12 with 10 lanterns on the mesa top.",
+    "Ground rooms carved into the cliff (y 3..5): storehouse (x 2..8) with chest, crafting table, loom, 2 barrels, hay, a decorated pot and a bench; kitchen (x 11..17) with furnace, smoker, water cauldron, barrel and a table with 3 stools. Both have doorways and glass-pane windows onto the terrace and 3 hanging lanterns.",
+    "Stair (no ladders): red sandstone stairs up the cliff face (x 14..17, z 10) to a landing at x 18, with a solid cut red sandstone balustrade capped by a red sandstone wall railing; lamp at the foot and the top.",
+    "Ledge: red sandstone wall railing along the whole front and both ends, 8 lanterns, a hay-and-stair bench; doorway into the upper room flanked by 2 lanterns.",
+    "Upper room carved into the cliff (x 7..13, z 1..4, y 8..10): 2 blue beds, a barrel, 3 hanging lanterns, 2 glass-pane windows looking out over the terrace.",
+    "Waystone Plaza: 5x5 on the ground-level terrace (x 8..12, z 12..16), orange terracotta / cut red sandstone checker border, smooth stone centre open to the sky, 4 lanterns on red sandstone wall posts; WAYSTONE / CAMP #04C sign at (13,3,17).",
+    "Landmark: painted totem pole at (4,14): 10 stacked glazed terracotta blocks (red, yellow, light blue, white, orange) with spread glazed wings at y 10..11, chiseled cap and a lantern on top at y 14, on a chiseled plinth with 4 corner lamps.",
+    "Terrace: campfire with 4 stair seats (east), smooth red sandstone path along the cliff to both doors, 5 lamp posts; red sandstone wall (2 high) round the terrace with 3 spruce fence gates between chiseled pillars (x 9..11, z 19).",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #04C at (13,3,20).",
+    "Placing it: back the cliff (north side) into a mesa or badlands wall and set the terrace (y 2) level with the canyon floor."
+  ],
+  "wallNote": "terrace wall is red sandstone + red sandstone wall (2 high); the cliff closes the north side; ledge and stair have wall railings"
+}

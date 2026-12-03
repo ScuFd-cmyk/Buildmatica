@@ -1,0 +1,87 @@
+EXPEDITION MINI CAMP #04C: Desert_Oasis_Canyon_Cliff_Dwelling
+
+STORY HOOK
+Long before the expedition came, someone carved these rooms straight into the banded canyon wall, cool storerooms at the bottom and a sleeping room high up where nothing could reach it.
+Find the painted totem pole at the foot of the cliff: the Waystone sits on the terrace beside it, and the railed stair up the cliff face takes you to the ledge and the beds.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 14) from the structure origin, i.e. standing on the floor block (10, 2, 14),
+          in the middle of the 3x3 air square x 9..11, z 13..15. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 2: red sandstone (plain, cut, smooth, chiseled), sandstone, terracotta in 8 colours, glazed terracotta, red sandstone walls, iron lanterns, glass panes, smoker, loom, cauldron, decorated pot, barrels, spruce gates. 21 x 21 footprint.
+- Cliff (z 0..9, full width): banded terracotta strata (orange, yellow, white, red, brown, light gray, plain). Lower tier up to y 7 with a smooth red sandstone ledge on top (z 6..9, you stand at y 8); upper tier (z 0..5) rises to y 11 / 13 / 12 with 10 lanterns on the mesa top.
+- Ground rooms carved into the cliff (y 3..5): storehouse (x 2..8) with chest, crafting table, loom, 2 barrels, hay, a decorated pot and a bench; kitchen (x 11..17) with furnace, smoker, water cauldron, barrel and a table with 3 stools. Both have doorways and glass-pane windows onto the terrace and 3 hanging lanterns.
+- Stair (no ladders): red sandstone stairs up the cliff face (x 14..17, z 10) to a landing at x 18, with a solid cut red sandstone balustrade capped by a red sandstone wall railing; lamp at the foot and the top.
+- Ledge: red sandstone wall railing along the whole front and both ends, 8 lanterns, a hay-and-stair bench; doorway into the upper room flanked by 2 lanterns.
+- Upper room carved into the cliff (x 7..13, z 1..4, y 8..10): 2 blue beds, a barrel, 3 hanging lanterns, 2 glass-pane windows looking out over the terrace.
+- Waystone Plaza: 5x5 on the ground-level terrace (x 8..12, z 12..16), orange terracotta / cut red sandstone checker border, smooth stone centre open to the sky, 4 lanterns on red sandstone wall posts; WAYSTONE / CAMP #04C sign at (13,3,17).
+- Landmark: painted totem pole at (4,14): 10 stacked glazed terracotta blocks (red, yellow, light blue, white, orange) with spread glazed wings at y 10..11, chiseled cap and a lantern on top at y 14, on a chiseled plinth with 4 corner lamps.
+- Terrace: campfire with 4 stair seats (east), smooth red sandstone path along the cliff to both doors, 5 lamp posts; red sandstone wall (2 high) round the terrace with 3 spruce fence gates between chiseled pillars (x 9..11, z 19).
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #04C at (13,3,20).
+- Placing it: back the cliff (north side) into a mesa or badlands wall and set the terrace (y 2) level with the canyon floor.
+
+SURVIVAL MATERIALS (stacks of 64)
+  red_sandstone                                 922  = 14 stacks + 26
+  orange_terracotta                             374  = 5 stacks + 54
+  hardened_clay                                 283  = 4 stacks + 27
+  yellow_terracotta                             217  = 3 stacks + 25
+  red_sand                                      149  = 2 stacks + 21
+  red_terracotta                                137  = 2 stacks + 9
+  smooth_sandstone                              126  = 1 stack + 62
+  light_gray_terracotta                         117  = 1 stack + 53
+  smooth_red_sandstone                          110  = 1 stack + 46
+  white_terracotta                              109  = 1 stack + 45
+  brown_terracotta                               95  = 1 stack + 31
+  red_sandstone_wall                             81  = 1 stack + 17
+  lantern                                        53  = 0 stacks + 53
+  cut_red_sandstone                              49  = 0 stacks + 49
+  chiseled_red_sandstone                         19  = 0 stacks + 19
+  coarse_dirt                                    14  = 0 stacks + 14
+  smooth_stone                                    9  = 0 stacks + 9
+  red_sandstone_stairs                            8  = 0 stacks + 8
+  sandstone_stairs                                6  = 0 stacks + 6
+  glass_pane                                      5  = 0 stacks + 5
+  red_glazed_terracotta                           5  = 0 stacks + 5
+  hay_block                                       4  = 0 stacks + 4
+  orange_glazed_terracotta                        4  = 0 stacks + 4
+  yellow_glazed_terracotta                        4  = 0 stacks + 4
+  barrel                                          4  = 0 stacks + 4
+  spruce_fence_gate                               3  = 0 stacks + 3
+  cut_sandstone                                   3  = 0 stacks + 3
+  light_blue_glazed_terracotta                    2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  loom                                            1  = 0 stacks + 1
+  white_glazed_terracotta                         1  = 0 stacks + 1
+  decorated_pot                                   1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  total: 2926
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z13..15) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,17 "WAYSTONE / CAMP #04C"
+  OK  straight, level, open walk from the gate to the plaza (6 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #04C" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (244 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 487 walkable blocks (356 inside, 131 apron/roof/wall tops), lowest light 8 (inside 8); 0 at light 0
+  OK  banded badlands cliff: lower tier to y7, upper tier to y11..13, several terracotta colours
+  OK  two ground rooms carved into the cliff with doors onto the terrace; storehouse (chest, crafting table) and kitchen (furnace, smoker)
+  OK  railed stair (no ladders) climbs the cliff face to a railed ledge at y8
+  OK  upper room carved into the cliff with 2 beds, door off the ledge
+  OK  painted glazed terracotta totem pole with wings and a lantern on top at y14
