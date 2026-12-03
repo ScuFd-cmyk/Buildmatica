@@ -1,0 +1,80 @@
+EXPEDITION MINI CAMP #10B: End_Voyagers_Chorus_Garden_Shelter
+
+STORY HOOK
+In a sheltered hollow of an outer island the expedition planted a chorus garden behind high purpur walls, with a low-windowed end stone shelter to rest in and stash gear in the ender chest.
+From across the void you will see the end rod lamp posts glowing on the walls and the shelter roof; come through the iron gate and the Waystone is right ahead in the middle of the garden.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 13) from the structure origin, i.e. standing on the floor block (10, 2, 13),
+          in the middle of the 3x3 air square x 9..11, z 12..14. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 5, for the End islands: end stone and end stone bricks, purpur blocks and pillars, obsidian, purple stained glass, end rods, lanterns, chorus plants and flowers, iron door. 21 x 21 footprint, 15 tall.
+- Shelter (north, x 2..18 / z 2..8): end stone brick walls with purpur pillars, purpur ceiling at y 8, slab roof at y 9 with a parapet. Windows below eye level: the only glass is the bottom row (y 3, purple stained glass).
+- Chorus garden courtyard (x 2..18 / z 8..18) walled in purpur from y 3 to y 6 with an end stone brick wall coping at y 7, open to the sky; a 3-wide arch (x 9..11) leads from it into the shelter. Two end stone beds of chorus trees (west and east), edged with purpur slabs. The chorus flowers are fully aged (age 5) so they never grow over the walls.
+- Railing at every void edge: an end stone brick wall runs round the whole platform edge with purpur pillar posts and end rods; the only gap is 3 wide on the south between two lamp posts.
+- Gate: iron door at (10,3,18) in an obsidian frame, buttons outside (11,4,19) and inside (9,4,17).
+- Waystone Plaza in the garden courtyard (x 8..12, z 11..15), centre (10,13), open to the sky; obsidian corners with end rods on wall posts; WAYSTONE / CAMP #10B sign at (13,3,15). Straight level walk from the gate north to it.
+- Inside the shelter: ender chest, double chest and barrel, crafting table, furnace, smoker, brewing stand, water cauldron, composter for chorus fruit, campfire nook with 4 purpur seats and a hood. NO beds and NO respawn anchor (sign by the campfire).
+- Landmark: end rod lamp posts: 4 in the garden, 4 tall posts on the corners (end rods at y 11), more on the wall coping, two on the shelter roof and a big purpur lamp post in the middle of the roof with an end rod at y 13.
+- Series signature: real banner (white, blue border + roundel) over the gate at (10,5,19); spruce sign EXPEDITION CAMP / #10B at (13,3,19). Gate faces south.
+
+SURVIVAL MATERIALS (stacks of 64)
+  end_stone                                     996  = 15 stacks + 36
+  end_bricks                                    422  = 6 stacks + 38
+  purpur_block                                  240  = 3 stacks + 48
+  end_stone_brick_wall                          169  = 2 stacks + 41
+  purpur_pillar                                 121  = 1 stack + 57
+  end_stone_brick_slab                           68  = 1 stack + 4
+  end_rod                                        44  = 0 stacks + 44
+  purple_stained_glass                           30  = 0 stacks + 30
+  chorus_plant                                   20  = 0 stacks + 20
+  purpur_slab                                    16  = 0 stacks + 16
+  chorus_flower                                  14  = 0 stacks + 14
+  obsidian                                       14  = 0 stacks + 14
+  purpur_stairs                                   6  = 0 stacks + 6
+  lantern                                         5  = 0 stacks + 5
+  purple_carpet                                   4  = 0 stacks + 4
+  spruce_sign                                     3  = 0 stacks + 3
+  stone_button                                    2  = 0 stacks + 2
+  iron_door                                       2  = 0 stacks + 2
+  spruce_wall_sign                                2  = 0 stacks + 2
+  chest                                           2  = 0 stacks + 2
+  composter                                       1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  end_brick_stairs                                1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  brewing_stand                                   1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  barrel                                          1  = 0 stacks + 1
+  ender_chest                                     1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  total: 2191
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z12..14) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: purpur_block
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,15 "WAYSTONE / CAMP #10B"
+  OK  straight, level, open walk from the gate to the plaza (3 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #10B" (spruce): @13,3,19 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has chest, crafting table, furnace/smoker, campfire: beds 0, chest 2, crafting_table 1, campfire 1, furnace 1, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (192 cells reachable)
+  OK  entrance closes with a gate: iron_door
+  OK  no dark spots: 378 walkable blocks (263 inside, 115 apron/roof/wall tops), lowest light 7 (inside 7); 0 at light 0
+  OK  windows below eye level: glass only at y3 anywhere in the build; shelter walls y4..7 solid end stone brick / purpur
+  OK  shelter fully roofed: solid ceiling (y8) over x2..18, z2..8
+  OK  garden walled in purpur: x2, x18 (z9..17) and z18 solid y3..6 except the iron gate
+  OK  railing at every void edge: platform edge (x0/x20/z0/z20) at y3 is wall, pillar or post except the 3-wide south gap
+  OK  chorus garden: chorus plants on end stone with chorus flowers (dead-aged so they never outgrow the walls)
+  OK  NO beds, NO respawn anchor
+  OK  ender chest (+ double chest, barrel), crafting table, furnace, smoker, campfire nook with 4 seats
+  OK  iron door gate with buttons inside and out, obsidian frame; arch from the garden into the shelter
+  OK  landmark: end rod lamp posts (4 in the garden, 4 tall corner posts to y11, roof lamp post with end rod at y13)

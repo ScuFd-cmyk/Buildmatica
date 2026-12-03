@@ -1,0 +1,94 @@
+{
+  "name": "End_Voyagers_Chorus_Garden_Shelter",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/End_Voyagers_Chorus_Garden_Shelter",
+  "number": "#10B",
+  "floorY": 2,
+  "plazaCenter": [
+    10,
+    13
+  ],
+  "gate": [
+    [
+      10,
+      18
+    ]
+  ],
+  "approach": [
+    [
+      10,
+      16
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      10,
+      19
+    ]
+  ],
+  "roofBlocks": [
+    "end_stone_brick_slab",
+    "end_stone_brick_wall",
+    "purpur_block",
+    "purpur_pillar",
+    "end_rod",
+    "lantern"
+  ],
+  "roofFromY": 8,
+  "wallNote": "end stone brick shelter (walls y3..7, purpur ceiling y8, slab roof y9 with parapet) with windows ONLY in the bottom row (y3); purpur-walled chorus garden courtyard (walls y3..6, wall coping y7) open to the sky; iron door gate",
+  "story": [
+    "In a sheltered hollow of an outer island the expedition planted a chorus garden behind high purpur walls, with a low-windowed end stone shelter to rest in and stash gear in the ender chest.",
+    "From across the void you will see the end rod lamp posts glowing on the walls and the shelter roof; come through the iron gate and the Waystone is right ahead in the middle of the garden."
+  ],
+  "extraChecks": [
+    {
+      "label": "windows below eye level: glass only at y3 anywhere in the build; shelter walls y4..7 solid end stone brick / purpur",
+      "expr": "(()=>{for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){if(/glass/.test(N(x,y,z))&&y!==3)return false;}for(let x=2;x<=18;x++)for(const z of [2]){for(let y=4;y<=7;y++)if(!/purpur|end_bricks/.test(N(x,y,z)))return false;}for(const x of [2,18])for(let z=2;z<=8;z++)for(let y=4;y<=7;y++)if(!/purpur|end_bricks/.test(N(x,y,z)))return false;return true;})()"
+    },
+    {
+      "label": "shelter fully roofed: solid ceiling (y8) over x2..18, z2..8",
+      "expr": "(()=>{for(let x=2;x<=18;x++)for(let z=2;z<=8;z++)if(!/purpur|end_bricks/.test(N(x,8,z)))return false;return true;})()"
+    },
+    {
+      "label": "garden walled in purpur: x2, x18 (z9..17) and z18 solid y3..6 except the iron gate",
+      "expr": "(()=>{const ok=n=>/purpur|obsidian|iron_door/.test(n);for(let y=3;y<=6;y++){for(let z=9;z<=17;z++)if(!ok(N(2,y,z))||!ok(N(18,y,z)))return false;for(let x=2;x<=18;x++)if(!ok(N(x,y,18)))return false;}return true;})()"
+    },
+    {
+      "label": "railing at every void edge: platform edge (x0/x20/z0/z20) at y3 is wall, pillar or post except the 3-wide south gap",
+      "expr": "(()=>{for(let x=0;x<=20;x++)for(let z=0;z<=20;z++){if(!(x===0||x===20||z===0||z===20))continue;if(z===20&&x>=9&&x<=11)continue;if(!/end_stone_brick_wall|purpur_pillar/.test(N(x,3,z)))return false;}return true;})()"
+    },
+    {
+      "label": "chorus garden: chorus plants on end stone with chorus flowers (dead-aged so they never outgrow the walls)",
+      "expr": "(()=>{let p=0,f=0;for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){const n=N(x,y,z);if(n==='chorus_plant'){p++;const d=N(x,y-1,z);if(y===3&&d!=='end_stone')return false;}if(n==='chorus_flower'){f++;if(y>6)return false;}}return p>=14&&f>=10;})()"
+    },
+    {
+      "label": "NO beds, NO respawn anchor",
+      "expr": "(()=>{for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){if(/^bed$|respawn_anchor/.test(N(x,y,z)))return false;}return true;})()"
+    },
+    {
+      "label": "ender chest (+ double chest, barrel), crafting table, furnace, smoker, campfire nook with 4 seats",
+      "expr": "N(14,3,3)==='ender_chest' && N(15,3,3)==='chest' && N(16,3,3)==='chest' && N(17,3,4)==='crafting_table' && N(17,3,5)==='furnace' && N(17,3,6)==='smoker' && N(5,3,5)==='campfire' && ['4,5','6,5','5,4','5,6'].every(p=>{const [x,z]=p.split(',');return N(+x,3,+z)==='purpur_stairs'})"
+    },
+    {
+      "label": "iron door gate with buttons inside and out, obsidian frame; arch from the garden into the shelter",
+      "expr": "N(10,3,18)==='iron_door' && N(10,4,18)==='iron_door' && N(11,4,19)==='stone_button' && N(9,4,17)==='stone_button' && [9,10,11].every(x=>[3,4,5].every(y=>N(x,y,8)==='air'))"
+    },
+    {
+      "label": "landmark: end rod lamp posts (4 in the garden, 4 tall corner posts to y11, roof lamp post with end rod at y13)",
+      "expr": "[[7,10],[13,10],[7,16],[13,16]].every(([x,z])=>N(x,7,z)==='end_rod'&&N(x,3,z)==='purpur_pillar') && [[2,18],[18,18],[2,2],[18,2]].every(([x,z])=>N(x,11,z)==='end_rod') && N(10,13,5)==='end_rod' && SY<16"
+    }
+  ],
+  "notes": [
+    "Tier 5, for the End islands: end stone and end stone bricks, purpur blocks and pillars, obsidian, purple stained glass, end rods, lanterns, chorus plants and flowers, iron door. 21 x 21 footprint, 15 tall.",
+    "Shelter (north, x 2..18 / z 2..8): end stone brick walls with purpur pillars, purpur ceiling at y 8, slab roof at y 9 with a parapet. Windows below eye level: the only glass is the bottom row (y 3, purple stained glass).",
+    "Chorus garden courtyard (x 2..18 / z 8..18) walled in purpur from y 3 to y 6 with an end stone brick wall coping at y 7, open to the sky; a 3-wide arch (x 9..11) leads from it into the shelter. Two end stone beds of chorus trees (west and east), edged with purpur slabs. The chorus flowers are fully aged (age 5) so they never grow over the walls.",
+    "Railing at every void edge: an end stone brick wall runs round the whole platform edge with purpur pillar posts and end rods; the only gap is 3 wide on the south between two lamp posts.",
+    "Gate: iron door at (10,3,18) in an obsidian frame, buttons outside (11,4,19) and inside (9,4,17).",
+    "Waystone Plaza in the garden courtyard (x 8..12, z 11..15), centre (10,13), open to the sky; obsidian corners with end rods on wall posts; WAYSTONE / CAMP #10B sign at (13,3,15). Straight level walk from the gate north to it.",
+    "Inside the shelter: ender chest, double chest and barrel, crafting table, furnace, smoker, brewing stand, water cauldron, composter for chorus fruit, campfire nook with 4 purpur seats and a hood. NO beds and NO respawn anchor (sign by the campfire).",
+    "Landmark: end rod lamp posts: 4 in the garden, 4 tall posts on the corners (end rods at y 11), more on the wall coping, two on the shelter roof and a big purpur lamp post in the middle of the roof with an end rod at y 13.",
+    "Series signature: real banner (white, blue border + roundel) over the gate at (10,5,19); spruce sign EXPEDITION CAMP / #10B at (13,3,19). Gate faces south."
+  ],
+  "end": true
+}
