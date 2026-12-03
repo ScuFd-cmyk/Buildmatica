@@ -1,0 +1,74 @@
+EXPEDITION MINI CAMP #07A: Frozen_Peaks_Hot_Spring_Igloo
+
+STORY HOOK
+Climbers caught by a blizzard found a warm spring bubbling out of the rock and built a great snow dome right over it, lined it with spruce, and hung lanterns until the whole igloo glowed.
+From the slopes you will see the ice pillar with its lantern crown; come through the gate and the Waystone is in the walled snow court on your left, the igloo door straight ahead.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (3, 3, 16) from the structure origin, i.e. standing on the floor block (3, 2, 16),
+          in the middle of the 3x3 air square x 2..4, z 15..17. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 3: packed ice, blue ice, snow, spruce (planks, logs, stripped logs, stairs, slabs, fence, gates, door), light blue stained glass, lanterns. 21 x 21 footprint.
+- Ground: stone / packed ice skirt (y 0..1), snow floor at y 2, packed ice path from the gate to the igloo door.
+- Igloo: dome radius 7 centred on (10,3,7), snow skin with packed ice bands, a spruce plank lining inside, spruce floor, stripped spruce ribs, 3 light-blue glass windows (east, west, north) and a lantern on the crown of the dome. Packed ice porch with the spruce door at (10,3,15).
+- Hot spring: a 5 x 5 rounded pool of water source blocks (x 8..12, z 5..9) set into the floor at y 2, roofed by the dome and lit by a lantern on chains above it, so it never freezes.
+- Inside, round the pool: 2 blue beds on a light-blue rug (west), chest, crafting table, furnace, smoker, 2 barrels, a spruce bench, 6 floor lanterns and 5 hanging lanterns.
+- Waystone Plaza: walled snow courtyard in front of the igloo (x 1..5, z 14..18), packed ice / spruce checker border, snow centre with 4+ blocks of headroom, lanterns on 4 packed ice corner blocks; WAYSTONE / CAMP #07A sign at (6,3,14).
+- Courtyard: fire pit (campfire + 3 spruce stair seats), hay, barrel, 3 fence lamp posts, snow drifts.
+- Landmark: packed / blue ice pillar on a packed ice plinth at (17,·,16) up to y 13, packed ice collar at y 12 with 4 lanterns and a lantern crown at y 14.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #07A at (13,3,20).
+- Placing it: any snowy flat; the gate faces south. Packed and blue ice do not melt, the pool is roofed so it stays liquid.
+
+SURVIVAL MATERIALS (stacks of 64)
+  stone                                         790  = 12 stacks + 22
+  snow                                          554  = 8 stacks + 42
+  packed_ice                                    304  = 4 stacks + 48
+  spruce_planks                                 300  = 4 stacks + 44
+  lantern                                        49  = 0 stacks + 49
+  water                                          21  = 0 stacks + 21
+  stripped_spruce_log                             8  = 0 stacks + 8
+  snow_layer                                      6  = 0 stacks + 6
+  light_blue_stained_glass                        6  = 0 stacks + 6
+  spruce_log                                      6  = 0 stacks + 6
+  light_blue_carpet                               5  = 0 stacks + 5
+  spruce_stairs                                   5  = 0 stacks + 5
+  spruce_fence                                    3  = 0 stacks + 3
+  spruce_fence_gate                               3  = 0 stacks + 3
+  barrel                                          3  = 0 stacks + 3
+  blue_ice                                        3  = 0 stacks + 3
+  bed (blue)                                      2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  spruce_door                                     2  = 0 stacks + 2
+  chain                                           2  = 0 stacks + 2
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  hay_block                                       1  = 0 stacks + 1
+  total: 2081
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x2..4, z15..17) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: snow
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @6,3,14 "WAYSTONE / CAMP #07A"
+  OK  straight, level, open walk from the gate to the plaza (10 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #07A" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (181 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 500 walkable blocks (184 inside, 316 apron/roof/wall tops), lowest light 5 (inside 10); 0 at light 0
+  OK  igloo dome: snow skin, packed ice bands, spruce lining, glass windows
+  OK  hot spring pool: water source blocks under the dome, solid below
+  OK  spruce door into the igloo through a packed ice porch
+  OK  2 beds, chest, crafting table, furnace + smoker inside
+  OK  landmark: packed / blue ice pillar to y13 with a lantern crown
+  OK  fire pit with spruce stair seats in the courtyard

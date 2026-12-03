@@ -1,0 +1,119 @@
+{
+  "name": "Frozen_Peaks_Hot_Spring_Igloo",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Frozen_Peaks_Hot_Spring_Igloo",
+  "number": "#07A",
+  "floorY": 2,
+  "plazaCenter": [
+    3,
+    16
+  ],
+  "gate": [
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      11,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      6,
+      17
+    ],
+    [
+      7,
+      17
+    ],
+    [
+      8,
+      17
+    ],
+    [
+      9,
+      17
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      6,
+      18
+    ],
+    [
+      7,
+      18
+    ],
+    [
+      8,
+      18
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "snow",
+    "packed_ice",
+    "spruce_planks",
+    "light_blue_stained_glass",
+    "iron_chain",
+    "lantern",
+    "blue_ice"
+  ],
+  "roofFromY": 8,
+  "wallNote": "snow block wall with a packed ice cap (2 high) all round, lanterns on top; the igloo itself is closed by its spruce door",
+  "story": [
+    "Climbers caught by a blizzard found a warm spring bubbling out of the rock and built a great snow dome right over it, lined it with spruce, and hung lanterns until the whole igloo glowed.",
+    "From the slopes you will see the ice pillar with its lantern crown; come through the gate and the Waystone is in the walled snow court on your left, the igloo door straight ahead."
+  ],
+  "extraChecks": [
+    {
+      "label": "igloo dome: snow skin, packed ice bands, spruce lining, glass windows",
+      "expr": "N(10,10,7)==='snow' && N(4,6,7)==='packed_ice' && N(10,9,4)==='snow' && N(3,3,7)==='snow' && N(4,3,7)==='spruce_planks' && N(10,8,4)==='spruce_planks' && N(10,9,7)==='iron_chain' && [[4,5,7],[5,5,7],[15,5,7],[16,5,7],[10,5,1],[10,5,2]].every(([x,y,z])=>N(x,y,z)==='light_blue_stained_glass') && N(10,11,7)==='lantern'"
+    },
+    {
+      "label": "hot spring pool: water source blocks under the dome, solid below",
+      "expr": "[8,9,10,11,12].every(x=>[6,7,8].every(z=>N(x,2,z)==='water' && N(x,1,z)==='stone')) && N(10,7,7)==='lantern'"
+    },
+    {
+      "label": "spruce door into the igloo through a packed ice porch",
+      "expr": "N(10,3,15)==='spruce_door' && N(10,4,15)==='spruce_door' && N(9,3,15)==='packed_ice' && N(11,3,15)==='packed_ice' && N(10,3,13)==='air'"
+    },
+    {
+      "label": "2 beds, chest, crafting table, furnace + smoker inside",
+      "expr": "N(7,3,4)==='bed' && N(6,3,10)==='bed' && N(14,3,4)==='chest' && N(15,3,6)==='crafting_table' && N(15,3,7)==='furnace' && N(15,3,8)==='smoker'"
+    },
+    {
+      "label": "landmark: packed / blue ice pillar to y13 with a lantern crown",
+      "expr": "[4,5,6,7,8,9,10,11,12,13].every(y=>N(17,y,16).includes('ice')) && N(17,14,16)==='lantern' && SY < 16"
+    },
+    {
+      "label": "fire pit with spruce stair seats in the courtyard",
+      "expr": "N(14,3,16)==='campfire' && N(13,3,16)==='spruce_stairs'"
+    }
+  ],
+  "notes": [
+    "Tier 3: packed ice, blue ice, snow, spruce (planks, logs, stripped logs, stairs, slabs, fence, gates, door), light blue stained glass, lanterns. 21 x 21 footprint.",
+    "Ground: stone / packed ice skirt (y 0..1), snow floor at y 2, packed ice path from the gate to the igloo door.",
+    "Igloo: dome radius 7 centred on (10,3,7), snow skin with packed ice bands, a spruce plank lining inside, spruce floor, stripped spruce ribs, 3 light-blue glass windows (east, west, north) and a lantern on the crown of the dome. Packed ice porch with the spruce door at (10,3,15).",
+    "Hot spring: a 5 x 5 rounded pool of water source blocks (x 8..12, z 5..9) set into the floor at y 2, roofed by the dome and lit by a lantern on chains above it, so it never freezes.",
+    "Inside, round the pool: 2 blue beds on a light-blue rug (west), chest, crafting table, furnace, smoker, 2 barrels, a spruce bench, 6 floor lanterns and 5 hanging lanterns.",
+    "Waystone Plaza: walled snow courtyard in front of the igloo (x 1..5, z 14..18), packed ice / spruce checker border, snow centre with 4+ blocks of headroom, lanterns on 4 packed ice corner blocks; WAYSTONE / CAMP #07A sign at (6,3,14).",
+    "Courtyard: fire pit (campfire + 3 spruce stair seats), hay, barrel, 3 fence lamp posts, snow drifts.",
+    "Landmark: packed / blue ice pillar on a packed ice plinth at (17,\u00b7,16) up to y 13, packed ice collar at y 12 with 4 lanterns and a lantern crown at y 14.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #07A at (13,3,20).",
+    "Placing it: any snowy flat; the gate faces south. Packed and blue ice do not melt, the pool is roofed so it stays liquid."
+  ]
+}
