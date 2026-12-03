@@ -1,0 +1,73 @@
+EXPEDITION MINI CAMP #04B: Desert_Oasis_Mini_Pyramid_Rest
+
+STORY HOOK
+An old expedition dug this little stepped pyramid out of the dunes and made it a rest stop: thick sandstone walls keep the hall cool, and the blue-green terracotta floor stays cold even at noon.
+Steer for the two lantern-topped obelisks; the Waystone sits in the courtyard right between them, and the pyramid door straight ahead leads to the beds.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 15) from the structure origin, i.e. standing on the floor block (10, 2, 15),
+          in the middle of the 3x3 air square x 9..11, z 14..16. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 2: sandstone (plain, cut, smooth, chiseled), orange / cyan / light blue / white terracotta, blue glazed terracotta, sandstone walls, iron lanterns, cauldron, barrels, spruce gates. 21 x 21 footprint.
+- Ground: 2-block sandstone skirt under a sand floor at y 2; smooth sandstone path from the gate through the plaza to the pyramid door.
+- Perimeter: sandstone + sandstone wall cap (2 high) all round with 11 lanterns. Entrance: 3 spruce fence gates between chiseled sandstone pillars (x 9..11, z 19).
+- Waystone Plaza: 5x5 in the front courtyard (x 8..12, z 13..17), orange terracotta / cut sandstone checker border, smooth stone centre open to the sky, 4 lanterns on sandstone wall posts; WAYSTONE / CAMP #04B sign at (13,3,18).
+- Landmark: 2 obelisks flanking the plaza at (5,15) and (15,15): stepped plinth with 4 corner lanterns, cut sandstone shaft banded with terracotta, chiseled tip and a lantern on top at y 13.
+- Pyramid hall (x 3..17, z 1..11): sandstone walls with an orange / cyan terracotta band with blue glazed tiles and chiseled corners, 5 stepped tiers above the ceiling to a capstone lantern at y 14, lanterns on the step corners. 3-wide doorway with a chiseled frame and an orange/blue caravan banner over it.
+- Inside (cool and blue-green): light blue terracotta border, cyan terracotta field, orange / white medallion around a blue glazed centre, 4 cut sandstone pillars, 8 hanging lanterns; 2 blue beds, barrel (west); water basin with a cauldron and bench (south-west corner); chest, crafting table, furnace, hay, barrel and benches (east).
+- Courtyard: campfire with 3 stair seats (south-west), benches and hay (south-east), dead bushes, 3 lamp posts.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #04B at (13,3,20).
+- Placing it: set the sand floor (y 2) level with the desert.
+
+SURVIVAL MATERIALS (stacks of 64)
+  sandstone                                    1298  = 20 stacks + 18
+  sand                                          281  = 4 stacks + 25
+  smooth_sandstone                              142  = 2 stacks + 14
+  cut_sandstone                                 131  = 2 stacks + 3
+  sandstone_wall                                 82  = 1 stack + 18
+  lantern                                        69  = 1 stack + 5
+  cyan_terracotta                                69  = 1 stack + 5
+  orange_terracotta                              41  = 0 stacks + 41
+  light_blue_terracotta                          38  = 0 stacks + 38
+  chiseled_sandstone                             36  = 0 stacks + 36
+  white_terracotta                               12  = 0 stacks + 12
+  blue_glazed_terracotta                         10  = 0 stacks + 10
+  smooth_stone                                    9  = 0 stacks + 9
+  sandstone_stairs                                8  = 0 stacks + 8
+  smooth_sandstone_stairs                         8  = 0 stacks + 8
+  deadbush                                        5  = 0 stacks + 5
+  water                                           4  = 0 stacks + 4
+  spruce_fence_gate                               3  = 0 stacks + 3
+  barrel                                          2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  banner (white, blue border + roundel; loom)     2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  hay_block                                       2  = 0 stacks + 2
+  campfire                                        1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  total: 2261
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z14..16) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,18 "WAYSTONE / CAMP #04B"
+  OK  straight, level, open walk from the gate to the plaza (3 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #04B" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (274 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 465 walkable blocks (380 inside, 85 apron/roof/wall tops), lowest light 8 (inside 8); 0 at light 0
+  OK  stepped pyramid: base walls y3..6, ceiling y7, five steps up to a capstone with a lantern at y14
+  OK  terracotta band on the outside walls and a terracotta mosaic floor inside
+  OK  3-wide doorway facing the plaza, cool interior with 2 beds, water basin, chest, crafting table, furnace
+  OK  lantern-topped obelisk pair flanking the plaza

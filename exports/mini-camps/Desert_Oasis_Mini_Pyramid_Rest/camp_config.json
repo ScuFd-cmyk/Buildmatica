@@ -1,0 +1,84 @@
+{
+  "name": "Desert_Oasis_Mini_Pyramid_Rest",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Desert_Oasis_Mini_Pyramid_Rest",
+  "number": "#04B",
+  "floorY": 2,
+  "plazaCenter": [
+    10,
+    15
+  ],
+  "gate": [
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      11,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "sandstone",
+    "cut_sandstone",
+    "smooth_sandstone",
+    "chiseled_sandstone",
+    "lantern",
+    "orange_terracotta",
+    "blue_terracotta",
+    "blue_glazed_terracotta"
+  ],
+  "roofFromY": 7,
+  "story": [
+    "An old expedition dug this little stepped pyramid out of the dunes and made it a rest stop: thick sandstone walls keep the hall cool, and the blue-green terracotta floor stays cold even at noon.",
+    "Steer for the two lantern-topped obelisks; the Waystone sits in the courtyard right between them, and the pyramid door straight ahead leads to the beds."
+  ],
+  "extraChecks": [
+    {
+      "label": "stepped pyramid: base walls y3..6, ceiling y7, five steps up to a capstone with a lantern at y14",
+      "expr": "N(3,4,1)==='chiseled_sandstone' && N(10,7,6)==='sandstone' && N(4,8,2)==='smooth_sandstone' && N(10,12,6)==='smooth_sandstone' && N(10,13,6)==='chiseled_sandstone' && N(10,14,6)==='lantern' && SY < 16"
+    },
+    {
+      "label": "terracotta band on the outside walls and a terracotta mosaic floor inside",
+      "expr": "N(4,5,1).includes('terracotta') && N(17,5,4).includes('terracotta') && N(10,2,6)==='blue_glazed_terracotta' && N(5,2,5)==='cyan_terracotta' && N(4,2,6)==='light_blue_terracotta'"
+    },
+    {
+      "label": "3-wide doorway facing the plaza, cool interior with 2 beds, water basin, chest, crafting table, furnace",
+      "expr": "[9,10,11].every(x=>[3,4,5].every(y=>N(x,y,11)==='air')) && N(5,3,3)==='bed' && N(6,3,2)==='bed' && N(4,2,8)==='water' && N(16,3,3)==='chest' && N(16,3,5)==='furnace'"
+    },
+    {
+      "label": "lantern-topped obelisk pair flanking the plaza",
+      "expr": "[5,15].every(x=>N(x,11,15)==='cut_sandstone' && N(x,12,15)==='chiseled_sandstone' && N(x,13,15)==='lantern' && N(x,3,15)==='chiseled_sandstone')"
+    }
+  ],
+  "notes": [
+    "Tier 2: sandstone (plain, cut, smooth, chiseled), orange / cyan / light blue / white terracotta, blue glazed terracotta, sandstone walls, iron lanterns, cauldron, barrels, spruce gates. 21 x 21 footprint.",
+    "Ground: 2-block sandstone skirt under a sand floor at y 2; smooth sandstone path from the gate through the plaza to the pyramid door.",
+    "Perimeter: sandstone + sandstone wall cap (2 high) all round with 11 lanterns. Entrance: 3 spruce fence gates between chiseled sandstone pillars (x 9..11, z 19).",
+    "Waystone Plaza: 5x5 in the front courtyard (x 8..12, z 13..17), orange terracotta / cut sandstone checker border, smooth stone centre open to the sky, 4 lanterns on sandstone wall posts; WAYSTONE / CAMP #04B sign at (13,3,18).",
+    "Landmark: 2 obelisks flanking the plaza at (5,15) and (15,15): stepped plinth with 4 corner lanterns, cut sandstone shaft banded with terracotta, chiseled tip and a lantern on top at y 13.",
+    "Pyramid hall (x 3..17, z 1..11): sandstone walls with an orange / cyan terracotta band with blue glazed tiles and chiseled corners, 5 stepped tiers above the ceiling to a capstone lantern at y 14, lanterns on the step corners. 3-wide doorway with a chiseled frame and an orange/blue caravan banner over it.",
+    "Inside (cool and blue-green): light blue terracotta border, cyan terracotta field, orange / white medallion around a blue glazed centre, 4 cut sandstone pillars, 8 hanging lanterns; 2 blue beds, barrel (west); water basin with a cauldron and bench (south-west corner); chest, crafting table, furnace, hay, barrel and benches (east).",
+    "Courtyard: campfire with 3 stair seats (south-west), benches and hay (south-east), dead bushes, 3 lamp posts.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #04B at (13,3,20).",
+    "Placing it: set the sand floor (y 2) level with the desert."
+  ],
+  "wallNote": "perimeter is sandstone + sandstone wall (2 high): mobs cannot jump it"
+}
