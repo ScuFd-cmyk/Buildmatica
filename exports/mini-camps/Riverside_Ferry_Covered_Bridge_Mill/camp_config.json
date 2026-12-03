@@ -1,0 +1,215 @@
+{
+  "name": "Riverside_Ferry_Covered_Bridge_Mill",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Riverside_Ferry_Covered_Bridge_Mill",
+  "number": "#02B",
+  "floorY": 2,
+  "plazaCenter": [
+    4,
+    10
+  ],
+  "gate": [
+    [
+      19,
+      9
+    ],
+    [
+      19,
+      10
+    ],
+    [
+      19,
+      11
+    ]
+  ],
+  "approach": [
+    [
+      7,
+      9
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      10,
+      9
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      11,
+      9
+    ],
+    [
+      11,
+      10
+    ],
+    [
+      11,
+      11
+    ],
+    [
+      12,
+      9
+    ],
+    [
+      12,
+      10
+    ],
+    [
+      12,
+      11
+    ],
+    [
+      13,
+      9
+    ],
+    [
+      13,
+      10
+    ],
+    [
+      13,
+      11
+    ],
+    [
+      14,
+      9
+    ],
+    [
+      14,
+      10
+    ],
+    [
+      14,
+      11
+    ],
+    [
+      15,
+      9
+    ],
+    [
+      15,
+      10
+    ],
+    [
+      15,
+      11
+    ],
+    [
+      16,
+      9
+    ],
+    [
+      16,
+      10
+    ],
+    [
+      16,
+      11
+    ],
+    [
+      17,
+      9
+    ],
+    [
+      17,
+      10
+    ],
+    [
+      17,
+      11
+    ],
+    [
+      18,
+      9
+    ],
+    [
+      18,
+      10
+    ],
+    [
+      18,
+      11
+    ]
+  ],
+  "roofBlocks": [
+    "spruce_stairs",
+    "oak_stairs",
+    "spruce_planks",
+    "oak_planks",
+    "lantern",
+    "spruce_fence"
+  ],
+  "roofFromY": 6,
+  "wallNote": "bank fence and river railings are oak fence (1.5 high): mobs cannot jump them; the river itself runs outside the railings",
+  "story": [
+    "Long before the expedition, a miller bridged this river with a roofed crossing and hung a waterwheel off the side of his stone mill.",
+    "The wheel still turns under three lanterns on the gable, so you can see the crossing from far up the valley: walk through the covered bridge and the Waystone is waiting on the deck on the other bank."
+  ],
+  "extraChecks": [
+    {
+      "label": "waterwheel: 7 high in the river beside the mill, hub on an axle into the mill wall, bottom paddles in the water",
+      "expr": "N(12,4,16)==='oak_log' && N(13,4,16)==='oak_log' && N(12,7,16)!=='air' && N(12,1,16)!=='water' && N(12,1,15)!=='air' && N(11,1,16)==='water'"
+    },
+    {
+      "label": "lantern-lit gable over the wheel (3 lanterns) + weathervane lamp on the ridge",
+      "expr": "N(12,9,16)==='lantern' && N(12,8,15)==='lantern' && N(12,8,17)==='lantern' && N(13,12,16)==='lantern'"
+    },
+    {
+      "label": "covered bridge: roofed, 3 blocks of headroom, railed walls over a 5-wide river",
+      "expr": "[8,9,10,11,12].every(x => N(x,1,7)==='water' && N(x,2,10)==='spruce_planks' && N(x,3,10)==='air' && N(x,4,10)==='air' && N(x,5,10)==='air' && N(x,8,10)==='spruce_planks' && N(x,3,8)!=='air' && N(x,3,12)!=='air')"
+    },
+    {
+      "label": "mill room: door, 2 beds, chest under a roof",
+      "expr": "N(16,3,13)==='wooden_door' && N(16,4,13)==='wooden_door' && N(17,3,14)==='bed' && N(17,3,18)==='bed' && N(14,3,18)==='chest' && N(16,10,16)==='oak_planks'"
+    }
+  ],
+  "notes": [
+    "Tier 1: oak and spruce wood, cobblestone, a little dark oak, glass panes, white and blue wool (banner). 21 x 21 footprint: a 5-wide river (x 8..12) runs straight through north to south between two banks.",
+    "Banks: 2-block cobblestone skirt (dirt core, cobblestone faces toward the river) under a grass floor at y 2. River: dirt/clay bed at y 0, water at y 1, open to the north and south edges so it joins the real river.",
+    "Entrance: 3 oak fence gates in a log gate arch on the east side (x 19, z 9..11). The path runs straight west past the mill and through the covered bridge to the plaza; you can see the plaza through the bridge from the gate.",
+    "Covered bridge (x 7..13, z 8..12): spruce deck, log posts, fence rails with open windows above, spruce gable roof, lanterns in both portals, under the ridge and on both ridge ends.",
+    "Waystone Plaza: 5x5 on the west bank deck right at the bridge exit (x 2..6, z 8..12); spruce border, smooth stone centre, 4 fence-post corner lanterns; WAYSTONE / CAMP #02B sign at (6,3,13).",
+    "Mill room (east bank, x 13..18, z 13..19): cobblestone and oak walls, log corners, glass windows, oak gable roof; 2 blue beds, chest, barrel, hay, hanging lantern; door on the path side.",
+    "Landmark: 7-high waterwheel in the river beside the mill (spruce and dark oak rim, stripped spruce spokes, hub on an axle into the mill wall), its bottom paddles in the water, under the mill's overhanging gable lit by 3 lanterns, plus a lantern weathervane on the ridge (12 above the floor).",
+    "Also: campfire with 3 seats and a riverside bench on the west bank, a boat-landing fence gate in the west railing, cook corner (crafting table, furnace) on the east bank.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (20,5,10) facing the trail; spruce sign EXPEDITION CAMP / #02B at (20,3,13).",
+    "Placing it: line the river (x 8..12) up with a real narrow river so the water layer (y 1) is level with its surface. The dirt/clay bed at y 0 sits on the riverbed (in deeper water it forms a 1-block shelf)."
+  ],
+  "entrance": "east"
+}

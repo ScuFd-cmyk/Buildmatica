@@ -124,7 +124,7 @@ const COL = { grass_block: '#6aa84f', grass_path: '#b89a5a', cobblestone: '#7a7a
   oak_log: '#6b4a2b', stripped_oak_log: '#c8a46a', spruce_log: '#3d2a18', spruce_fence: '#5a3d22', oak_fence: '#a07c4a', fence_gate: '#e0b070',
   white_wool: '#f2f2f2', blue_wool: '#3c44aa', lantern: '#ffcf5a', campfire: '#ff8a2a', bed: '#3c44aa', chest: '#a8742a', barrel: '#8b5a2b',
   crafting_table: '#9a6a3a', furnace: '#555555', spruce_stairs: '#5a3d22', spruce_standing_sign: '#e0c080', wall_banner: '#ffffff' };
-Object.assign(COL, { water: '#3f76e4', spruce_planks: '#7a5a34', spruce_slab: '#8a6a40', hay_block: '#d9b42a', dirt: '#8b6440', oak_log: '#6b5132', stripped_spruce_log: '#a58a5c', spruce_log: '#3d2c1a' });
+Object.assign(COL, { water: '#3f76e4', spruce_planks: '#7a5a34', spruce_slab: '#8a6a40', hay_block: '#d9b42a', dirt: '#8b6440', oak_log: '#6b5132', stripped_spruce_log: '#a58a5c', spruce_log: '#3d2c1a', dark_oak_planks: '#4a3018', clay: '#a0a6b4', glass_pane: '#cfe8f0', wooden_door: '#9a7040', oak_stairs: '#b08a50' });
 const col = n => COL[n] || '#ff00ff';
 const roofSkip = (n, y) => (CFG.roofBlocks || []).includes(n) && y >= (CFG.roofFromY || 99);
 function top(x, z, skipRoof) { for (let y = SY - 1; y >= 0; y--) { const n = N(x, y, z); if (n === 'air') continue; if (skipRoof && roofSkip(n, y)) continue; return [n, y]; } return ['air', -1]; }
@@ -145,7 +145,7 @@ const shade = (hex, f) => { const v = parseInt(hex.slice(1), 16); const c = [16,
   g.setLineDash([6, 4]); g.strokeRect(PAD + (PX - 2) * CS, TITLE + PAD + (PZ - 2) * CS, 5 * CS, 5 * CS); g.setLineDash([]); g.lineWidth = 1;
   g.fillStyle = '#1565c0'; g.font = 'bold 26px sans-serif'; g.textAlign = 'center'; g.fillText('W', PAD + (PX + 0.5) * CS, TITLE + PAD + (PZ + 0.5) * CS + 9); g.textAlign = 'left';
   g.fillStyle = '#222'; g.font = 'bold 13px sans-serif';
-  g.fillText(CFG.entrance === 'north' ? 'N  (entrance)' : 'N', PAD + SX * CS / 2 - 4, TITLE + PAD - 8); g.fillText(CFG.entrance === 'north' ? 'S' : `S  (entrance)`, PAD + SX * CS / 2 - 4, TITLE + PAD + SZ * CS + 18);
+  const ENT = CFG.entrance || 'south'; g.fillText(ENT === 'north' ? 'N  (entrance)' : 'N', PAD + SX * CS / 2 - 4, TITLE + PAD - 8); g.fillText(ENT === 'south' ? 'S  (entrance)' : ENT === 'east' ? 'S        (entrance on the east side →)' : ENT === 'west' ? 'S        (← entrance on the west side)' : 'S', PAD + SX * CS / 2 - 4, TITLE + PAD + SZ * CS + 18);
   for (let i = 0; i < SX; i += 5) { g.fillStyle = '#666'; g.font = '11px sans-serif'; g.fillText(String(i), PAD + i * CS + 10, TITLE + PAD + SZ * CS + 36); }
   let ly = TITLE + PAD; const lx = PAD + SX * CS + 24; g.fillStyle = '#222'; g.font = 'bold 15px sans-serif'; g.fillText('Legend', lx, ly - 8);
   for (const n of [...used].sort()) { g.fillStyle = col(n); g.fillRect(lx, ly, 16, 16); g.strokeStyle = '#0004'; g.strokeRect(lx, ly, 16, 16); g.fillStyle = '#222'; g.font = '12.5px sans-serif'; g.fillText(n, lx + 24, ly + 13); ly += 22; }
