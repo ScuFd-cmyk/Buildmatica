@@ -1,0 +1,84 @@
+EXPEDITION MINI CAMP #05B: Coastal_Reef_Lighthouse_Keepers_Camp
+
+STORY HOOK
+The old keeper still lights the lamp every night, and lets travelling expeditions sleep in the spare beds of the cottage below in exchange for news from inland.
+Sail or walk toward the red-and-white tower: the Waystone sits on the stones right at its base, and the spiral stair inside climbs to the lamp room and the gallery.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 13) from the structure origin, i.e. standing on the floor block (10, 2, 13),
+          in the middle of the 3x3 air square x 9..11, z 12..14. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 2: stone, cobblestone (some mossy), stone bricks, polished andesite, smooth stone, white and red concrete, glowstone, iron bars, glass panes, bricks, spruce, iron lanterns, cauldron, barrels. 21 x 21 footprint.
+- Shallows (z 0..2): water at y 1 over gravel and stone with a few mossy rocks; when placing, set the north edge into the sea.
+- Headland (z 3..20): 2-block cobblestone skirt under a grass floor at y 2; a grass path from the gate straight to the lighthouse door.
+- Perimeter: stone bricks + stone brick wall cap (2 high) all round with 10 lanterns; entrance: 3 spruce fence gates between stone brick pillars (x 9..11, z 19).
+- Lighthouse (centre 10,7): polished andesite plinth, striped white / red concrete shaft (y 3..10) with iron-bar windows, spruce door facing the plaza. Inside, a stone brick spiral stair round a pillar with 3 glowstone lamps climbs to the lamp room.
+- Landmark: lamp room (y 12..13) with glass walls and a glowstone lamp, under a red concrete roof with a glowstone cap at y 14; a railed gallery all round at y 11 (iron bars, lanterns on the 4 points) on stone brick brackets.
+- Waystone Plaza: 5x5 at the lighthouse base (x 8..12, z 11..15), stone brick / andesite checker border, smooth stone centre open to the sky (the gallery overhangs only the north border), 4 lanterns on stone brick wall posts; WAYSTONE / CAMP #05B sign at (13,3,16).
+- Keeper's cottage (east, x 14..19, z 9..16): cobblestone footing, stone brick walls, spruce log corners, glass panes, brick gable roof, brick chimney with a campfire smoking on top; 2 blue beds, chest, crafting table, furnace, barrel, 2 hanging lanterns.
+- West yard: campfire hearth with 3 stair seats, a barrel, water cauldron and hay, flower patches (poppy, oxeye daisy, cornflower), 7 lamp posts.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #05B at (13,3,20).
+
+SURVIVAL MATERIALS (stacks of 64)
+  dirt                                          608  = 9 stacks + 32
+  grass_block                                   235  = 3 stacks + 43
+  stone_bricks                                  158  = 2 stacks + 30
+  cobblestone                                   137  = 2 stacks + 9
+  stone_brick_wall                               80  = 1 stack + 16
+  red_concrete                                   65  = 1 stack + 1
+  gravel                                         61  = 0 stacks + 61
+  water                                          55  = 0 stacks + 55
+  spruce_planks                                  50  = 0 stacks + 50
+  mossy_cobblestone                              46  = 0 stacks + 46
+  smooth_stone                                   46  = 0 stacks + 46
+  white_concrete                                 43  = 0 stacks + 43
+  lantern                                        32  = 0 stacks + 32
+  brick_stairs                                   31  = 0 stacks + 31
+  stone_brick_stairs                             28  = 0 stacks + 28
+  glass_pane                                     27  = 0 stacks + 27
+  iron_bars                                      26  = 0 stacks + 26
+  polished_andesite                              24  = 0 stacks + 24
+  brick_block                                    22  = 0 stacks + 22
+  stone                                          17  = 0 stacks + 17
+  mossy_stone_bricks                             13  = 0 stacks + 13
+  spruce_log                                     12  = 0 stacks + 12
+  dirt_path (shovel on grass)                     9  = 0 stacks + 9
+  glowstone                                       6  = 0 stacks + 6
+  spruce_door                                     4  = 0 stacks + 4
+  poppy                                           3  = 0 stacks + 3
+  oxeye_daisy                                     3  = 0 stacks + 3
+  spruce_fence_gate                               3  = 0 stacks + 3
+  barrel                                          2  = 0 stacks + 2
+  campfire                                        2  = 0 stacks + 2
+  cornflower                                      2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  hay_block                                       1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  total: 1860
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z12..14) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,16 "WAYSTONE / CAMP #05B"
+  OK  straight, level, open walk from the gate to the plaza (9 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #05B" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 2, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (202 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 360 walkable blocks (232 inside, 128 apron/roof/wall tops), lowest light 6 (inside 8); 0 at light 0
+  OK  striped lighthouse under 16 tall: white / red concrete bands y3..10, red roof with a glowstone cap at y14
+  OK  spiral stair (no ladders) climbs from the door to the lamp room
+  OK  lamp room: glass walls, glowstone lamp, doorway west onto the railed gallery
+  OK  keeper's cottage: 2 beds, chest, crafting table, furnace, brick roof and a chimney with a campfire

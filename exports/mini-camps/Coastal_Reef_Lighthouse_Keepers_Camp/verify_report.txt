@@ -1,0 +1,155 @@
+file: Coastal_Reef_Lighthouse_Keepers_Camp.mcstructure (64060 bytes)
+format_version: 1
+size: [21, 15, 21]  (footprint 21 x 21, height 15)
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 6615 (expected 6615), layer1 all -1: true
+entities: 0
+palette: 76 entries
+  [0] minecraft:stone {}
+  [1] minecraft:gravel {}
+  [2] minecraft:cobblestone {}
+  [3] minecraft:mossy_cobblestone {}
+  [4] minecraft:water {"liquid_depth":0}
+  [5] minecraft:air {}
+  [6] minecraft:grass_block {}
+  [7] minecraft:stone_bricks {}
+  [8] minecraft:mossy_stone_bricks {}
+  [9] minecraft:stone_brick_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"none","wall_connection_type_south":"tall","wall_connection_type_west":"none","wall_post_bit":1}
+  [10] minecraft:stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":0}
+  [11] minecraft:stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"tall","wall_connection_type_south":"tall","wall_connection_type_west":"none","wall_post_bit":1}
+  [12] minecraft:stone_brick_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"tall","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [13] minecraft:lantern {"hanging":0}
+  [14] minecraft:dirt {}
+  [15] minecraft:stone_brick_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":0}
+  [16] minecraft:barrel {"facing_direction":1,"open_bit":0}
+  [17] minecraft:hay_block {"deprecated":0,"pillar_axis":"y"}
+  [18] minecraft:poppy {}
+  [19] minecraft:stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [20] minecraft:cauldron {"cauldron_liquid":"water","fill_level":6}
+  [21] minecraft:stone_brick_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [22] minecraft:oxeye_daisy {}
+  [23] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"south"}
+  [24] minecraft:stone_brick_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [25] minecraft:stone_brick_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"tall","wall_post_bit":1}
+  [26] minecraft:stone_brick_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [27] minecraft:cornflower {}
+  [28] minecraft:iron_bars {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [29] minecraft:iron_bars {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [30] minecraft:iron_bars {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [31] minecraft:polished_andesite {}
+  [32] minecraft:stone_brick_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":0}
+  [33] minecraft:smooth_stone {}
+  [34] minecraft:iron_bars {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [35] minecraft:white_concrete {}
+  [36] minecraft:red_concrete {}
+  [37] minecraft:stone_brick_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":2}
+  [38] minecraft:stone_brick_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":3}
+  [39] minecraft:glass_pane {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [40] minecraft:grass_path {}
+  [41] minecraft:stone_brick_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3}
+  [42] minecraft:spruce_fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"south","open_bit":0}
+  [43] minecraft:iron_bars {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [44] minecraft:glass_pane {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [45] minecraft:spruce_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"north","open_bit":0,"upper_block_bit":0}
+  [46] minecraft:glowstone {}
+  [47] minecraft:spruce_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"north","open_bit":0,"upper_block_bit":1}
+  [48] minecraft:iron_bars {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [49] minecraft:wall_banner {"facing_direction":3}
+  [50] minecraft:glass_pane {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [51] minecraft:iron_bars {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [52] minecraft:glass_pane {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [53] minecraft:glass_pane {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [54] minecraft:glass_pane {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [55] minecraft:glass_pane {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [56] minecraft:stone_brick_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [57] minecraft:spruce_standing_sign {"ground_sign_direction":0}
+  [58] minecraft:stone_brick_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":1}
+  [59] minecraft:spruce_planks {}
+  [60] minecraft:spruce_log {"pillar_axis":"y"}
+  [61] minecraft:spruce_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"east","open_bit":0,"upper_block_bit":0}
+  [62] minecraft:stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"tall","wall_connection_type_west":"none","wall_post_bit":1}
+  [63] minecraft:spruce_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"east","open_bit":0,"upper_block_bit":1}
+  [64] minecraft:brick_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [65] minecraft:bed {"direction":3,"head_piece_bit":0,"occupied_bit":0}
+  [66] minecraft:bed {"direction":3,"head_piece_bit":1,"occupied_bit":0}
+  [67] minecraft:lantern {"hanging":1}
+  [68] minecraft:brick_block {}
+  [69] minecraft:furnace {"minecraft:cardinal_direction":"west"}
+  [70] minecraft:crafting_table {}
+  [71] minecraft:chest {"minecraft:cardinal_direction":"west"}
+  [72] minecraft:brick_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [73] minecraft:stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"tall","wall_connection_type_west":"tall","wall_post_bit":1}
+  [74] minecraft:stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1}
+  [75] minecraft:stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"tall","wall_connection_type_south":"none","wall_connection_type_west":"tall","wall_post_bit":1}
+block_position_data: 11 block entities {"Barrel":2,"Banner":1,"Sign":2,"Bed":4,"Furnace":1,"Chest":1}, all matched to their blocks: yes
+  sign @13,3,16: "WAYSTONE\nCAMP #05B"
+  sign @13,3,20: "EXPEDITION CAMP\n#05B"
+  banner @10,5,20: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  bed half @15,3,14: color 11
+  bed half @15,3,15: color 11
+  bed half @16,3,14: color 11
+  bed half @16,3,15: color 11
+  plaza center open to the sky all the way up: true
+  inside light levels: 8,9,10,11,12,13,14,15 (hostile mobs only spawn at block light 0 in Bedrock)
+  stone bricks + stone brick wall cap (2 high) all round, including along the shore: mobs cannot jump it
+detail checks:
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z12..14) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,16 "WAYSTONE / CAMP #05B"
+  OK  straight, level, open walk from the gate to the plaza (9 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #05B" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 2, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (202 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 360 walkable blocks (232 inside, 128 apron/roof/wall tops), lowest light 6 (inside 8); 0 at light 0
+  OK  striped lighthouse under 16 tall: white / red concrete bands y3..10, red roof with a glowstone cap at y14
+  OK  spiral stair (no ladders) climbs from the door to the lamp room
+  OK  lamp room: glass walls, glowstone lamp, doorway west onto the railed gallery
+  OK  keeper's cottage: 2 beds, chest, crafting table, furnace, brick roof and a chimney with a campfire
+materials (Survival, stacks of 64):
+  dirt                                          608  = 9 stacks + 32
+  grass_block                                   235  = 3 stacks + 43
+  stone_bricks                                  158  = 2 stacks + 30
+  cobblestone                                   137  = 2 stacks + 9
+  stone_brick_wall                               80  = 1 stack + 16
+  red_concrete                                   65  = 1 stack + 1
+  gravel                                         61  = 0 stacks + 61
+  water                                          55  = 0 stacks + 55
+  spruce_planks                                  50  = 0 stacks + 50
+  mossy_cobblestone                              46  = 0 stacks + 46
+  smooth_stone                                   46  = 0 stacks + 46
+  white_concrete                                 43  = 0 stacks + 43
+  lantern                                        32  = 0 stacks + 32
+  brick_stairs                                   31  = 0 stacks + 31
+  stone_brick_stairs                             28  = 0 stacks + 28
+  glass_pane                                     27  = 0 stacks + 27
+  iron_bars                                      26  = 0 stacks + 26
+  polished_andesite                              24  = 0 stacks + 24
+  brick_block                                    22  = 0 stacks + 22
+  stone                                          17  = 0 stacks + 17
+  mossy_stone_bricks                             13  = 0 stacks + 13
+  spruce_log                                     12  = 0 stacks + 12
+  dirt_path (shovel on grass)                     9  = 0 stacks + 9
+  glowstone                                       6  = 0 stacks + 6
+  spruce_door                                     4  = 0 stacks + 4
+  poppy                                           3  = 0 stacks + 3
+  oxeye_daisy                                     3  = 0 stacks + 3
+  spruce_fence_gate                               3  = 0 stacks + 3
+  barrel                                          2  = 0 stacks + 2
+  campfire                                        2  = 0 stacks + 2
+  cornflower                                      2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  hay_block                                       1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  total: 1860 blocks

@@ -10,6 +10,7 @@ function j(p){const n=p.name.replace('minecraft:',''),s=p.states;
  case 'spruce_log':case 'oak_log':case 'dark_oak_log':case 'stripped_oak_log':case 'stripped_spruce_log':case 'hay_block':return `${n}[axis=${s.pillar_axis}]`;
  case 'deadbush':return 'dead_bush';
  case 'hardened_clay':return 'terracotta';
+ case 'brick_block':return 'bricks';
  case 'ladder':return `ladder[facing=${F[s.facing_direction]}]`;
  case 'iron_chain':return `chain[axis=${s.pillar_axis}]`;
  case 'lantern':return `lantern[hanging=${!!s.hanging}]`;

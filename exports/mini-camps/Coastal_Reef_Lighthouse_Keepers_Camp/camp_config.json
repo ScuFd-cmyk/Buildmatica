@@ -1,0 +1,114 @@
+{
+  "name": "Coastal_Reef_Lighthouse_Keepers_Camp",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Coastal_Reef_Lighthouse_Keepers_Camp",
+  "number": "#05B",
+  "floorY": 2,
+  "plazaCenter": [
+    10,
+    13
+  ],
+  "gate": [
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      11,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      9,
+      16
+    ],
+    [
+      10,
+      16
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      9,
+      17
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "brick_stairs",
+    "brick_block",
+    "stone_bricks",
+    "stone_brick_stairs",
+    "smooth_stone",
+    "red_concrete",
+    "white_concrete",
+    "glowstone",
+    "iron_bars",
+    "glass_pane",
+    "lantern",
+    "campfire",
+    "spruce_planks",
+    "cobblestone"
+  ],
+  "roofFromY": 6,
+  "story": [
+    "The old keeper still lights the lamp every night, and lets travelling expeditions sleep in the spare beds of the cottage below in exchange for news from inland.",
+    "Sail or walk toward the red-and-white tower: the Waystone sits on the stones right at its base, and the spiral stair inside climbs to the lamp room and the gallery."
+  ],
+  "extraChecks": [
+    {
+      "label": "striped lighthouse under 16 tall: white / red concrete bands y3..10, red roof with a glowstone cap at y14",
+      "expr": "N(9,3,5)==='white_concrete' && N(9,5,5)==='red_concrete' && N(9,7,5)==='white_concrete' && N(9,10,5)==='red_concrete' && N(10,5,5)==='iron_bars' && N(9,14,7)==='red_concrete' && N(10,14,7)==='glowstone' && SY < 16"
+    },
+    {
+      "label": "spiral stair (no ladders) climbs from the door to the lamp room",
+      "expr": "N(10,3,9)==='spruce_door' && [[9,3,8],[9,4,7],[9,5,6],[10,6,6],[11,7,6],[11,8,7],[11,9,8],[10,10,8],[9,11,8]].every(([x,y,z])=>N(x,y,z)==='stone_brick_stairs') && N(10,11,8)==='air' && N(11,11,8)==='air' && N(10,8,9)!=='air'"
+    },
+    {
+      "label": "lamp room: glass walls, glowstone lamp, doorway west onto the railed gallery",
+      "expr": "N(10,12,7)==='glowstone' && N(10,13,7)==='glowstone' && N(10,12,5)==='glass_pane' && N(8,12,7)==='air' && N(8,13,7)==='air' && N(6,12,7)==='iron_bars' && N(10,12,3)==='iron_bars' && N(7,11,7)==='smooth_stone' && N(7,12,7)==='air'"
+    },
+    {
+      "label": "keeper's cottage: 2 beds, chest, crafting table, furnace, brick roof and a chimney with a campfire",
+      "expr": "N(15,3,15)==='bed' && N(16,3,14)==='bed' && N(18,3,12)==='chest' && N(18,3,11)==='crafting_table' && N(18,3,10)==='furnace' && N(14,3,13)==='spruce_door' && N(16,8,12)==='brick_block' && N(19,9,10)==='campfire'"
+    }
+  ],
+  "notes": [
+    "Tier 2: stone, cobblestone (some mossy), stone bricks, polished andesite, smooth stone, white and red concrete, glowstone, iron bars, glass panes, bricks, spruce, iron lanterns, cauldron, barrels. 21 x 21 footprint.",
+    "Shallows (z 0..2): water at y 1 over gravel and stone with a few mossy rocks; when placing, set the north edge into the sea.",
+    "Headland (z 3..20): 2-block cobblestone skirt under a grass floor at y 2; a grass path from the gate straight to the lighthouse door.",
+    "Perimeter: stone bricks + stone brick wall cap (2 high) all round with 10 lanterns; entrance: 3 spruce fence gates between stone brick pillars (x 9..11, z 19).",
+    "Lighthouse (centre 10,7): polished andesite plinth, striped white / red concrete shaft (y 3..10) with iron-bar windows, spruce door facing the plaza. Inside, a stone brick spiral stair round a pillar with 3 glowstone lamps climbs to the lamp room.",
+    "Landmark: lamp room (y 12..13) with glass walls and a glowstone lamp, under a red concrete roof with a glowstone cap at y 14; a railed gallery all round at y 11 (iron bars, lanterns on the 4 points) on stone brick brackets.",
+    "Waystone Plaza: 5x5 at the lighthouse base (x 8..12, z 11..15), stone brick / andesite checker border, smooth stone centre open to the sky (the gallery overhangs only the north border), 4 lanterns on stone brick wall posts; WAYSTONE / CAMP #05B sign at (13,3,16).",
+    "Keeper's cottage (east, x 14..19, z 9..16): cobblestone footing, stone brick walls, spruce log corners, glass panes, brick gable roof, brick chimney with a campfire smoking on top; 2 blue beds, chest, crafting table, furnace, barrel, 2 hanging lanterns.",
+    "West yard: campfire hearth with 3 stair seats, a barrel, water cauldron and hay, flower patches (poppy, oxeye daisy, cornflower), 7 lamp posts.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #05B at (13,3,20)."
+  ],
+  "wallNote": "stone bricks + stone brick wall cap (2 high) all round, including along the shore: mobs cannot jump it"
+}
