@@ -1,0 +1,107 @@
+{
+  "name": "End_Voyagers_Void_Watchpost",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/End_Voyagers_Void_Watchpost",
+  "number": "#10A",
+  "floorY": 2,
+  "plazaCenter": [
+    10,
+    9
+  ],
+  "gate": [
+    [
+      10,
+      17
+    ]
+  ],
+  "approach": [
+    [
+      10,
+      12
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      10,
+      16
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      10,
+      19
+    ]
+  ],
+  "roofBlocks": [
+    "purpur_slab",
+    "end_stone_brick_wall",
+    "purpur_block",
+    "purpur_pillar",
+    "end_rod",
+    "lantern",
+    "end_bricks"
+  ],
+  "roofFromY": 8,
+  "wallNote": "fully enclosed: purpur walls with purpur pillars (y3..7), end stone brick band and ceiling (y8), purpur slab roof (y9) with an end stone brick wall parapet; windows ONLY in the bottom row (y3, purple stained glass, below eye level); one iron door with buttons",
+  "story": [
+    "Out past the dragon's island the expedition anchored a watchpost on a lonely end stone rock: purpur walls, windows set low at your feet so no enderman ever catches your eye, and a railing all round the edge of the void.",
+    "From the far islands you will see the purpur spire with its glowing end rods; cross the railing gap, go through the iron door, and the Waystone is straight ahead in the middle of the hall."
+  ],
+  "extraChecks": [
+    {
+      "label": "windows below eye level: glass only in the bottom row (y3) of the walls, solid purpur / end stone at y4..7 (eye level and up) all round",
+      "expr": "(()=>{for(let x=2;x<=18;x++)for(let z=2;z<=17;z++){const w=x===2||x===18||z===2||z===17;if(!w)continue;for(let y=4;y<=7;y++){const n=N(x,y,z);if(!/purpur|end_bricks|obsidian|iron_door/.test(n))return false;}}for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){if(/glass/.test(N(x,y,z))&&y!==3)return false;}return true;})()"
+    },
+    {
+      "label": "fully enclosed: solid ceiling (y8) over every cell of the watchpost",
+      "expr": "(()=>{for(let x=2;x<=18;x++)for(let z=2;z<=17;z++)if(!/purpur|end_bricks/.test(N(x,8,z)))return false;return true;})()"
+    },
+    {
+      "label": "railing round the void: every edge cell of the platform (x0/x20/z0/z20) at y3 is an end stone brick wall, purpur pillar or obsidian post, except the 3-wide south gap",
+      "expr": "(()=>{for(let x=0;x<=20;x++)for(let z=0;z<=20;z++){if(!(x===0||x===20||z===0||z===20))continue;if(z===20&&x>=9&&x<=11)continue;if(!/end_stone_brick_wall|purpur_pillar|obsidian/.test(N(x,3,z)))return false;}return true;})()"
+    },
+    {
+      "label": "NO beds, NO respawn anchor",
+      "expr": "(()=>{for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){if(/^bed$|respawn_anchor/.test(N(x,y,z)))return false;}return true;})()"
+    },
+    {
+      "label": "ender chest (+ double chest, barrels)",
+      "expr": "N(17,3,4)==='ender_chest' && N(17,3,5)==='chest' && N(17,3,6)==='chest' && N(15,3,3)==='barrel'"
+    },
+    {
+      "label": "iron door with buttons inside and out, obsidian frame",
+      "expr": "N(10,3,17)==='iron_door' && N(10,4,17)==='iron_door' && N(11,4,18)==='stone_button' && N(9,4,16)==='stone_button' && N(9,3,17)==='obsidian'"
+    },
+    {
+      "label": "seating nook round the campfire (4 purpur stair seats), crafting table, furnace, smoker, brewing stand",
+      "expr": "N(5,3,5)==='campfire' && ['4,5','6,5','5,4','5,6'].every(p=>{const [x,z]=p.split(',');return N(+x,3,+z)==='purpur_stairs'}) && N(3,3,9)==='crafting_table' && N(3,3,10)==='furnace' && N(3,3,11)==='smoker' && N(3,3,13)==='brewing_stand'"
+    },
+    {
+      "label": "landmark: purpur spire over the plaza rising to y14 with end rods (top, 4 corners, 4 sides)",
+      "expr": "[9,10,11,12,13].every(y=>/purpur/.test(N(10,y,9))) && N(10,14,9)==='end_rod' && [[9,8],[11,8],[9,10],[11,10]].every(([x,z])=>N(x,11,z)==='end_rod') && [[8,9],[12,9],[10,7],[10,11]].every(([x,z])=>N(x,10,z)==='end_rod') && SY<16"
+    }
+  ],
+  "notes": [
+    "Tier 5, for the End islands: purpur blocks and pillars, end stone and end stone bricks, obsidian, purple stained glass, end rods, lanterns, iron door. 21 x 21 footprint, 15 tall.",
+    "Fully enclosed watchpost x 2..18 / z 2..17: purpur walls with purpur pillars from y 3 to y 7, an end stone brick band and ceiling at y 8, a purpur slab roof at y 9 with an end stone brick wall parapet.",
+    "Windows below eye level: the ONLY glass is the bottom wall row (y 3, purple stained glass), so you see out by looking down and never meet an enderman's eyes; everything from y 4 up is solid.",
+    "Railing round the void: an end stone brick wall runs right round the platform edge (x 0, x 20, z 0, z 20) with purpur pillar posts topped by end rods; the only gap is 3 wide on the south (x 9..11) between obsidian gate posts.",
+    "NO beds and NO respawn anchor (sign by the campfire). Ender chest with a double chest and 2 barrels (north-east), workshop with crafting table, furnace, smoker, brewing stand, water cauldron and anvil (west), chart corner with cartography table and lectern (east), campfire nook with 4 purpur seats (north-west).",
+    "Waystone Plaza in the middle of the hall (x 8..12, z 7..11), centre (10,9), 5 blocks of air up to the ceiling, obsidian corners with end rods on end stone brick wall posts; WAYSTONE / CAMP #10A sign at (13,3,11). A straight level walk from the iron door (10,3,17) north to it.",
+    "Landmark: purpur spire on the roof right above the plaza, rising to y 13 with an end rod on top (y 14) and 8 more end rods round its base.",
+    "Series signature: real banner (white, blue border + roundel) over the iron door at (10,5,18); spruce sign EXPEDITION CAMP / #10A at (13,3,19). Door faces south.",
+    "Placing it: on a flat end stone island; the skirt is end stone (y 0..1). Endermen can still teleport inside, as anywhere; the low windows just stop you aggro-ing them by looking."
+  ],
+  "end": true
+}

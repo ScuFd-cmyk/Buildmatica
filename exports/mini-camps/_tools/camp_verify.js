@@ -25,7 +25,7 @@ out.push(`block_indices: ${st.block_indices.length} layers, layer0 ${L0.length} 
 out.push(`entities: ${st.entities.length}`);
 out.push(`palette: ${pal.length} entries`);
 for (const [i, p] of pal.entries()) out.push(`  [${i}] ${p.name} ${JSON.stringify(p.states)}`);
-const BE = { Chest: ['chest'], Barrel: ['barrel'], Furnace: ['furnace'], Smoker: ['smoker'], Sign: ['standing_sign', 'wall_sign', 'spruce_standing_sign', 'spruce_wall_sign'], Bed: ['bed'], Banner: ['wall_banner', 'standing_banner'] };
+const BE = { Chest: ['chest'], Barrel: ['barrel'], Furnace: ['furnace'], Smoker: ['smoker'], Sign: ['standing_sign', 'wall_sign', 'spruce_standing_sign', 'spruce_wall_sign'], Bed: ['bed'], Banner: ['wall_banner', 'standing_banner'], EnderChest: ['ender_chest'], BrewingStand: ['brewing_stand'], BlastFurnace: ['blast_furnace'], Barrel: ['barrel'] };
 const needBE = new Set(Object.values(BE).flat());
 let beBad = 0;
 for (const e of ents) if (!(BE[e.id] || []).includes(N(e.x, e.y, e.z))) beBad++;
@@ -62,7 +62,7 @@ let skyClear = true; for (let dx = -1; dx <= 1; dx++) for (let dz = -1; dz <= 1;
 out.push(`  plaza center open to the sky all the way up: ${skyClear}`);
 chk(`floor under the plaza center (y${CFG.floorY}) is solid: ${[...new Set(under)].join(',')}`, under.every(SOLID_TOP));
 const border = []; for (let dx = -2; dx <= 2; dx++) for (let dz = -2; dz <= 2; dz++) if (Math.max(Math.abs(dx), Math.abs(dz)) === 2) border.push([PX + dx, PZ + dz]);
-const borderLights = border.filter(([x, z]) => [Y, Y + 1, Y + 2, Y + 3].some(y => /lantern|campfire|torch|shroomlight/.test(N(x, y, z)))).length;
+const borderLights = border.filter(([x, z]) => [Y, Y + 1, Y + 2, Y + 3].some(y => /lantern|campfire|torch|shroomlight|end_rod/.test(N(x, y, z)))).length;
 chk(`plaza lit from the border only: ${borderLights} lights on the border, none in the center`, borderLights > 0 && center.every(n => n === 'air'));
 const wsign = ents.find(e => e.id === 'Sign' && /WAYSTONE/.test(e.FrontText.Text));
 chk(`WAYSTONE sign next to the plaza: ${wsign ? `@${wsign.x},${wsign.y},${wsign.z} "${wsign.FrontText.Text.replace(/\n/g, ' / ')}"` : 'missing'}`, !!wsign && Math.max(Math.abs(wsign.x - PX), Math.abs(wsign.z - PZ)) <= 3 && wsign.FrontText.Text.includes(CFG.number));
@@ -74,9 +74,10 @@ chk(`straight, level, open walk from the gate to the plaza (${CFG.approach.lengt
 const sig = ents.find(e => e.id === 'Sign' && /EXPEDITION CAMP/.test(e.FrontText.Text));
 chk(`series sign "EXPEDITION CAMP / ${CFG.number}" (spruce): ${sig ? `@${sig.x},${sig.y},${sig.z} ${N(sig.x, sig.y, sig.z)}` : 'missing'}`, !!sig && sig.FrontText.Text.includes(CFG.number) && N(sig.x, sig.y, sig.z).startsWith('spruce'));
 chk(`blue-and-white banner over the entrance`, ents.some(e => e.id === 'Banner' && e.Base === 15 && (e.Patterns || []).some(p => p.Color === 4)));
-const need = CFG.nether ? ['chest', 'crafting_table', 'campfire'] : ['bed', 'chest', 'crafting_table', 'campfire'];
-chk(`has ${CFG.nether ? '' : '2 beds, '}chest, crafting table, furnace/smoker, campfire: beds ${beds}, ${need.map(n => `${n} ${counts[n] || 0}`).join(', ')}, furnace ${counts.furnace || 0}, smoker ${counts.smoker || 0}`,
-  (CFG.nether ? beds === 0 : beds === 2) && need.every(n => counts[n]) && (counts.furnace || counts.smoker));
+const NOBED = !!(CFG.nether || CFG.end);
+const need = NOBED ? ['chest', 'crafting_table', 'campfire'] : ['bed', 'chest', 'crafting_table', 'campfire'];
+chk(`has ${NOBED ? '' : '2 beds, '}chest, crafting table, furnace/smoker, campfire: beds ${beds}, ${need.map(n => `${n} ${counts[n] || 0}`).join(', ')}, furnace ${counts.furnace || 0}, smoker ${counts.smoker || 0}`,
+  (NOBED ? beds === 0 : beds === 2) && need.every(n => counts[n]) && (counts.furnace || counts.smoker));
 
 // ---------- enclosure: flood fill at the standing layer (2 high) from the plaza ----------
 const inside = new Set(), q = [[PX, PZ]]; inside.add(PX + ',' + PZ); let escaped = null;

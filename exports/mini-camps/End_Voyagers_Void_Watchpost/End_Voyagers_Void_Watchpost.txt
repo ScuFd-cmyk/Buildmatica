@@ -1,0 +1,78 @@
+EXPEDITION MINI CAMP #10A: End_Voyagers_Void_Watchpost
+
+STORY HOOK
+Out past the dragon's island the expedition anchored a watchpost on a lonely end stone rock: purpur walls, windows set low at your feet so no enderman ever catches your eye, and a railing all round the edge of the void.
+From the far islands you will see the purpur spire with its glowing end rods; cross the railing gap, go through the iron door, and the Waystone is straight ahead in the middle of the hall.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 9) from the structure origin, i.e. standing on the floor block (10, 2, 9),
+          in the middle of the 3x3 air square x 9..11, z 8..10. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 5, for the End islands: purpur blocks and pillars, end stone and end stone bricks, obsidian, purple stained glass, end rods, lanterns, iron door. 21 x 21 footprint, 15 tall.
+- Fully enclosed watchpost x 2..18 / z 2..17: purpur walls with purpur pillars from y 3 to y 7, an end stone brick band and ceiling at y 8, a purpur slab roof at y 9 with an end stone brick wall parapet.
+- Windows below eye level: the ONLY glass is the bottom wall row (y 3, purple stained glass), so you see out by looking down and never meet an enderman's eyes; everything from y 4 up is solid.
+- Railing round the void: an end stone brick wall runs right round the platform edge (x 0, x 20, z 0, z 20) with purpur pillar posts topped by end rods; the only gap is 3 wide on the south (x 9..11) between obsidian gate posts.
+- NO beds and NO respawn anchor (sign by the campfire). Ender chest with a double chest and 2 barrels (north-east), workshop with crafting table, furnace, smoker, brewing stand, water cauldron and anvil (west), chart corner with cartography table and lectern (east), campfire nook with 4 purpur seats (north-west).
+- Waystone Plaza in the middle of the hall (x 8..12, z 7..11), centre (10,9), 5 blocks of air up to the ceiling, obsidian corners with end rods on end stone brick wall posts; WAYSTONE / CAMP #10A sign at (13,3,11). A straight level walk from the iron door (10,3,17) north to it.
+- Landmark: purpur spire on the roof right above the plaza, rising to y 13 with an end rod on top (y 14) and 8 more end rods round its base.
+- Series signature: real banner (white, blue border + roundel) over the iron door at (10,5,18); spruce sign EXPEDITION CAMP / #10A at (13,3,19). Door faces south.
+- Placing it: on a flat end stone island; the skirt is end stone (y 0..1). Endermen can still teleport inside, as anywhere; the low windows just stop you aggro-ing them by looking.
+
+SURVIVAL MATERIALS (stacks of 64)
+  end_stone                                     919  = 14 stacks + 23
+  purpur_block                                  458  = 7 stacks + 10
+  end_bricks                                    396  = 6 stacks + 12
+  purpur_slab                                   208  = 3 stacks + 16
+  end_stone_brick_wall                          126  = 1 stack + 62
+  purpur_pillar                                 123  = 1 stack + 59
+  purple_stained_glass                           46  = 0 stacks + 46
+  end_rod                                        34  = 0 stacks + 34
+  obsidian                                       19  = 0 stacks + 19
+  lantern                                        18  = 0 stacks + 18
+  purpur_stairs                                   4  = 0 stacks + 4
+  spruce_sign                                     3  = 0 stacks + 3
+  stone_button                                    2  = 0 stacks + 2
+  iron_door                                       2  = 0 stacks + 2
+  barrel                                          2  = 0 stacks + 2
+  magenta_carpet                                  2  = 0 stacks + 2
+  chest                                           2  = 0 stacks + 2
+  spruce_wall_sign                                2  = 0 stacks + 2
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  brewing_stand                                   1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  anvil                                           1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  end_brick_stairs                                1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  ender_chest                                     1  = 0 stacks + 1
+  cartography_table                               1  = 0 stacks + 1
+  lectern                                         1  = 0 stacks + 1
+  total: 2378
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z8..10) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: purpur_block
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,11 "WAYSTONE / CAMP #10A"
+  OK  straight, level, open walk from the gate to the plaza (7 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #10A" (spruce): @13,3,19 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has chest, crafting table, furnace/smoker, campfire: beds 0, chest 2, crafting_table 1, campfire 1, furnace 1, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (200 cells reachable)
+  OK  entrance closes with a gate: iron_door
+  OK  no dark spots: 526 walkable blocks (395 inside, 131 apron/roof/wall tops), lowest light 8 (inside 8); 0 at light 0
+  OK  windows below eye level: glass only in the bottom row (y3) of the walls, solid purpur / end stone at y4..7 (eye level and up) all round
+  OK  fully enclosed: solid ceiling (y8) over every cell of the watchpost
+  OK  railing round the void: every edge cell of the platform (x0/x20/z0/z20) at y3 is an end stone brick wall, purpur pillar or obsidian post, except the 3-wide south gap
+  OK  NO beds, NO respawn anchor
+  OK  ender chest (+ double chest, barrels)
+  OK  iron door with buttons inside and out, obsidian frame
+  OK  seating nook round the campfire (4 purpur stair seats), crafting table, furnace, smoker, brewing stand
+  OK  landmark: purpur spire over the plaza rising to y14 with end rods (top, 4 corners, 4 sides)

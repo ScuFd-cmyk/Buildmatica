@@ -1,0 +1,119 @@
+file: End_Voyagers_Void_Watchpost.mcstructure (61358 bytes)
+format_version: 1
+size: [21, 15, 21]  (footprint 21 x 21, height 15)
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 6615 (expected 6615), layer1 all -1: true
+entities: 0
+palette: 46 entries
+  [0] minecraft:end_stone {}
+  [1] minecraft:end_bricks {}
+  [2] minecraft:purpur_pillar {"pillar_axis":"y"}
+  [3] minecraft:end_stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":0}
+  [4] minecraft:end_rod {"facing_direction":1}
+  [5] minecraft:air {}
+  [6] minecraft:end_stone_brick_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":0}
+  [7] minecraft:purple_stained_glass {}
+  [8] minecraft:purpur_block {"pillar_axis":"y"}
+  [9] minecraft:end_stone_brick_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"none","wall_connection_type_south":"tall","wall_connection_type_west":"none","wall_post_bit":1}
+  [10] minecraft:end_stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"tall","wall_connection_type_south":"tall","wall_connection_type_west":"none","wall_post_bit":1}
+  [11] minecraft:end_stone_brick_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"tall","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [12] minecraft:lantern {"hanging":0}
+  [13] minecraft:spruce_standing_sign {"ground_sign_direction":12}
+  [14] minecraft:crafting_table {}
+  [15] minecraft:furnace {"minecraft:cardinal_direction":"east"}
+  [16] minecraft:smoker {"minecraft:cardinal_direction":"east"}
+  [17] minecraft:brewing_stand {"brewing_stand_slot_a_bit":0,"brewing_stand_slot_b_bit":0,"brewing_stand_slot_c_bit":0}
+  [18] minecraft:cauldron {"cauldron_liquid":"water","fill_level":6}
+  [19] minecraft:purpur_slab {"minecraft:vertical_half":"bottom"}
+  [20] minecraft:purpur_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [21] minecraft:anvil {"minecraft:cardinal_direction":"north"}
+  [22] minecraft:purpur_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3}
+  [23] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"east"}
+  [24] minecraft:purpur_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [25] minecraft:end_brick_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":2}
+  [26] minecraft:obsidian {}
+  [27] minecraft:purpur_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [28] minecraft:end_stone_brick_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"tall","wall_post_bit":1}
+  [29] minecraft:end_stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [30] minecraft:stone_button {"button_pressed_bit":0,"facing_direction":2}
+  [31] minecraft:iron_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"north","open_bit":0,"upper_block_bit":0}
+  [32] minecraft:iron_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"north","open_bit":0,"upper_block_bit":1}
+  [33] minecraft:wall_banner {"facing_direction":3}
+  [34] minecraft:stone_button {"button_pressed_bit":0,"facing_direction":3}
+  [35] minecraft:spruce_standing_sign {"ground_sign_direction":0}
+  [36] minecraft:barrel {"facing_direction":1,"open_bit":0}
+  [37] minecraft:magenta_carpet {}
+  [38] minecraft:ender_chest {"minecraft:cardinal_direction":"west"}
+  [39] minecraft:chest {"minecraft:cardinal_direction":"west"}
+  [40] minecraft:cartography_table {}
+  [41] minecraft:lectern {"minecraft:cardinal_direction":"west","powered_bit":0}
+  [42] minecraft:purpur_slab {"minecraft:vertical_half":"top"}
+  [43] minecraft:spruce_wall_sign {"facing_direction":4}
+  [44] minecraft:end_stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"tall","wall_connection_type_west":"tall","wall_post_bit":1}
+  [45] minecraft:end_stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"tall","wall_connection_type_south":"none","wall_connection_type_west":"tall","wall_post_bit":1}
+block_position_data: 14 block entities {"Sign":5,"Furnace":1,"Smoker":1,"BrewingStand":1,"Banner":1,"Barrel":2,"EnderChest":1,"Chest":2}, all matched to their blocks: yes
+  sign @3,3,7: "NO BEDS HERE!\nBeds explode in\nthe End: respawn\nat the hub"
+  sign @13,3,11: "WAYSTONE\nCAMP #10A"
+  sign @13,3,19: "EXPEDITION CAMP\n#10A"
+  sign @17,5,4: "ENDER CHEST\nyour stuff from\nthe hub is here"
+  sign @17,5,13: "VOID WATCHPOST\nwindows are low:\nnever look an\nenderman in the eye"
+  banner @10,5,18: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  plaza center open to the sky all the way up: false
+  inside light levels: 8,9,10,11,12,13,14,15 (hostile mobs only spawn at block light 0 in Bedrock)
+  fully enclosed: purpur walls with purpur pillars (y3..7), end stone brick band and ceiling (y8), purpur slab roof (y9) with an end stone brick wall parapet; windows ONLY in the bottom row (y3, purple stained glass, below eye level); one iron door with buttons
+detail checks:
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z8..10) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: purpur_block
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,11 "WAYSTONE / CAMP #10A"
+  OK  straight, level, open walk from the gate to the plaza (7 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #10A" (spruce): @13,3,19 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has chest, crafting table, furnace/smoker, campfire: beds 0, chest 2, crafting_table 1, campfire 1, furnace 1, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (200 cells reachable)
+  OK  entrance closes with a gate: iron_door
+  OK  no dark spots: 526 walkable blocks (395 inside, 131 apron/roof/wall tops), lowest light 8 (inside 8); 0 at light 0
+  OK  windows below eye level: glass only in the bottom row (y3) of the walls, solid purpur / end stone at y4..7 (eye level and up) all round
+  OK  fully enclosed: solid ceiling (y8) over every cell of the watchpost
+  OK  railing round the void: every edge cell of the platform (x0/x20/z0/z20) at y3 is an end stone brick wall, purpur pillar or obsidian post, except the 3-wide south gap
+  OK  NO beds, NO respawn anchor
+  OK  ender chest (+ double chest, barrels)
+  OK  iron door with buttons inside and out, obsidian frame
+  OK  seating nook round the campfire (4 purpur stair seats), crafting table, furnace, smoker, brewing stand
+  OK  landmark: purpur spire over the plaza rising to y14 with end rods (top, 4 corners, 4 sides)
+materials (Survival, stacks of 64):
+  end_stone                                     919  = 14 stacks + 23
+  purpur_block                                  458  = 7 stacks + 10
+  end_bricks                                    396  = 6 stacks + 12
+  purpur_slab                                   208  = 3 stacks + 16
+  end_stone_brick_wall                          126  = 1 stack + 62
+  purpur_pillar                                 123  = 1 stack + 59
+  purple_stained_glass                           46  = 0 stacks + 46
+  end_rod                                        34  = 0 stacks + 34
+  obsidian                                       19  = 0 stacks + 19
+  lantern                                        18  = 0 stacks + 18
+  purpur_stairs                                   4  = 0 stacks + 4
+  spruce_sign                                     3  = 0 stacks + 3
+  stone_button                                    2  = 0 stacks + 2
+  iron_door                                       2  = 0 stacks + 2
+  barrel                                          2  = 0 stacks + 2
+  magenta_carpet                                  2  = 0 stacks + 2
+  chest                                           2  = 0 stacks + 2
+  spruce_wall_sign                                2  = 0 stacks + 2
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  brewing_stand                                   1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  anvil                                           1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  end_brick_stairs                                1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  ender_chest                                     1  = 0 stacks + 1
+  cartography_table                               1  = 0 stacks + 1
+  lectern                                         1  = 0 stacks + 1
+  total: 2378 blocks
