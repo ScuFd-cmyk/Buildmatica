@@ -1,0 +1,75 @@
+EXPEDITION MINI CAMP #04A: Desert_Oasis_Striped_Awning_Caravan
+
+STORY HOOK
+Caravans crossing the dunes have stopped at this spring for generations, stringing up striped awnings for shade and raising a banner tower so the next traveller can find the water.
+Walk in through the south gate and the Waystone is right there under the orange-and-white awning beside the pool; the beds are in the red-striped caravan tent to the east.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 12) from the structure origin, i.e. standing on the floor block (10, 2, 12),
+          in the middle of the 3x3 air square x 9..11, z 11..13. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 2: sandstone (plain, cut, smooth, chiseled), sandstone walls, wool awnings, iron lanterns, cauldron, barrels, spruce gates. 21 x 21 footprint.
+- Ground: 2-block sandstone skirt under a sand floor at y 2; smooth sandstone paths and pavements.
+- Perimeter: sandstone wall (block + sandstone wall cap, 2 high) all round with 12 lanterns on it. Entrance: 3 spruce fence gates between chiseled sandstone pillars (x 9..11, z 19) under a cut sandstone lintel.
+- Waystone Plaza: 5x5 (x 8..12, z 10..14) right beside the pool; cut / smooth sandstone checker border, smooth stone centre; open-sided orange-and-white striped awning at y 7 on 4 sandstone wall posts with 4 lanterns hanging over the border; WAYSTONE / CAMP #04A sign at (13,3,15).
+- Pool (x 7..13, z 4..9): cut sandstone rim, water 2 deep; fountain pillar in the middle spilling a water source off its top.
+- Landmark: banner tower on the north wall (x 9..11, z 0..2) to y 14: cut and chiseled sandstone, a sandstone wall crown with a lantern on a fence post, 6 banners (expedition banner and orange/white/red caravan banners) on three faces.
+- Caravan tent (east, x 14..19, z 3..9): cut sandstone walls, open to the west, red-and-white striped wool roof with a raised centre; 2 blue beds, chest, barrel, hanging lantern.
+- Shaded rest area (west, x 1..6, z 3..10): yellow-and-white striped awning on posts over sandstone stair benches, a slab table, a water cauldron, hay and a barrel.
+- Also: campfire with 4 stair seats (south-west), crafting table, furnace and hay (south-east), 2 jungle-log palms, 7 lamp posts.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #04A at (13,3,20).
+- Placing it: set the sand floor (y 2) level with the desert; the fountain's water source will flow back into the pool.
+
+SURVIVAL MATERIALS (stacks of 64)
+  sandstone                                     890  = 13 stacks + 58
+  sand                                          253  = 3 stacks + 61
+  cut_sandstone                                 159  = 2 stacks + 31
+  smooth_sandstone                              136  = 2 stacks + 8
+  sandstone_wall                                116  = 1 stack + 52
+  white_wool                                     60  = 0 stacks + 60
+  chiseled_sandstone                             43  = 0 stacks + 43
+  water                                          39  = 0 stacks + 39
+  lantern                                        34  = 0 stacks + 34
+  jungle_leaves                                  34  = 0 stacks + 34
+  red_wool                                       32  = 0 stacks + 32
+  yellow_wool                                    24  = 0 stacks + 24
+  jungle_log                                     11  = 0 stacks + 11
+  orange_wool                                    10  = 0 stacks + 10
+  sandstone_stairs                                9  = 0 stacks + 9
+  smooth_stone                                    9  = 0 stacks + 9
+  banner (white, blue border + roundel; loom)     7  = 0 stacks + 7
+  spruce_fence_gate                               3  = 0 stacks + 3
+  smooth_sandstone_slab                           2  = 0 stacks + 2
+  barrel                                          2  = 0 stacks + 2
+  hay_block                                       2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  cauldron                                        1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  spruce_fence                                    1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  total: 1885
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z11..13) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,15 "WAYSTONE / CAMP #04A"
+  OK  straight, level, open walk from the gate to the plaza (12 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #04A" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (292 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 448 walkable blocks (387 inside, 61 apron/roof/wall tops), lowest light 7 (inside 7); 0 at light 0
+  OK  pool 2 deep with a fountain pillar spilling water from its top
+  OK  plaza under an open-sided striped awning at y7, centre air y3..6, lanterns hanging over the border
+  OK  banner tower landmark to y14 with banners on three faces
+  OK  caravan tent with 2 beds, chest and striped roof; shaded rest area with a striped awning

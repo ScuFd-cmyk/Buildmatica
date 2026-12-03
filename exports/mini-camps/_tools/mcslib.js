@@ -54,7 +54,8 @@ class Structure {
       const conn = {};
       for (const [d, dx, dz] of DIRS) {
         const n = this.get(x + dx, y, z + dz); const nn = n && (n.pending ? n.name : n.name);
-        conn[d] = !!nn && (CONNECTS[b.name].includes(nn) || solid.has(nn));
+        const list = CONNECTS[b.name]; // walls not listed connect to any other *_wall
+        conn[d] = !!nn && ((list ? list.includes(nn) : (b.name.endsWith('_wall') && nn.endsWith('_wall'))) || solid.has(nn));
       }
       if (b.name.endsWith('_wall')) {
         const above = this.get(x, y + 1, z); const hasAbove = above && above.name !== 'air';

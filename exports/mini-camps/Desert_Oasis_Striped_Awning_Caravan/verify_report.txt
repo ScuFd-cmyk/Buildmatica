@@ -1,0 +1,131 @@
+file: Desert_Oasis_Striped_Awning_Caravan.mcstructure (62834 bytes)
+format_version: 1
+size: [21, 15, 21]  (footprint 21 x 21, height 15)
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 6615 (expected 6615), layer1 all -1: true
+entities: 0
+palette: 56 entries
+  [0] minecraft:sandstone {}
+  [1] minecraft:sand {}
+  [2] minecraft:air {}
+  [3] minecraft:sandstone_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"none","wall_connection_type_south":"tall","wall_connection_type_west":"none","wall_post_bit":1}
+  [4] minecraft:sandstone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":0}
+  [5] minecraft:sandstone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1}
+  [6] minecraft:sandstone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"tall","wall_connection_type_south":"tall","wall_connection_type_west":"none","wall_post_bit":1}
+  [7] minecraft:sandstone_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"tall","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [8] minecraft:lantern {"hanging":0}
+  [9] minecraft:smooth_sandstone {}
+  [10] minecraft:sandstone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"tall","wall_post_bit":1}
+  [11] minecraft:sandstone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":0}
+  [12] minecraft:sandstone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [13] minecraft:white_wool {}
+  [14] minecraft:jungle_leaves {"persistent_bit":1,"update_bit":0}
+  [15] minecraft:sandstone_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [16] minecraft:yellow_wool {}
+  [17] minecraft:cut_sandstone {}
+  [18] minecraft:cauldron {"cauldron_liquid":"water","fill_level":6}
+  [19] minecraft:lantern {"hanging":1}
+  [20] minecraft:smooth_sandstone_slab {"minecraft:vertical_half":"top"}
+  [21] minecraft:jungle_log {"pillar_axis":"y"}
+  [22] minecraft:sandstone_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3}
+  [23] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"south"}
+  [24] minecraft:sandstone_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [25] minecraft:sandstone_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"tall","wall_post_bit":1}
+  [26] minecraft:barrel {"facing_direction":1,"open_bit":0}
+  [27] minecraft:sandstone_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [28] minecraft:hay_block {"deprecated":0,"pillar_axis":"y"}
+  [29] minecraft:water {"liquid_depth":0}
+  [30] minecraft:chiseled_sandstone {}
+  [31] minecraft:wall_banner {"facing_direction":4}
+  [32] minecraft:smooth_stone {}
+  [33] minecraft:spruce_fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"south","open_bit":0}
+  [34] minecraft:orange_wool {}
+  [35] minecraft:sandstone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1}
+  [36] minecraft:sandstone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [37] minecraft:wall_banner {"facing_direction":3}
+  [38] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [39] minecraft:sandstone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1}
+  [40] minecraft:sandstone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1}
+  [41] minecraft:wall_banner {"facing_direction":5}
+  [42] minecraft:spruce_standing_sign {"ground_sign_direction":0}
+  [43] minecraft:red_wool {}
+  [44] minecraft:chest {"minecraft:cardinal_direction":"south"}
+  [45] minecraft:crafting_table {}
+  [46] minecraft:furnace {"minecraft:cardinal_direction":"south"}
+  [47] minecraft:sandstone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"tall","wall_connection_type_west":"none","wall_post_bit":1}
+  [48] minecraft:bed {"direction":2,"head_piece_bit":1,"occupied_bit":0}
+  [49] minecraft:bed {"direction":2,"head_piece_bit":0,"occupied_bit":0}
+  [50] minecraft:bed {"direction":0,"head_piece_bit":0,"occupied_bit":0}
+  [51] minecraft:bed {"direction":0,"head_piece_bit":1,"occupied_bit":0}
+  [52] minecraft:sandstone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"tall","wall_connection_type_west":"tall","wall_post_bit":1}
+  [53] minecraft:sandstone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1}
+  [54] minecraft:sandstone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"tall","wall_connection_type_south":"tall","wall_connection_type_west":"tall","wall_post_bit":1}
+  [55] minecraft:sandstone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"tall","wall_connection_type_south":"none","wall_connection_type_west":"tall","wall_post_bit":1}
+block_position_data: 17 block entities {"Barrel":2,"Banner":7,"Sign":2,"Chest":1,"Furnace":1,"Bed":4}, all matched to their blocks: yes
+  sign @13,3,15: "WAYSTONE\nCAMP #04A"
+  sign @13,3,20: "EXPEDITION CAMP\n#04A"
+  banner @8,8,1: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  banner @8,11,1: base 14, patterns [{"Color":15,"Pattern":"ss"},{"Color":1,"Pattern":"bo"}]
+  banner @10,5,20: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  banner @10,8,3: base 14, patterns [{"Color":15,"Pattern":"ss"},{"Color":1,"Pattern":"bo"}]
+  banner @10,11,3: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  banner @12,8,1: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  banner @12,11,1: base 14, patterns [{"Color":15,"Pattern":"ss"},{"Color":1,"Pattern":"bo"}]
+  bed half @18,3,4: color 11
+  bed half @18,3,5: color 11
+  bed half @18,3,7: color 11
+  bed half @18,3,8: color 11
+  plaza center open to the sky all the way up: false
+  inside light levels: 7,8,9,10,11,12,13,14 (hostile mobs only spawn at block light 0 in Bedrock)
+  perimeter is sandstone + sandstone wall (2 high): mobs cannot jump it
+detail checks:
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z11..13) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,15 "WAYSTONE / CAMP #04A"
+  OK  straight, level, open walk from the gate to the plaza (12 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #04A" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (292 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 448 walkable blocks (387 inside, 61 apron/roof/wall tops), lowest light 7 (inside 7); 0 at light 0
+  OK  pool 2 deep with a fountain pillar spilling water from its top
+  OK  plaza under an open-sided striped awning at y7, centre air y3..6, lanterns hanging over the border
+  OK  banner tower landmark to y14 with banners on three faces
+  OK  caravan tent with 2 beds, chest and striped roof; shaded rest area with a striped awning
+materials (Survival, stacks of 64):
+  sandstone                                     890  = 13 stacks + 58
+  sand                                          253  = 3 stacks + 61
+  cut_sandstone                                 159  = 2 stacks + 31
+  smooth_sandstone                              136  = 2 stacks + 8
+  sandstone_wall                                116  = 1 stack + 52
+  white_wool                                     60  = 0 stacks + 60
+  chiseled_sandstone                             43  = 0 stacks + 43
+  water                                          39  = 0 stacks + 39
+  lantern                                        34  = 0 stacks + 34
+  jungle_leaves                                  34  = 0 stacks + 34
+  red_wool                                       32  = 0 stacks + 32
+  yellow_wool                                    24  = 0 stacks + 24
+  jungle_log                                     11  = 0 stacks + 11
+  orange_wool                                    10  = 0 stacks + 10
+  sandstone_stairs                                9  = 0 stacks + 9
+  smooth_stone                                    9  = 0 stacks + 9
+  banner (white, blue border + roundel; loom)     7  = 0 stacks + 7
+  spruce_fence_gate                               3  = 0 stacks + 3
+  smooth_sandstone_slab                           2  = 0 stacks + 2
+  barrel                                          2  = 0 stacks + 2
+  hay_block                                       2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  cauldron                                        1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  spruce_fence                                    1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  total: 1885 blocks

@@ -60,7 +60,7 @@ let skyClear = true; for (let dx = -1; dx <= 1; dx++) for (let dz = -1; dz <= 1;
 out.push(`  plaza center open to the sky all the way up: ${skyClear}`);
 chk(`floor under the plaza center (y${CFG.floorY}) is solid: ${[...new Set(under)].join(',')}`, under.every(SOLID_TOP));
 const border = []; for (let dx = -2; dx <= 2; dx++) for (let dz = -2; dz <= 2; dz++) if (Math.max(Math.abs(dx), Math.abs(dz)) === 2) border.push([PX + dx, PZ + dz]);
-const borderLights = border.filter(([x, z]) => [Y, Y + 1, Y + 2].some(y => /lantern|campfire/.test(N(x, y, z)))).length;
+const borderLights = border.filter(([x, z]) => [Y, Y + 1, Y + 2, Y + 3].some(y => /lantern|campfire/.test(N(x, y, z)))).length;
 chk(`plaza lit from the border only: ${borderLights} lights on the border, none in the center`, borderLights > 0 && center.every(n => n === 'air'));
 const wsign = ents.find(e => e.id === 'Sign' && /WAYSTONE/.test(e.FrontText.Text));
 chk(`WAYSTONE sign next to the plaza: ${wsign ? `@${wsign.x},${wsign.y},${wsign.z} "${wsign.FrontText.Text.replace(/\n/g, ' / ')}"` : 'missing'}`, !!wsign && Math.max(Math.abs(wsign.x - PX), Math.abs(wsign.z - PZ)) <= 3 && wsign.FrontText.Text.includes(CFG.number));

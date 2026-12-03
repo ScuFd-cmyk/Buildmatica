@@ -1,0 +1,39 @@
+{
+  "name": "Desert_Oasis_Striped_Awning_Caravan",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Desert_Oasis_Striped_Awning_Caravan",
+  "number": "#04A",
+  "floorY": 2,
+  "plazaCenter": [10, 12],
+  "gate": [[9,19],[10,19],[11,19]],
+  "approach": [[9,15],[10,15],[11,15],[9,16],[10,16],[11,16],[9,17],[10,17],[11,17],[9,18],[10,18],[11,18]],
+  "roofBlocks": ["white_wool","orange_wool","red_wool","yellow_wool","jungle_leaves","lantern","sandstone_wall"],
+  "roofFromY": 5,
+  "wallNote": "perimeter is sandstone + sandstone wall (2 high): mobs cannot jump it",
+  "story": [
+    "Caravans crossing the dunes have stopped at this spring for generations, stringing up striped awnings for shade and raising a banner tower so the next traveller can find the water.",
+    "Walk in through the south gate and the Waystone is right there under the orange-and-white awning beside the pool; the beds are in the red-striped caravan tent to the east."
+  ],
+  "extraChecks": [
+    {"label": "pool 2 deep with a fountain pillar spilling water from its top",
+     "expr": "N(9,1,5)==='water' && N(9,2,5)==='water' && N(12,2,8)==='water' && N(10,4,6)==='chiseled_sandstone' && N(10,5,6)==='water' && N(7,2,4)==='cut_sandstone'"},
+    {"label": "plaza under an open-sided striped awning at y7, centre air y3..6, lanterns hanging over the border",
+     "expr": "[3,4,5,6].every(y=>N(10,y,12)==='air') && N(10,7,12).endsWith('_wool') && N(9,7,12)!==N(10,7,12) && [[10,6,10],[10,6,14],[8,6,12],[12,6,12]].every(([x,y,z])=>N(x,y,z)==='lantern') && N(8,4,11)==='air' && N(12,4,13)==='air'"},
+    {"label": "banner tower landmark to y14 with banners on three faces",
+     "expr": "N(10,12,0).includes('sandstone') && N(10,14,1)==='lantern' && N(10,11,3)==='wall_banner' && N(8,11,1)==='wall_banner' && N(12,11,1)==='wall_banner' && SY < 16"},
+    {"label": "caravan tent with 2 beds, chest and striped roof; shaded rest area with a striped awning",
+     "expr": "N(18,3,5)==='bed' && N(18,3,8)==='bed' && N(15,3,4)==='chest' && N(16,5,5)==='red_wool' && N(16,5,4)==='white_wool' && N(3,6,6).endsWith('_wool') && N(3,3,9)==='cauldron'"}
+  ],
+  "notes": [
+    "Tier 2: sandstone (plain, cut, smooth, chiseled), sandstone walls, wool awnings, iron lanterns, cauldron, barrels, spruce gates. 21 x 21 footprint.",
+    "Ground: 2-block sandstone skirt under a sand floor at y 2; smooth sandstone paths and pavements.",
+    "Perimeter: sandstone wall (block + sandstone wall cap, 2 high) all round with 12 lanterns on it. Entrance: 3 spruce fence gates between chiseled sandstone pillars (x 9..11, z 19) under a cut sandstone lintel.",
+    "Waystone Plaza: 5x5 (x 8..12, z 10..14) right beside the pool; cut / smooth sandstone checker border, smooth stone centre; open-sided orange-and-white striped awning at y 7 on 4 sandstone wall posts with 4 lanterns hanging over the border; WAYSTONE / CAMP #04A sign at (13,3,15).",
+    "Pool (x 7..13, z 4..9): cut sandstone rim, water 2 deep; fountain pillar in the middle spilling a water source off its top.",
+    "Landmark: banner tower on the north wall (x 9..11, z 0..2) to y 14: cut and chiseled sandstone, a sandstone wall crown with a lantern on a fence post, 6 banners (expedition banner and orange/white/red caravan banners) on three faces.",
+    "Caravan tent (east, x 14..19, z 3..9): cut sandstone walls, open to the west, red-and-white striped wool roof with a raised centre; 2 blue beds, chest, barrel, hanging lantern.",
+    "Shaded rest area (west, x 1..6, z 3..10): yellow-and-white striped awning on posts over sandstone stair benches, a slab table, a water cauldron, hay and a barrel.",
+    "Also: campfire with 4 stair seats (south-west), crafting table, furnace and hay (south-east), 2 jungle-log palms, 7 lamp posts.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #04A at (13,3,20).",
+    "Placing it: set the sand floor (y 2) level with the desert; the fountain's water source will flow back into the pool."
+  ]
+}
