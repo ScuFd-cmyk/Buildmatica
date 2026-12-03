@@ -1,0 +1,80 @@
+EXPEDITION MINI CAMP #03B: Deep_Forest_Hollow_Log_Lodge
+
+STORY HOOK
+A forest giant fell here long ago and rotted hollow; the expedition swept it out, laid a plank floor and hung shroomlights in its ceiling to make a snug lodge.
+Follow the glow of the giant mushroom above the trees: the Waystone waits on the stones at the log's open mouth, with a mossy garden all around.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 14) from the structure origin, i.e. standing on the floor block (10, 2, 14),
+          in the middle of the 3x3 air square x 9..11, z 13..15. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 2: spruce logs and stripped spruce logs, stone bricks and cobblestone, iron lanterns, shroomlights and mushroom blocks, moss, azaleas, smoker, barrels. Square 21 x 21 footprint with a 1-block apron outside the south wall.
+- Ground: 2-block cobblestone skirt (dirt core) under a grass floor at y 2. Perimeter: cobblestone wall with 11 lanterns on it.
+- Entrance: 3 spruce fence gates between mossy stone brick pillars (x 9..11, z 19). Straight north: the plaza, then the open mouth of the log right behind it.
+- Waystone Plaza: 5x5 at the log's open end (x 8..12, z 12..16); stone brick / mossy border, smooth stone centre, 4 lanterns on cobblestone wall posts; WAYSTONE / CAMP #03B sign at (13,3,17).
+- Hollow log lodge (x 7..13, z 1..11): a 7-wide round trunk of spruce logs (bark outside, stripped wood inside), stump end closed, moss carpets growing over the top with 2 lanterns on its back; plank-flat floor, 3 shroomlights in the ceiling. Inside: 2 blue beds and a chest at the back, crafting table, smoker and barrel near the mouth, a moss-carpet runner down the middle.
+- Landmark: giant glowing mushroom on the east side (stem at 16, 3..11, 5): 7x7 red cap with a drooping rim and domed crown (top at y 14), its underside a 5x5 sheet of shroomlights and 4 shroomlight spots glowing on top.
+- Mossy garden around the log and under the mushroom: moss blocks, podzol with small red and brown mushrooms, azaleas and flowering azaleas, a little 2-block pool, 8 mushroom lamps (stem, shroomlight, red cap).
+- Also: campfire with 4 stair seats (south-west), stripped log bench, hay and barrel (south-east).
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #03B at (13,3,20).
+- Note: the small mushrooms stand on podzol so they stay put in bright light. Placing it: set the grass floor (y 2) level with the forest floor; clear real trees in the 21 x 21 area first.
+
+SURVIVAL MATERIALS (stacks of 64)
+  dirt                                          578  = 9 stacks + 2
+  grass_block                                   265  = 4 stacks + 9
+  cobblestone                                   211  = 3 stacks + 19
+  spruce_log                                    143  = 2 stacks + 15
+  stripped_spruce_log                           126  = 1 stack + 62
+  mossy_cobblestone                             102  = 1 stack + 38
+  cobblestone_wall                               77  = 1 stack + 13
+  red_mushroom_block                             74  = 1 stack + 10
+  moss_carpet                                    52  = 0 stacks + 52
+  moss_block                                     49  = 0 stacks + 49
+  shroomlight                                    39  = 0 stacks + 39
+  podzol                                         24  = 0 stacks + 24
+  mushroom_stem                                  24  = 0 stacks + 24
+  lantern                                        19  = 0 stacks + 19
+  mossy_stone_bricks                             14  = 0 stacks + 14
+  dirt_path (shovel on grass)                    12  = 0 stacks + 12
+  stone_bricks                                   11  = 0 stacks + 11
+  smooth_stone                                    9  = 0 stacks + 9
+  flowering_azalea                                4  = 0 stacks + 4
+  spruce_stairs                                   4  = 0 stacks + 4
+  brown_mushroom                                  3  = 0 stacks + 3
+  red_mushroom                                    3  = 0 stacks + 3
+  spruce_fence_gate                               3  = 0 stacks + 3
+  water                                           2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  barrel                                          2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  azalea                                          1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  hay_block                                       1  = 0 stacks + 1
+  total: 1861
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z13..15) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,17 "WAYSTONE / CAMP #03B"
+  OK  straight, level, open walk from the gate to the plaza (6 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #03B" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 0, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (302 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 441 walkable blocks (374 inside, 67 apron/roof/wall tops), lowest light 7 (inside 8); 0 at light 0
+  OK  hollow log: 13 long, 7 across, bark + stripped inner wood, closed stump end, open mouth to the plaza
+  OK  a 1-wide aisle with 2+ headroom runs the whole log from the mouth to the beds
+  OK  shroomlight lamps in the log ceiling + 8 mushroom lamps in the garden
+  OK  giant glowing mushroom: 9-high stem, 7x7 red cap with a 5x5 shroomlight underside and 4 glowing spots on top, top at y14
+  OK  mossy garden: moss, podzol with small mushrooms, azaleas, a little pool

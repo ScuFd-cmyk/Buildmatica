@@ -1,0 +1,95 @@
+{
+  "name": "Deep_Forest_Hollow_Log_Lodge",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Deep_Forest_Hollow_Log_Lodge",
+  "number": "#03B",
+  "floorY": 2,
+  "plazaCenter": [
+    10,
+    14
+  ],
+  "gate": [
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      11,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      9,
+      17
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "red_mushroom_block",
+    "shroomlight",
+    "moss_carpet"
+  ],
+  "roofFromY": 9,
+  "wallNote": "perimeter is a cobblestone wall (1.5 high): mobs cannot jump it or stand on it",
+  "story": [
+    "A forest giant fell here long ago and rotted hollow; the expedition swept it out, laid a plank floor and hung shroomlights in its ceiling to make a snug lodge.",
+    "Follow the glow of the giant mushroom above the trees: the Waystone waits on the stones at the log's open mouth, with a mossy garden all around."
+  ],
+  "extraChecks": [
+    {
+      "label": "hollow log: 13 long, 7 across, bark + stripped inner wood, closed stump end, open mouth to the plaza",
+      "expr": "N(10,8,5)==='spruce_log' && N(10,7,5)!=='air' && N(10,4,5)==='air' && N(8,4,5)==='air' && N(10,4,1)!=='air' && N(10,4,11)==='air' && N(10,4,12)==='air' && N(7,4,6)==='spruce_log' && N(8,3,6)==='stripped_spruce_log'"
+    },
+    {
+      "label": "a 1-wide aisle with 2+ headroom runs the whole log from the mouth to the beds",
+      "expr": "[3,4,5,6,7,8,9,10,11].every(z => ['air','moss_carpet'].includes(N(10,3,z)) && N(10,4,z)==='air')"
+    },
+    {
+      "label": "shroomlight lamps in the log ceiling + 8 mushroom lamps in the garden",
+      "expr": "[3,6,9].every(z => N(10,7,z)==='shroomlight') && [[2,5,2],[6,10,1],[14,10,2],[19,5,1],[6,17,2],[15,17,2],[3,12,1],[18,13,1]].every(([x,z,h]) => N(x,3,z)==='mushroom_stem' && N(x,3+h,z)==='shroomlight' && N(x,4+h,z)==='red_mushroom_block')"
+    },
+    {
+      "label": "giant glowing mushroom: 9-high stem, 7x7 red cap with a 5x5 shroomlight underside and 4 glowing spots on top, top at y14",
+      "expr": "N(16,11,5)==='mushroom_stem' && N(16,14,5)==='red_mushroom_block' && N(14,12,3)==='shroomlight' && N(18,12,7)==='shroomlight' && N(13,11,5)==='red_mushroom_block' && N(16,10,3)==='air' && N(14,13,4)==='shroomlight' && N(18,13,6)==='shroomlight'"
+    },
+    {
+      "label": "mossy garden: moss, podzol with small mushrooms, azaleas, a little pool",
+      "expr": "N(4,3,5)==='red_mushroom' && N(4,2,5)==='podzol' && N(3,3,3).includes('azalea') && N(4,2,2)==='water'"
+    }
+  ],
+  "notes": [
+    "Tier 2: spruce logs and stripped spruce logs, stone bricks and cobblestone, iron lanterns, shroomlights and mushroom blocks, moss, azaleas, smoker, barrels. Square 21 x 21 footprint with a 1-block apron outside the south wall.",
+    "Ground: 2-block cobblestone skirt (dirt core) under a grass floor at y 2. Perimeter: cobblestone wall with 11 lanterns on it.",
+    "Entrance: 3 spruce fence gates between mossy stone brick pillars (x 9..11, z 19). Straight north: the plaza, then the open mouth of the log right behind it.",
+    "Waystone Plaza: 5x5 at the log's open end (x 8..12, z 12..16); stone brick / mossy border, smooth stone centre, 4 lanterns on cobblestone wall posts; WAYSTONE / CAMP #03B sign at (13,3,17).",
+    "Hollow log lodge (x 7..13, z 1..11): a 7-wide round trunk of spruce logs (bark outside, stripped wood inside), stump end closed, moss carpets growing over the top with 2 lanterns on its back; plank-flat floor, 3 shroomlights in the ceiling. Inside: 2 blue beds and a chest at the back, crafting table, smoker and barrel near the mouth, a moss-carpet runner down the middle.",
+    "Landmark: giant glowing mushroom on the east side (stem at 16, 3..11, 5): 7x7 red cap with a drooping rim and domed crown (top at y 14), its underside a 5x5 sheet of shroomlights and 4 shroomlight spots glowing on top.",
+    "Mossy garden around the log and under the mushroom: moss blocks, podzol with small red and brown mushrooms, azaleas and flowering azaleas, a little 2-block pool, 8 mushroom lamps (stem, shroomlight, red cap).",
+    "Also: campfire with 4 stair seats (south-west), stripped log bench, hay and barrel (south-east).",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #03B at (13,3,20).",
+    "Note: the small mushrooms stand on podzol so they stay put in bright light. Placing it: set the grass floor (y 2) level with the forest floor; clear real trees in the 21 x 21 area first."
+  ]
+}

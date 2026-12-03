@@ -111,6 +111,7 @@ for (let x = 0; x < SX; x++) for (let z = 0; z < SZ; z++) for (let y = 1; y < SY
 }
 const inWalk = walkable.filter(w => w.insideRing), outWalk = walkable.filter(w => !w.insideRing);
 const dark = walkable.filter(w => w.l === 0);
+if (process.env.DUMP_DIM) console.log('dim:', walkable.filter(w => w.l <= +process.env.DUMP_DIM).map(w => `(${w.x},${w.y},${w.z})=${w.l}`).join(' '));
 const minIn = Math.min(...inWalk.map(w => w.l)), minAll = Math.min(...walkable.map(w => w.l));
 chk(`no dark spots: ${walkable.length} walkable blocks (${inWalk.length} inside, ${outWalk.length} apron/roof/wall tops), lowest light ${minAll} (inside ${minIn}); ${dark.length} at light 0${dark.length ? ' ' + dark.slice(0, 12).map(w => `(${w.x},${w.y},${w.z})`).join(' ') : ''}`, dark.length === 0);
 out.push(`  inside light levels: ${[...new Set(inWalk.map(w => w.l))].sort((a, b) => a - b).join(',')} (hostile mobs only spawn at block light 0 in Bedrock)`);

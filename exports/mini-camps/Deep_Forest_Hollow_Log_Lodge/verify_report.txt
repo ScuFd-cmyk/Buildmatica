@@ -1,0 +1,126 @@
+file: Deep_Forest_Hollow_Log_Lodge.mcstructure (60328 bytes)
+format_version: 1
+size: [21, 15, 21]  (footprint 21 x 21, height 15)
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 6615 (expected 6615), layer1 all -1: true
+entities: 0
+palette: 51 entries
+  [0] minecraft:mossy_cobblestone {}
+  [1] minecraft:cobblestone {}
+  [2] minecraft:grass_block {}
+  [3] minecraft:cobblestone_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"none","wall_connection_type_south":"tall","wall_connection_type_west":"none","wall_post_bit":1}
+  [4] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":0}
+  [5] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"tall","wall_connection_type_south":"tall","wall_connection_type_west":"none","wall_post_bit":1}
+  [6] minecraft:cobblestone_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"tall","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [7] minecraft:air {}
+  [8] minecraft:lantern {"hanging":0}
+  [9] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":0}
+  [10] minecraft:dirt {}
+  [11] minecraft:moss_block {}
+  [12] minecraft:podzol {}
+  [13] minecraft:mushroom_stem {"huge_mushroom_bits":15}
+  [14] minecraft:moss_carpet {}
+  [15] minecraft:flowering_azalea {}
+  [16] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [17] minecraft:shroomlight {}
+  [18] minecraft:red_mushroom_block {"huge_mushroom_bits":14}
+  [19] minecraft:azalea {}
+  [20] minecraft:brown_mushroom {}
+  [21] minecraft:water {"liquid_depth":0}
+  [22] minecraft:red_mushroom {}
+  [23] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3}
+  [24] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"south"}
+  [25] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [26] minecraft:cobblestone_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"tall","wall_post_bit":1}
+  [27] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [28] minecraft:cobblestone_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1}
+  [29] minecraft:spruce_log {"pillar_axis":"z"}
+  [30] minecraft:stone_bricks {}
+  [31] minecraft:mossy_stone_bricks {}
+  [32] minecraft:stripped_spruce_log {"pillar_axis":"z"}
+  [33] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"tall","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [34] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [35] minecraft:smooth_stone {}
+  [36] minecraft:grass_path {}
+  [37] minecraft:bed {"direction":2,"head_piece_bit":1,"occupied_bit":0}
+  [38] minecraft:bed {"direction":2,"head_piece_bit":0,"occupied_bit":0}
+  [39] minecraft:crafting_table {}
+  [40] minecraft:barrel {"facing_direction":1,"open_bit":0}
+  [41] minecraft:spruce_fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"south","open_bit":0}
+  [42] minecraft:chest {"minecraft:cardinal_direction":"south"}
+  [43] minecraft:wall_banner {"facing_direction":3}
+  [44] minecraft:smoker {"minecraft:cardinal_direction":"west"}
+  [45] minecraft:spruce_standing_sign {"ground_sign_direction":0}
+  [46] minecraft:stripped_spruce_log {"pillar_axis":"x"}
+  [47] minecraft:hay_block {"deprecated":0,"pillar_axis":"y"}
+  [48] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"tall","wall_connection_type_west":"tall","wall_post_bit":1}
+  [49] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"short","wall_post_bit":1}
+  [50] minecraft:cobblestone_wall {"wall_connection_type_east":"none","wall_connection_type_north":"tall","wall_connection_type_south":"none","wall_connection_type_west":"tall","wall_post_bit":1}
+block_position_data: 11 block entities {"Bed":4,"Barrel":2,"Chest":1,"Banner":1,"Smoker":1,"Sign":2}, all matched to their blocks: yes
+  sign @13,3,17: "WAYSTONE\nCAMP #03B"
+  sign @13,3,20: "EXPEDITION CAMP\n#03B"
+  banner @10,5,20: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  bed half @9,3,3: color 11
+  bed half @9,3,4: color 11
+  bed half @11,3,3: color 11
+  bed half @11,3,4: color 11
+  plaza center open to the sky all the way up: true
+  inside light levels: 8,9,10,11,12,13,14,15 (hostile mobs only spawn at block light 0 in Bedrock)
+  perimeter is a cobblestone wall (1.5 high): mobs cannot jump it or stand on it
+detail checks:
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z13..15) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,17 "WAYSTONE / CAMP #03B"
+  OK  straight, level, open walk from the gate to the plaza (6 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #03B" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 0, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (302 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 441 walkable blocks (374 inside, 67 apron/roof/wall tops), lowest light 7 (inside 8); 0 at light 0
+  OK  hollow log: 13 long, 7 across, bark + stripped inner wood, closed stump end, open mouth to the plaza
+  OK  a 1-wide aisle with 2+ headroom runs the whole log from the mouth to the beds
+  OK  shroomlight lamps in the log ceiling + 8 mushroom lamps in the garden
+  OK  giant glowing mushroom: 9-high stem, 7x7 red cap with a 5x5 shroomlight underside and 4 glowing spots on top, top at y14
+  OK  mossy garden: moss, podzol with small mushrooms, azaleas, a little pool
+materials (Survival, stacks of 64):
+  dirt                                          578  = 9 stacks + 2
+  grass_block                                   265  = 4 stacks + 9
+  cobblestone                                   211  = 3 stacks + 19
+  spruce_log                                    143  = 2 stacks + 15
+  stripped_spruce_log                           126  = 1 stack + 62
+  mossy_cobblestone                             102  = 1 stack + 38
+  cobblestone_wall                               77  = 1 stack + 13
+  red_mushroom_block                             74  = 1 stack + 10
+  moss_carpet                                    52  = 0 stacks + 52
+  moss_block                                     49  = 0 stacks + 49
+  shroomlight                                    39  = 0 stacks + 39
+  podzol                                         24  = 0 stacks + 24
+  mushroom_stem                                  24  = 0 stacks + 24
+  lantern                                        19  = 0 stacks + 19
+  mossy_stone_bricks                             14  = 0 stacks + 14
+  dirt_path (shovel on grass)                    12  = 0 stacks + 12
+  stone_bricks                                   11  = 0 stacks + 11
+  smooth_stone                                    9  = 0 stacks + 9
+  flowering_azalea                                4  = 0 stacks + 4
+  spruce_stairs                                   4  = 0 stacks + 4
+  brown_mushroom                                  3  = 0 stacks + 3
+  red_mushroom                                    3  = 0 stacks + 3
+  spruce_fence_gate                               3  = 0 stacks + 3
+  water                                           2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  barrel                                          2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  azalea                                          1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  hay_block                                       1  = 0 stacks + 1
+  total: 1861 blocks
