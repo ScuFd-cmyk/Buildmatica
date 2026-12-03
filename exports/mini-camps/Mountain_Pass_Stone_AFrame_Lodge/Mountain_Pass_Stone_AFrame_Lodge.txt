@@ -1,0 +1,92 @@
+EXPEDITION MINI CAMP #06A: Mountain_Pass_Stone_AFrame_Lodge
+
+STORY HOOK
+Halfway up the pass, an old mountaineers' lodge is dug into the slope: a steep stone A-frame with a copper ridge, and a fireplace big enough to warm three campfires' worth of frozen travellers.
+Head for the copper spire glinting on the ridge; the gate opens onto the overlook balcony where the Waystone stands, right in front of the lodge door.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 17) from the structure origin, i.e. standing on the floor block (10, 2, 17),
+          in the middle of the 3x3 air square x 9..11, z 16..18. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 3: stone, andesite, polished andesite, polished deepslate, deepslate bricks / tiles, waxed copper (block, cut, chiseled, grate, lanterns, lightning rod), spruce, glass panes, iron chains, anvil, grindstone, blast furnace. 21 x 21 footprint. All copper is waxed so it stays bright.
+- Terrace (z 10..20): 2-block stone skirt under a grass floor at y 2. Mountainside (z 0..9) rises in steps to y 9 with boulders, snow patches, 2 spruce trees and 11 lanterns; a polished deepslate wall railing runs along its foot and both sides of the lodge, so nothing walks down off the slope.
+- Lodge (x 6..14, z 3..11), dug into the slope: steep A-frame of deepslate tiles and stairs, waxed cut copper ridge at y 11; deepslate brick back gable, polished andesite front gable with a 3-wide picture window, transom and spruce door; spruce floor.
+- Fireplace: 5-wide deepslate brick surround with 3 campfires, a polished deepslate hearth and mantel shelf with 2 copper lanterns, chimney up through the ridge with a copper grate cap.
+- Inside: 2 blue beds under the low eaves, chest, barrel, crafting table, furnace, blast furnace, 2 armchairs and a red rug facing the fire; copper lanterns on chains from the ridge and 4 hanging lanterns.
+- Waystone Plaza: overlook balcony on the open south edge (x 8..12, z 15..19), polished andesite / deepslate tile checker border, polished deepslate centre open to the sky, copper lanterns on 4 deepslate wall posts, deepslate railing in front and brick brackets on the cliff face below; WAYSTONE / CAMP #06A sign at (12,3,14).
+- Entrance (east): 3 spruce fence gates between polished deepslate pillars with copper lanterns (x 19, z 16..18); polished andesite path straight to the balcony.
+- Terrace: log woodshed with an anvil, grindstone, woodpile and hay (west), a stone cairn with a lantern, 2 benches facing the view, 5 lamp posts.
+- Landmark: copper lightning-rod spire on the ridge (copper block, chiseled copper, lightning rod at y 14) with copper lanterns either side, and a copper finial and lantern over the front gable.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (20,5,17) facing east; spruce sign EXPEDITION CAMP / #06A at (20,3,14).
+- Placing it: back the north side into a mountain slope and let the balcony (south) face the valley.
+
+SURVIVAL MATERIALS (stacks of 64)
+  dirt                                          760  = 11 stacks + 56
+  stone                                         736  = 11 stacks + 32
+  grass_block                                   220  = 3 stacks + 28
+  andesite                                      162  = 2 stacks + 34
+  deepslate_tiles                                94  = 1 stack + 30
+  deepslate_tile_stairs                          88  = 1 stack + 24
+  polished_deepslate_wall                        75  = 1 stack + 11
+  spruce_leaves                                  73  = 1 stack + 9
+  deepslate_bricks                               61  = 0 stacks + 61
+  spruce_planks                                  58  = 0 stacks + 58
+  polished_deepslate                             54  = 0 stacks + 54
+  coarse_dirt                                    51  = 0 stacks + 51
+  polished_andesite                              49  = 0 stacks + 49
+  lantern                                        36  = 0 stacks + 36
+  spruce_log                                     26  = 0 stacks + 26
+  spruce_slab                                    16  = 0 stacks + 16
+  waxed_copper_lantern                           15  = 0 stacks + 15
+  glass_pane                                     13  = 0 stacks + 13
+  gravel                                         12  = 0 stacks + 12
+  waxed_cut_copper                               11  = 0 stacks + 11
+  spruce_stairs                                   8  = 0 stacks + 8
+  deepslate_brick_stairs                          7  = 0 stacks + 7
+  red_carpet                                      7  = 0 stacks + 7
+  snow_layer                                      6  = 0 stacks + 6
+  cobblestone                                     6  = 0 stacks + 6
+  polished_deepslate_slab                         5  = 0 stacks + 5
+  chain                                           4  = 0 stacks + 4
+  campfire                                        3  = 0 stacks + 3
+  spruce_fence_gate                               3  = 0 stacks + 3
+  bed (blue)                                      2  = 0 stacks + 2
+  spruce_door                                     2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  hay_block                                       1  = 0 stacks + 1
+  grindstone                                      1  = 0 stacks + 1
+  anvil                                           1  = 0 stacks + 1
+  barrel                                          1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  waxed_copper                                    1  = 0 stacks + 1
+  waxed_copper_grate                              1  = 0 stacks + 1
+  waxed_chiseled_copper                           1  = 0 stacks + 1
+  lightning_rod                                   1  = 0 stacks + 1
+  blast_furnace                                   1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  total: 2678
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z16..18) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: polished_deepslate
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @12,3,14 "WAYSTONE / CAMP #06A"
+  OK  straight, level, open walk from the gate to the plaza (18 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #06A" (spruce): @20,3,14 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 3, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (136 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 448 walkable blocks (145 inside, 303 apron/roof/wall tops), lowest light 7 (inside 10); 0 at light 0
+  OK  lodge dug into the slope: hillside rises to y9 behind it, steep deepslate tile A-frame with a copper ridge at y11
+  OK  big fireplace: deepslate brick surround, 3 campfires, mantel, chimney through the roof
+  OK  2 beds, chest, crafting table, furnace and blast furnace inside; door and big window in the front gable
+  OK  overlook balcony plaza with deepslate railing on the open south edge and copper lanterns on its corners
+  OK  copper lightning-rod spire on the ridge, top at y14

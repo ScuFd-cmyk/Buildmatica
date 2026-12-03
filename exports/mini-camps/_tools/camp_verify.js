@@ -92,7 +92,7 @@ const gate = CFG.gate.map(([x, z]) => N(x, Y, z));
 chk(`entrance closes with a gate: ${gate.join(',')}`, gate.every(n => /gate|door/.test(n)));
 
 // ---------- light: block-light flood from lanterns / campfires ----------
-const EMIT = { lantern: 15, campfire: 15, soul_lantern: 10, soul_campfire: 10, glowstone: 15, sea_lantern: 15, shroomlight: 15, torch: 14, end_rod: 14, jack_o_lantern: 15 };
+const EMIT = { lantern: 15, copper_lantern: 15, waxed_copper_lantern: 15, copper_bulb: 15, waxed_copper_bulb: 15, campfire: 15, soul_lantern: 10, soul_campfire: 10, glowstone: 15, sea_lantern: 15, shroomlight: 15, torch: 14, end_rod: 14, jack_o_lantern: 15 };
 const light = new Int8Array(SX * SY * SZ), I = (x, y, z) => (x * SY + y) * SZ + z;
 const lq = [];
 for (let x = 0; x < SX; x++) for (let y = 0; y < SY; y++) for (let z = 0; z < SZ; z++) { const e = EMIT[N(x, y, z)]; if (e) { light[I(x, y, z)] = e; lq.push([x, y, z]); } }
