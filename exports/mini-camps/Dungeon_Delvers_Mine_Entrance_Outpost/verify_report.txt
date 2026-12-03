@@ -1,0 +1,175 @@
+file: Dungeon_Delvers_Mine_Entrance_Outpost.mcstructure (63806 bytes)
+format_version: 1
+size: [21, 15, 21]  (footprint 21 x 21, height 15)
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 6615 (expected 6615), layer1 all -1: true
+entities: 0
+palette: 81 entries
+  [0] minecraft:stone {}
+  [1] minecraft:cobblestone {}
+  [2] minecraft:tuff {}
+  [3] minecraft:andesite {}
+  [4] minecraft:grass_block {}
+  [5] minecraft:coarse_dirt {}
+  [6] minecraft:iron_ore {}
+  [7] minecraft:spruce_log {"pillar_axis":"y"}
+  [8] minecraft:air {}
+  [9] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [10] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [11] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [12] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [13] minecraft:lantern {"hanging":0}
+  [14] minecraft:coal_ore {}
+  [15] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [16] minecraft:gravel {}
+  [17] minecraft:hay_block {"deprecated":0,"pillar_axis":"y"}
+  [18] minecraft:oak_planks {}
+  [19] minecraft:glass_pane {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [20] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [21] minecraft:spruce_log {"pillar_axis":"z"}
+  [22] minecraft:spruce_planks {}
+  [23] minecraft:bed {"direction":1,"head_piece_bit":1,"occupied_bit":0}
+  [24] minecraft:furnace {"minecraft:cardinal_direction":"east"}
+  [25] minecraft:crafting_table {}
+  [26] minecraft:barrel {"facing_direction":1,"open_bit":0}
+  [27] minecraft:spruce_log {"pillar_axis":"x"}
+  [28] minecraft:bed {"direction":1,"head_piece_bit":0,"occupied_bit":0}
+  [29] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [30] minecraft:glass_pane {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [31] minecraft:lantern {"hanging":1}
+  [32] minecraft:spruce_slab {"minecraft:vertical_half":"bottom"}
+  [33] minecraft:brown_carpet {}
+  [34] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"east"}
+  [35] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [36] minecraft:spruce_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"west","open_bit":0,"upper_block_bit":0}
+  [37] minecraft:spruce_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"west","open_bit":0,"upper_block_bit":1}
+  [38] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [39] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [40] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [41] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [42] minecraft:torch {"torch_facing_direction":"east"}
+  [43] minecraft:dark_oak_log {"pillar_axis":"x"}
+  [44] minecraft:raw_iron_block {}
+  [45] minecraft:dark_oak_log {"pillar_axis":"y"}
+  [46] minecraft:stripped_spruce_log {"pillar_axis":"z"}
+  [47] minecraft:copper_ore {}
+  [48] minecraft:chest {"minecraft:cardinal_direction":"east"}
+  [49] minecraft:spruce_fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"south","open_bit":0}
+  [50] minecraft:diamond_ore {}
+  [51] minecraft:spruce_wall_sign {"facing_direction":3}
+  [52] minecraft:deepslate_gold_ore {}
+  [53] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":1}
+  [54] minecraft:gold_ore {}
+  [55] minecraft:rail {"rail_direction":0}
+  [56] minecraft:emerald_ore {}
+  [57] minecraft:deepslate_diamond_ore {}
+  [58] minecraft:wall_banner {"facing_direction":3}
+  [59] minecraft:lapis_ore {}
+  [60] minecraft:iron_block {}
+  [61] minecraft:deepslate_iron_ore {}
+  [62] minecraft:deepslate_coal_ore {}
+  [63] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":0}
+  [64] minecraft:spruce_standing_sign {"ground_sign_direction":0}
+  [65] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [66] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [67] minecraft:torch {"torch_facing_direction":"south"}
+  [68] minecraft:rail {"rail_direction":1}
+  [69] minecraft:dark_oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [70] minecraft:dark_oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [71] minecraft:cobblestone_slab {"minecraft:vertical_half":"bottom"}
+  [72] minecraft:dark_oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [73] minecraft:dark_oak_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":0}
+  [74] minecraft:dark_oak_log {"pillar_axis":"z"}
+  [75] minecraft:dark_oak_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [76] minecraft:iron_bars {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [77] minecraft:iron_chain {"pillar_axis":"y"}
+  [78] minecraft:dark_oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [79] minecraft:dark_oak_stairs {"minecraft:corner":"none","upside_down_bit":1,"weirdo_direction":1}
+  [80] minecraft:dark_oak_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+block_position_data: 15 block entities {"Bed":4,"Furnace":1,"Barrel":4,"Chest":1,"Sign":4,"Banner":1}, all matched to their blocks: yes
+  sign @9,4,1: "ORE WALL\nfrom the\ndeep levels"
+  sign @10,6,8: "DELVERS MINE\nKeep out of\nthe deep end!"
+  sign @13,3,10: "WAYSTONE\nCAMP #08C"
+  sign @13,3,20: "EXPEDITION CAMP\n#08C"
+  banner @10,5,20: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  bed half @2,3,10: color 11
+  bed half @2,3,14: color 11
+  bed half @3,3,10: color 11
+  bed half @3,3,14: color 11
+  plaza center open to the sky all the way up: true
+  inside light levels: 6,7,8,9,10,11,12,13,14,15 (hostile mobs only spawn at block light 0 in Bedrock)
+  spruce log stockade (2 high) with a fence on top round the yard, lanterns on the posts; the hill closes the north; spruce fence gates across the mine mouth
+detail checks:
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z11..13) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,10 "WAYSTONE / CAMP #08C"
+  OK  straight, level, open walk from the gate to the plaza (12 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #08C" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (136 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 465 walkable blocks (159 inside, 306 apron/roof/wall tops), lowest light 5 (inside 6); 0 at light 0
+  OK  mine tunnel in the hill: spruce timber sets with knee braces and lagging, gate of spruce fence gates, sign
+  OK  decorative rails (plain rail, no redstone) in the tunnel and on the headframe spur
+  OK  ore display wall at the back of the tunnel
+  OK  bunkhouse: 2 beds, crafting table, furnace; chest in the mine
+  OK  landmark: wooden headframe tower with braces, sheave wheel and a lantern on top at y14, hoist chain over the shaft collar
+  OK  campfire with seats in the yard
+materials (Survival, stacks of 64):
+  stone                                        1454  = 22 stacks + 46
+  andesite                                      292  = 4 stacks + 36
+  grass_block                                   291  = 4 stacks + 35
+  spruce_log                                    210  = 3 stacks + 18
+  cobblestone                                   189  = 2 stacks + 61
+  tuff                                          142  = 2 stacks + 14
+  iron_ore                                       78  = 1 stack + 14
+  spruce_fence                                   71  = 1 stack + 7
+  gravel                                         70  = 1 stack + 6
+  spruce_stairs                                  63  = 0 stacks + 63
+  coal_ore                                       57  = 0 stacks + 57
+  spruce_planks                                  48  = 0 stacks + 48
+  oak_planks                                     44  = 0 stacks + 44
+  lantern                                        41  = 0 stacks + 41
+  stripped_spruce_log                            30  = 0 stacks + 30
+  dark_oak_log                                   27  = 0 stacks + 27
+  coarse_dirt                                    24  = 0 stacks + 24
+  spruce_slab                                    18  = 0 stacks + 18
+  dark_oak_fence                                 16  = 0 stacks + 16
+  rail                                           10  = 0 stacks + 10
+  cobblestone_slab                                8  = 0 stacks + 8
+  spruce_fence_gate                               6  = 0 stacks + 6
+  barrel                                          4  = 0 stacks + 4
+  dark_oak_stairs                                 4  = 0 stacks + 4
+  chain                                           4  = 0 stacks + 4
+  hay_block                                       3  = 0 stacks + 3
+  glass_pane                                      3  = 0 stacks + 3
+  brown_carpet                                    3  = 0 stacks + 3
+  bed (blue)                                      2  = 0 stacks + 2
+  spruce_door                                     2  = 0 stacks + 2
+  torch                                           2  = 0 stacks + 2
+  raw_iron_block                                  2  = 0 stacks + 2
+  diamond_ore                                     2  = 0 stacks + 2
+  spruce_wall_sign                                2  = 0 stacks + 2
+  gold_ore                                        2  = 0 stacks + 2
+  lapis_ore                                       2  = 0 stacks + 2
+  iron_block                                      2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  furnace                                         1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  copper_ore                                      1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  deepslate_gold_ore                              1  = 0 stacks + 1
+  emerald_ore                                     1  = 0 stacks + 1
+  deepslate_diamond_ore                           1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  deepslate_iron_ore                              1  = 0 stacks + 1
+  deepslate_coal_ore                              1  = 0 stacks + 1
+  iron_bars                                       1  = 0 stacks + 1
+  total: 3242 blocks

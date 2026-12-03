@@ -1,0 +1,98 @@
+EXPEDITION MINI CAMP #08C: Dungeon_Delvers_Mine_Entrance_Outpost
+
+STORY HOOK
+Delvers who opened a new shaft into the mountain fenced in the mouth with a log stockade, shored the tunnel with spruce timber, raised a headframe over the old shaft and set the best ores from the deep levels into the back wall to show what lies below.
+From the valley you will see the wooden headframe with its wheel and lantern; come through the stockade gate and the Waystone is inside the fence right in front of the mine gate, the bunkhouse on your left.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 12) from the structure origin, i.e. standing on the floor block (10, 2, 12),
+          in the middle of the 3x3 air square x 9..11, z 11..13. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 3: stone, andesite, tuff, cobblestone, gravel, timber (spruce / dark oak logs, stripped logs, planks, stairs, slabs, fences, gates, door), iron (block, raw iron block, bars, chains), ores (coal, iron, copper, gold, lapis, diamond, emerald and deepslate ores), plain rails, lanterns, torches. 21 x 21 footprint.
+- Ground: stone / cobblestone skirt (y 0..1), grass / gravel / coarse dirt yard at y 2, a gravel cart road from the gate to the mine.
+- Hill (z 0..7): layered stone, andesite and tuff with ore specks up to y 10 at the face (y 11 behind), grass top, spruce fence along the cliff edge, 11 lanterns.
+- Mine (x 8..12, z 1..7): heavy timber portal with a dark oak lintel, sign DELVERS MINE, 2 torches; 3 spruce fence gates across the mouth (the mine gate); 3 timber sets (log posts, cap beams, knee braces) and stripped-log lagging; plain rails down the middle to a hay buffer; chest, 2 barrels, iron and raw iron blocks; 3 hanging lanterns.
+- Ore display wall: the back face of the tunnel is set with ore blocks (coal, iron, copper, gold, lapis, diamond, emerald, deepslate ores, raw iron) framed in timber, with a sign ORE WALL / from the deep levels.
+- Waystone Plaza: inside the stockade right in front of the mine gate (x 8..12, z 10..14), cobble / spruce checker border, stone centre with open sky, lanterns on 4 log posts, low fence wings on the sides; WAYSTONE / CAMP #08C sign at (13,3,10).
+- Bunkhouse (x 1..6, z 9..15): cobble footing, log frame, oak plank walls, spruce gable roof, 3 glass pane windows; 2 blue beds, crafting table, furnace, barrel, rug, 3 lanterns; spruce door facing the plaza.
+- Landmark: wooden headframe (x 14..18, z 10..14): 4 spruce log legs to y 10 with ring beams at y 6 and y 10, dark oak fence braces, a dark oak headgear beam carrying a round dark oak sheave wheel (logs and stair corners) with an iron hub, lantern on top at y 14, corner lanterns, an iron chain hoist with a lantern over a cobble shaft collar capped with iron bars; a rail spur to an ore barrel.
+- Yard: campfire with 3 spruce seats, hay, lamp posts.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #08C at (13,3,20).
+- Placing it: push the hill (north) into a mountainside; the gate faces south. The rails are plain rails with nothing powering them.
+
+SURVIVAL MATERIALS (stacks of 64)
+  stone                                        1454  = 22 stacks + 46
+  andesite                                      292  = 4 stacks + 36
+  grass_block                                   291  = 4 stacks + 35
+  spruce_log                                    210  = 3 stacks + 18
+  cobblestone                                   189  = 2 stacks + 61
+  tuff                                          142  = 2 stacks + 14
+  iron_ore                                       78  = 1 stack + 14
+  spruce_fence                                   71  = 1 stack + 7
+  gravel                                         70  = 1 stack + 6
+  spruce_stairs                                  63  = 0 stacks + 63
+  coal_ore                                       57  = 0 stacks + 57
+  spruce_planks                                  48  = 0 stacks + 48
+  oak_planks                                     44  = 0 stacks + 44
+  lantern                                        41  = 0 stacks + 41
+  stripped_spruce_log                            30  = 0 stacks + 30
+  dark_oak_log                                   27  = 0 stacks + 27
+  coarse_dirt                                    24  = 0 stacks + 24
+  spruce_slab                                    18  = 0 stacks + 18
+  dark_oak_fence                                 16  = 0 stacks + 16
+  rail                                           10  = 0 stacks + 10
+  cobblestone_slab                                8  = 0 stacks + 8
+  spruce_fence_gate                               6  = 0 stacks + 6
+  barrel                                          4  = 0 stacks + 4
+  dark_oak_stairs                                 4  = 0 stacks + 4
+  chain                                           4  = 0 stacks + 4
+  hay_block                                       3  = 0 stacks + 3
+  glass_pane                                      3  = 0 stacks + 3
+  brown_carpet                                    3  = 0 stacks + 3
+  bed (blue)                                      2  = 0 stacks + 2
+  spruce_door                                     2  = 0 stacks + 2
+  torch                                           2  = 0 stacks + 2
+  raw_iron_block                                  2  = 0 stacks + 2
+  diamond_ore                                     2  = 0 stacks + 2
+  spruce_wall_sign                                2  = 0 stacks + 2
+  gold_ore                                        2  = 0 stacks + 2
+  lapis_ore                                       2  = 0 stacks + 2
+  iron_block                                      2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  furnace                                         1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  copper_ore                                      1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  deepslate_gold_ore                              1  = 0 stacks + 1
+  emerald_ore                                     1  = 0 stacks + 1
+  deepslate_diamond_ore                           1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  deepslate_iron_ore                              1  = 0 stacks + 1
+  deepslate_coal_ore                              1  = 0 stacks + 1
+  iron_bars                                       1  = 0 stacks + 1
+  total: 3242
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z11..13) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @13,3,10 "WAYSTONE / CAMP #08C"
+  OK  straight, level, open walk from the gate to the plaza (12 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #08C" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (136 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 465 walkable blocks (159 inside, 306 apron/roof/wall tops), lowest light 5 (inside 6); 0 at light 0
+  OK  mine tunnel in the hill: spruce timber sets with knee braces and lagging, gate of spruce fence gates, sign
+  OK  decorative rails (plain rail, no redstone) in the tunnel and on the headframe spur
+  OK  ore display wall at the back of the tunnel
+  OK  bunkhouse: 2 beds, crafting table, furnace; chest in the mine
+  OK  landmark: wooden headframe tower with braces, sheave wheel and a lantern on top at y14, hoist chain over the shaft collar
+  OK  campfire with seats in the yard

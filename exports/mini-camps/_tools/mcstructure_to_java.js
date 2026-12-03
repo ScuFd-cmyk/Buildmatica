@@ -11,6 +11,7 @@ function j(p){const n=p.name.replace('minecraft:',''),s=p.states;
  case 'deadbush':return 'dead_bush';
  case 'torch':return s.torch_facing_direction==='top'||s.torch_facing_direction==='unknown'?'torch':`wall_torch[facing=${s.torch_facing_direction}]`;
  case 'frame':return null;
+ case 'rail':return `rail[shape=${['north_south','east_west','ascending_east','ascending_west','ascending_north','ascending_south','south_east','south_west','north_west','north_east'][s.rail_direction]}]`;
  case 'bell':return `bell[attachment=${{hanging:'ceiling',standing:'floor',side:'single_wall',multiple:'double_wall'}[s.attachment]},facing=${['south','west','north','east'][s.direction]}]`;
  case 'white_candle':case 'candle':return `${n}[candles=${s.candles+1},lit=${!!s.lit}]`;
  case 'azalea_leaves_flowered':return `flowering_azalea_leaves[persistent=${!!s.persistent_bit}]`;

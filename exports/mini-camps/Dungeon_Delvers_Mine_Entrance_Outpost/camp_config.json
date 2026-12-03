@@ -1,0 +1,140 @@
+{
+  "name": "Dungeon_Delvers_Mine_Entrance_Outpost",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Dungeon_Delvers_Mine_Entrance_Outpost",
+  "number": "#08C",
+  "floorY": 2,
+  "plazaCenter": [
+    10,
+    12
+  ],
+  "gate": [
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      11,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      9,
+      15
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      11,
+      15
+    ],
+    [
+      9,
+      16
+    ],
+    [
+      10,
+      16
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      9,
+      17
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "grass_block",
+    "stone",
+    "andesite",
+    "tuff",
+    "coal_ore",
+    "iron_ore",
+    "spruce_fence",
+    "lantern",
+    "spruce_stairs",
+    "spruce_slab",
+    "spruce_planks",
+    "oak_planks",
+    "spruce_log",
+    "dark_oak_log",
+    "iron_block",
+    "iron_chain",
+    "dark_oak_fence",
+    "stripped_spruce_log",
+    "dark_oak_stairs"
+  ],
+  "roofFromY": 6,
+  "wallNote": "spruce log stockade (2 high) with a fence on top round the yard, lanterns on the posts; the hill closes the north; spruce fence gates across the mine mouth",
+  "story": [
+    "Delvers who opened a new shaft into the mountain fenced in the mouth with a log stockade, shored the tunnel with spruce timber, raised a headframe over the old shaft and set the best ores from the deep levels into the back wall to show what lies below.",
+    "From the valley you will see the wooden headframe with its wheel and lantern; come through the stockade gate and the Waystone is inside the fence right in front of the mine gate, the bunkhouse on your left."
+  ],
+  "extraChecks": [
+    {
+      "label": "mine tunnel in the hill: spruce timber sets with knee braces and lagging, gate of spruce fence gates, sign",
+      "expr": "[7,5,3].every(z=>N(8,4,z)==='spruce_log' && N(12,4,z)==='spruce_log' && N(10,6,z)==='spruce_log') && N(10,7,4)==='stripped_spruce_log' && [9,10,11].every(x=>N(x,3,7)==='spruce_fence_gate') && N(10,6,8)==='spruce_wall_sign' && N(10,10,3)!=='air'"
+    },
+    {
+      "label": "decorative rails (plain rail, no redstone) in the tunnel and on the headframe spur",
+      "expr": "[2,3,4,5,6].every(z=>N(10,3,z)==='rail') && [14,15,16,17,18].every(x=>N(x,3,16)==='rail')"
+    },
+    {
+      "label": "ore display wall at the back of the tunnel",
+      "expr": "[[9,3],[10,4],[11,5]].every(([x,y])=>/_ore$|raw_iron_block/.test(N(x,y,0))) && /_ore$|raw_iron_block/.test(N(8,3,1)) && N(9,4,1)==='spruce_wall_sign'"
+    },
+    {
+      "label": "bunkhouse: 2 beds, crafting table, furnace; chest in the mine",
+      "expr": "N(3,3,10)==='bed' && N(2,3,14)==='bed' && N(2,3,12)==='crafting_table' && N(2,3,11)==='furnace' && N(9,3,2)==='chest' && N(6,3,12)==='spruce_door'"
+    },
+    {
+      "label": "landmark: wooden headframe tower with braces, sheave wheel and a lantern on top at y14, hoist chain over the shaft collar",
+      "expr": "[[14,10],[18,10],[14,14],[18,14]].every(([x,z])=>N(x,10,z)==='spruce_log') && N(16,10,12)==='dark_oak_log' && N(15,12,12)==='dark_oak_log' && N(16,12,12)==='iron_block' && N(15,13,12)==='dark_oak_stairs' && N(16,14,12)==='lantern' && N(16,8,12)==='iron_chain' && N(16,3,12)==='iron_bars' && SY < 16"
+    },
+    {
+      "label": "campfire with seats in the yard",
+      "expr": "N(4,3,17)==='campfire' && N(3,3,17)==='spruce_stairs'"
+    }
+  ],
+  "notes": [
+    "Tier 3: stone, andesite, tuff, cobblestone, gravel, timber (spruce / dark oak logs, stripped logs, planks, stairs, slabs, fences, gates, door), iron (block, raw iron block, bars, chains), ores (coal, iron, copper, gold, lapis, diamond, emerald and deepslate ores), plain rails, lanterns, torches. 21 x 21 footprint.",
+    "Ground: stone / cobblestone skirt (y 0..1), grass / gravel / coarse dirt yard at y 2, a gravel cart road from the gate to the mine.",
+    "Hill (z 0..7): layered stone, andesite and tuff with ore specks up to y 10 at the face (y 11 behind), grass top, spruce fence along the cliff edge, 11 lanterns.",
+    "Mine (x 8..12, z 1..7): heavy timber portal with a dark oak lintel, sign DELVERS MINE, 2 torches; 3 spruce fence gates across the mouth (the mine gate); 3 timber sets (log posts, cap beams, knee braces) and stripped-log lagging; plain rails down the middle to a hay buffer; chest, 2 barrels, iron and raw iron blocks; 3 hanging lanterns.",
+    "Ore display wall: the back face of the tunnel is set with ore blocks (coal, iron, copper, gold, lapis, diamond, emerald, deepslate ores, raw iron) framed in timber, with a sign ORE WALL / from the deep levels.",
+    "Waystone Plaza: inside the stockade right in front of the mine gate (x 8..12, z 10..14), cobble / spruce checker border, stone centre with open sky, lanterns on 4 log posts, low fence wings on the sides; WAYSTONE / CAMP #08C sign at (13,3,10).",
+    "Bunkhouse (x 1..6, z 9..15): cobble footing, log frame, oak plank walls, spruce gable roof, 3 glass pane windows; 2 blue beds, crafting table, furnace, barrel, rug, 3 lanterns; spruce door facing the plaza.",
+    "Landmark: wooden headframe (x 14..18, z 10..14): 4 spruce log legs to y 10 with ring beams at y 6 and y 10, dark oak fence braces, a dark oak headgear beam carrying a round dark oak sheave wheel (logs and stair corners) with an iron hub, lantern on top at y 14, corner lanterns, an iron chain hoist with a lantern over a cobble shaft collar capped with iron bars; a rail spur to an ore barrel.",
+    "Yard: campfire with 3 spruce seats, hay, lamp posts.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #08C at (13,3,20).",
+    "Placing it: push the hill (north) into a mountainside; the gate faces south. The rails are plain rails with nothing powering them."
+  ]
+}
