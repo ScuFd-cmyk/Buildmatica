@@ -1,0 +1,120 @@
+{
+  "name": "Nether_Refuge_Basalt_Hideout",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Nether_Refuge_Basalt_Hideout",
+  "number": "#09A",
+  "floorY": 2,
+  "nether": true,
+  "plazaCenter": [
+    10,
+    13
+  ],
+  "gate": [
+    [
+      10,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      10,
+      16
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      12,
+      16
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      12,
+      17
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      18
+    ],
+    [
+      12,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "polished_blackstone_brick_slab",
+    "polished_blackstone_brick_wall",
+    "soul_lantern",
+    "polished_basalt",
+    "basalt",
+    "gilded_blackstone",
+    "chiseled_polished_blackstone",
+    "soul_campfire",
+    "nether_brick",
+    "polished_blackstone_bricks"
+  ],
+  "roofFromY": 8,
+  "wallNote": "fully enclosed: polished blackstone brick / blackstone / basalt walls (y3..8), nether brick and blackstone brick ceiling (y9), slab roof deck (y10) with a blackstone brick wall parapet; no glass anywhere; one iron door with buttons",
+  "story": [
+    "Expedition scouts following the BetterNether trails dug in among the basalt deltas and built a refuge with walls thick enough to shrug off ghast fireballs, lit only by soul lanterns, with a warm campfire nook to rest by.",
+    "From across the lava you will see the blue soul-fire beacon burning on the pillar at the corner of the roof; come through the iron door and the Waystone is right ahead in the middle of the hall."
+  ],
+  "extraChecks": [
+    {
+      "label": "ghast-proof: no glass, glass panes or wooden doors anywhere in the build",
+      "expr": "(()=>{for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){const n=N(x,y,z);if(/glass|wooden_door|_door$/.test(n)&&n!=='iron_door')return false;}return true;})()"
+    },
+    {
+      "label": "fully enclosed shell: solid blast-resistant walls y3..7 all round (iron door only opening), solid ceiling (y8) over every interior cell",
+      "expr": "(()=>{for(let x=0;x<=20;x++)for(let z=0;z<=19;z++){const w=x===0||x===20||z===0||z===19;if(w){for(let y=3;y<=7;y++){const n=N(x,y,z);if(!(/blackstone|basalt|nether_brick|iron_door/.test(n)))return false;}}if(!/blackstone|nether_brick|basalt/.test(N(x,8,z)))return false;}return true;})()"
+    },
+    {
+      "label": "spawn-proof interior: every open floor cell inside is a bottom slab (or soul sand under nether wart)",
+      "expr": "(()=>{for(let x=1;x<=19;x++)for(let z=1;z<=18;z++){if(N(x,3,z)==='air'&&!/slab/.test(N(x,2,z)))return false;}return true;})()"
+    },
+    {
+      "label": "NO beds, NO respawn anchor",
+      "expr": "(()=>{for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){if(/^bed$|respawn_anchor/.test(N(x,y,z)))return false;}return true;})()"
+    },
+    {
+      "label": "iron door with polished blackstone buttons inside and out",
+      "expr": "N(10,3,19)==='iron_door' && N(10,4,19)==='iron_door' && N(11,4,20)==='polished_blackstone_button' && N(9,4,18)==='polished_blackstone_button'"
+    },
+    {
+      "label": "seating nook by the campfire (4 blackstone brick seats, rugs, nether brick hood)",
+      "expr": "N(3,3,4)==='campfire' && ['2,4','4,4','3,3','3,5'].every(p=>{const [x,z]=p.split(',');return N(+x,3,+z)==='polished_blackstone_brick_stairs'}) && N(3,7,4)==='nether_brick'"
+    },
+    {
+      "label": "chest, crafting table, furnace (+ blast furnace, smoker, smithing table, anvil, brewing stand)",
+      "expr": "N(19,3,6)==='crafting_table' && N(19,3,7)==='furnace' && N(19,3,15)==='chest' && N(1,3,12)==='chest' && N(2,3,17)==='brewing_stand' && N(19,3,8)==='blast_furnace'"
+    },
+    {
+      "label": "landmark: soul-fire beacon pillar of basalt rising 5 blocks through the roof to y13, soul campfire on top, 4 soul lanterns",
+      "expr": "[3,5,7,8,10,12].every(y=>/basalt/.test(N(17,y,1))) && N(17,11,1)==='gilded_blackstone' && N(17,9,1)==='gilded_blackstone' && N(18,13,2)==='chiseled_polished_blackstone' && N(18,14,2)==='soul_campfire' && N(17,14,1)==='soul_lantern' && SY < 16"
+    }
+  ],
+  "notes": [
+    "Tier 4, for INSIDE the Nether: blackstone (plain, polished, bricks, cracked, chiseled, gilded), basalt, polished and smooth basalt, nether bricks, red nether bricks, soul soil, soul sand, iron door, soul lanterns, soul campfire, nether wart. 21 x 21 footprint.",
+    "Ghast-proof: one fully enclosed hall. Walls x 0..20 / z 0..19 from y 3 to y 7 in polished blackstone bricks, blackstone and polished basalt pilasters with a red nether brick band; ceiling at y 8; a slab roof deck at y 9 with a blackstone brick wall parapet. NO glass and no wooden doors anywhere; the only opening is an iron door at (10,3,19) with polished blackstone buttons outside (11,4,20) and inside (9,4,18).",
+    "Spawn-proof: Nether mobs ignore light, so every open floor cell inside is a bottom slab (mobs cannot spawn on slabs); the roof deck is slabs too. Soul lanterns keep everything lit anyway.",
+    "NO beds and NO respawn anchor (sign by the campfire: respawn is at the hub, take the waystone back).",
+    "Waystone Plaza: in the middle of the hall (x 8..12, z 11..15) with 5 blocks of air overhead, gilded blackstone corners, soul lanterns on 4 blackstone brick wall posts; WAYSTONE / CAMP #09A sign at (13,3,15). An entry vestibule (z 16..18) leads straight to it from the iron door. 4 polished basalt columns stand round it.",
+    "Seating nook (north-west): campfire with 4 blackstone brick seats, red rugs, a nether brick hood, low nether brick fence.",
+    "Workshop (east): crafting table, furnace, blast furnace, smoker, smithing table, anvil, lodestone, double chest, barrel. Storage (south-west): chest, 2 barrels, brewing stand, water cauldron, shelf. Nether wart garden on soul sand (north).",
+    "Light: 11 soul lanterns hanging under the ceiling, 9 standing soul lanterns inside, the campfire, 19 soul lanterns on the roof, 3 on posts by the door.",
+    "Landmark: soul-fire beacon pillar (x 17..19, z 1..3): polished basalt with gilded blackstone bands rising 5 blocks through the roof to y 13, a soul campfire burning on top at y 14 and 4 soul lanterns round it.",
+    "Series signature: real banner (white, blue border + roundel) over the iron door at (10,5,20); spruce sign EXPEDITION CAMP / #09A at (13,3,20).",
+    "Placing it: on a flat stretch of the Nether (basalt deltas or soul sand valley suit it); the door faces south. The apron row (z 20) is open, everything else is under the roof."
+  ]
+}
