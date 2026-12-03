@@ -1,0 +1,81 @@
+EXPEDITION MINI CAMP #03C: Deep_Forest_Ranger_Lookout_Tower
+
+STORY HOOK
+The rangers who watched this forest for fires left their old lookout standing: a stone base to sleep in and a glassed-in cab on top where you can see for miles over the trees.
+Head for the ring of lanterns around the cab at night; the Waystone sits in the yard right outside the tower door, and the ladder inside takes you up to the view.
+
+SIZE: 19 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (9, 3, 12) from the structure origin, i.e. standing on the floor block (9, 2, 12),
+          in the middle of the 3x3 air square x 8..10, z 11..13. Structure-block save: offset 0,0,0, size 19 15 21.
+
+NOTES
+- Tier 2: stone bricks (some mossy), spruce logs and planks, iron bars, lanterns, glass panes, smoker, cauldron, barrels. 19 x 21 footprint with a 1-block apron outside the south fence.
+- Yard: 2-block stone brick skirt (dirt core) under a grass floor at y 2 with a few coarse dirt and podzol patches; spruce fence all round with 12 lanterns on it.
+- Entrance: 3 spruce fence gates between stone brick pillars (x 8..10, z 19). The path runs straight north across the plaza to the tower door.
+- Waystone Plaza: 5x5 in the yard right outside the tower door (x 7..11, z 10..14); stone brick / mossy border, smooth stone centre, 4 lanterns on stone brick wall posts; WAYSTONE / CAMP #03C sign at (12,3,15).
+- Tower base (x 7..11, z 3..7, y 3..7): stone bricks with mossy corners, 2 iron-bar windows, spruce door facing the plaza; inside, 2 blue beds and a hanging lantern, and a ladder on the north wall up through the deck.
+- Deck (y 8, 9x9) on upside-down stone brick stair brackets, spruce fence railing all round with lanterns on the corners and 4 lanterns hanging beneath.
+- Landmark: the lookout cab (y 9..11) with log corners, a plank sill and glass panes on all four sides, a doorway out to the balcony, a chest, crafting table and 2 stools inside; hipped spruce roof to y 14 with lanterns hanging from all four eave corners, one inside under the peak and one on the very top (12 above the yard).
+- Yard: campfire with 4 stair seats (west), ranger's workshop lean-to with smoker, barrel, hay and a woodpile (east), a cauldron rain barrel, a chopping block, azaleas and 4 lamp posts.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (9,5,20); spruce sign EXPEDITION CAMP / #03C at (12,3,20).
+- Placing it: set the grass floor (y 2) level with the forest floor; clear real trees within a few blocks so the view from the cab stays open.
+
+SURVIVAL MATERIALS (stacks of 64)
+  dirt                                          510  = 7 stacks + 62
+  grass_block                                   299  = 4 stacks + 43
+  stone_bricks                                  295  = 4 stacks + 39
+  spruce_planks                                 125  = 1 stack + 61
+  mossy_stone_bricks                            110  = 1 stack + 46
+  spruce_fence                                  105  = 1 stack + 41
+  spruce_stairs                                  46  = 0 stacks + 46
+  lantern                                        38  = 0 stacks + 38
+  stone_brick_stairs                             24  = 0 stacks + 24
+  dirt_path (shovel on grass)                    24  = 0 stacks + 24
+  spruce_slab                                    24  = 0 stacks + 24
+  glass_pane                                     23  = 0 stacks + 23
+  spruce_log                                     20  = 0 stacks + 20
+  podzol                                         10  = 0 stacks + 10
+  cobblestone                                     9  = 0 stacks + 9
+  smooth_stone                                    9  = 0 stacks + 9
+  coarse_dirt                                     7  = 0 stacks + 7
+  ladder                                          6  = 0 stacks + 6
+  stone_brick_wall                                4  = 0 stacks + 4
+  azalea                                          3  = 0 stacks + 3
+  spruce_fence_gate                               3  = 0 stacks + 3
+  iron_bars                                       2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  spruce_door                                     2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  campfire                                        1  = 0 stacks + 1
+  stripped_spruce_log                             1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  flowering_azalea                                1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  barrel                                          1  = 0 stacks + 1
+  hay_block                                       1  = 0 stacks + 1
+  total: 1712
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 19x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x8..10, z11..13) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @12,3,15 "WAYSTONE / CAMP #03C"
+  OK  straight, level, open walk from the gate to the plaza (12 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #03C" (spruce): @12,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 0, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (271 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 387 walkable blocks (331 inside, 56 apron/roof/wall tops), lowest light 8 (inside 8); 0 at light 0
+  OK  tower under 16 tall: stone brick base y3..7, spruce deck y8, glass cab y9..11, roof up to y14
+  OK  door in the base faces the plaza; ladder climbs from the floor through the deck into the cab
+  OK  railed balcony all round the cab, doorway out to it
+  OK  lantern-lit cab: 4 eave lanterns, 1 inside, 1 on the peak, 4 on the balcony corners
+  OK  fenced yard: spruce fence all round with a single gated entrance

@@ -1,0 +1,126 @@
+{
+  "name": "Deep_Forest_Ranger_Lookout_Tower",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Deep_Forest_Ranger_Lookout_Tower",
+  "number": "#03C",
+  "floorY": 2,
+  "plazaCenter": [
+    9,
+    12
+  ],
+  "gate": [
+    [
+      8,
+      19
+    ],
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      8,
+      15
+    ],
+    [
+      9,
+      15
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      8,
+      16
+    ],
+    [
+      9,
+      16
+    ],
+    [
+      10,
+      16
+    ],
+    [
+      8,
+      17
+    ],
+    [
+      9,
+      17
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      8,
+      18
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "spruce_stairs",
+    "spruce_planks",
+    "spruce_slab",
+    "lantern",
+    "spruce_log",
+    "glass_pane",
+    "spruce_fence",
+    "stone_brick_stairs",
+    "chest",
+    "crafting_table"
+  ],
+  "roofFromY": 7,
+  "wallNote": "yard fence is spruce fence (1.5 high): mobs cannot jump it or stand on it",
+  "story": [
+    "The rangers who watched this forest for fires left their old lookout standing: a stone base to sleep in and a glassed-in cab on top where you can see for miles over the trees.",
+    "Head for the ring of lanterns around the cab at night; the Waystone sits in the yard right outside the tower door, and the ladder inside takes you up to the view."
+  ],
+  "extraChecks": [
+    {
+      "label": "tower under 16 tall: stone brick base y3..7, spruce deck y8, glass cab y9..11, roof up to y14",
+      "expr": "N(7,3,3).includes('stone_brick') && N(11,7,7).includes('stone_brick') && N(5,8,1)==='spruce_planks' && N(8,10,3)==='glass_pane' && N(7,11,3)==='spruce_log' && N(9,14,5)==='lantern' && SY < 16"
+    },
+    {
+      "label": "door in the base faces the plaza; ladder climbs from the floor through the deck into the cab",
+      "expr": "N(9,3,7)==='spruce_door' && N(9,4,7)==='spruce_door' && [3,4,5,6,7,8].every(y => N(9,y,4)==='ladder') && N(9,9,4)==='air' && N(9,10,4)==='air' && N(9,3,3)!=='air'"
+    },
+    {
+      "label": "railed balcony all round the cab, doorway out to it",
+      "expr": "[[5,9,1],[13,9,9],[5,9,5],[9,9,9]].every(([x,y,z]) => N(x,y,z)==='spruce_fence') && N(9,9,7)==='air' && N(9,10,7)==='air' && N(6,9,5)==='air' && N(6,10,5)==='air'"
+    },
+    {
+      "label": "lantern-lit cab: 4 eave lanterns, 1 inside, 1 on the peak, 4 on the balcony corners",
+      "expr": "[[6,11,2],[12,11,2],[6,11,8],[12,11,8],[9,12,5],[9,14,5],[5,10,1],[13,10,1],[5,10,9],[13,10,9]].every(([x,y,z]) => N(x,y,z)==='lantern')"
+    },
+    {
+      "label": "fenced yard: spruce fence all round with a single gated entrance",
+      "expr": "N(0,3,10)==='spruce_fence' && N(18,3,10)==='spruce_fence' && N(5,3,0)!=='air' && N(3,3,19)==='spruce_fence'"
+    }
+  ],
+  "notes": [
+    "Tier 2: stone bricks (some mossy), spruce logs and planks, iron bars, lanterns, glass panes, smoker, cauldron, barrels. 19 x 21 footprint with a 1-block apron outside the south fence.",
+    "Yard: 2-block stone brick skirt (dirt core) under a grass floor at y 2 with a few coarse dirt and podzol patches; spruce fence all round with 12 lanterns on it.",
+    "Entrance: 3 spruce fence gates between stone brick pillars (x 8..10, z 19). The path runs straight north across the plaza to the tower door.",
+    "Waystone Plaza: 5x5 in the yard right outside the tower door (x 7..11, z 10..14); stone brick / mossy border, smooth stone centre, 4 lanterns on stone brick wall posts; WAYSTONE / CAMP #03C sign at (12,3,15).",
+    "Tower base (x 7..11, z 3..7, y 3..7): stone bricks with mossy corners, 2 iron-bar windows, spruce door facing the plaza; inside, 2 blue beds and a hanging lantern, and a ladder on the north wall up through the deck.",
+    "Deck (y 8, 9x9) on upside-down stone brick stair brackets, spruce fence railing all round with lanterns on the corners and 4 lanterns hanging beneath.",
+    "Landmark: the lookout cab (y 9..11) with log corners, a plank sill and glass panes on all four sides, a doorway out to the balcony, a chest, crafting table and 2 stools inside; hipped spruce roof to y 14 with lanterns hanging from all four eave corners, one inside under the peak and one on the very top (12 above the yard).",
+    "Yard: campfire with 4 stair seats (west), ranger's workshop lean-to with smoker, barrel, hay and a woodpile (east), a cauldron rain barrel, a chopping block, azaleas and 4 lamp posts.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (9,5,20); spruce sign EXPEDITION CAMP / #03C at (12,3,20).",
+    "Placing it: set the grass floor (y 2) level with the forest floor; clear real trees within a few blocks so the view from the cab stays open."
+  ]
+}

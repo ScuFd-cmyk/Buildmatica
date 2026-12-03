@@ -8,6 +8,7 @@ function j(p){const n=p.name.replace('minecraft:',''),s=p.states;
  case 'dark_oak_stairs':return `dark_oak_stairs[facing=${W[s.weirdo_direction]},half=${s.upside_down_bit?'top':'bottom'}]`;
  case 'dark_oak_slab':case 'spruce_slab':case 'stone_brick_slab':return `${n}[type=${s['minecraft:vertical_half']}]`;
  case 'spruce_log':case 'oak_log':case 'dark_oak_log':case 'stripped_oak_log':case 'stripped_spruce_log':case 'hay_block':return `${n}[axis=${s.pillar_axis}]`;
+ case 'ladder':return `ladder[facing=${F[s.facing_direction]}]`;
  case 'iron_chain':return `chain[axis=${s.pillar_axis}]`;
  case 'lantern':return `lantern[hanging=${!!s.hanging}]`;
  case 'barrel':return `barrel[facing=${F[s.facing_direction]}]`;
@@ -50,15 +51,16 @@ function j(p){const n=p.name.replace('minecraft:',''),s=p.states;
  case 'wall_banner':return `white_wall_banner[facing=${F[s.facing_direction]}]`;
  case 'bed':return `bed[facing=${['south','west','north','east'][s.direction]},part=${s.head_piece_bit?'head':'foot'}]`;
  case 'wooden_door':return null;
- default:if(n.endsWith('_stairs'))return `${n}[facing=${W[s.weirdo_direction]},half=${s.upside_down_bit?'top':'bottom'}]`;
+ default:if(n.endsWith('_door'))return null;
+ if(n.endsWith('_stairs'))return `${n}[facing=${W[s.weirdo_direction]},half=${s.upside_down_bit?'top':'bottom'}]`;
  if(n.endsWith('_slab'))return `${n}[type=${s['minecraft:vertical_half']}]`;
  return n;}}
 const bpd=r.structure.palette.default.block_position_data, beAt={};
 for(const k in bpd){const d=bpd[k].block_entity_data; beAt[`${d.x},${d.y},${d.z}`]=d;}
 const cw={north:'east',east:'south',south:'west',west:'north'};
 const groups={}, signOps=[];
-for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){const p=pal[L[(x*SY+y)*SZ+z]];const n=p.name.replace('minecraft:','');if(n!=='wooden_door')continue;const s=p.states;
- (groups[`oak_door[facing=${s['minecraft:cardinal_direction']},half=${s.upper_block_bit?'upper':'lower'},hinge=${s.door_hinge_bit?'right':'left'},open=${!!s.open_bit}]`]??=[]).push([x,y,z]);}
+for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){const p=pal[L[(x*SY+y)*SZ+z]];const n=p.name.replace('minecraft:','');if(!n.endsWith('_door'))continue;const s=p.states;const jn=n==='wooden_door'?'oak_door':n;
+ (groups[`${jn}[facing=${s['minecraft:cardinal_direction']},half=${s.upper_block_bit?'upper':'lower'},hinge=${s.door_hinge_bit?'right':'left'},open=${!!s.open_bit}]`]??=[]).push([x,y,z]);}
 for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){const p=pal[L[(x*SY+y)*SZ+z]]; let b=j(p); if(!b) continue;
  const d=beAt[`${x},${y},${z}`];
  if(d&&d.id==='Chest'&&d.pairx!==undefined){const f=p.states['minecraft:cardinal_direction'];
