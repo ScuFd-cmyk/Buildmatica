@@ -1,0 +1,149 @@
+file: Dungeon_Delvers_Ruins_Bunker.mcstructure (65358 bytes)
+format_version: 1
+size: [21, 15, 21]  (footprint 21 x 21, height 15)
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 6615 (expected 6615), layer1 all -1: true
+entities: 0
+palette: 64 entries
+  [0] minecraft:stone {}
+  [1] minecraft:cobblestone {}
+  [2] minecraft:grass_block {}
+  [3] minecraft:mossy_cobblestone {}
+  [4] minecraft:gravel {}
+  [5] minecraft:stone_bricks {}
+  [6] minecraft:mossy_stone_bricks {}
+  [7] minecraft:cracked_stone_bricks {}
+  [8] minecraft:air {}
+  [9] minecraft:mossy_stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":1}
+  [10] minecraft:mossy_stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"short","wall_connection_type_west":"none","wall_post_bit":0}
+  [11] minecraft:torch {"torch_facing_direction":"top"}
+  [12] minecraft:mossy_stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"tall","wall_connection_type_west":"none","wall_post_bit":1}
+  [13] minecraft:dirt {}
+  [14] minecraft:barrel {"facing_direction":1,"open_bit":0}
+  [15] minecraft:lantern {"hanging":0}
+  [16] minecraft:stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [17] minecraft:chiseled_stone_bricks {}
+  [18] minecraft:stone_brick_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [19] minecraft:mossy_stone_brick_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [20] minecraft:mossy_stone_brick_wall {"wall_connection_type_east":"short","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [21] minecraft:cartography_table {}
+  [22] minecraft:bed {"direction":1,"head_piece_bit":1,"occupied_bit":0}
+  [23] minecraft:red_carpet {}
+  [24] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"east"}
+  [25] minecraft:stone_brick_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [26] minecraft:frame {"facing_direction":3,"item_frame_map_bit":0,"item_frame_photo_bit":0}
+  [27] minecraft:torch {"torch_facing_direction":"east"}
+  [28] minecraft:web {}
+  [29] minecraft:moss_carpet {}
+  [30] minecraft:mossy_stone_brick_wall {"wall_connection_type_east":"short","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":0}
+  [31] minecraft:bed {"direction":1,"head_piece_bit":0,"occupied_bit":0}
+  [32] minecraft:stone_brick_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [33] minecraft:iron_bars {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [34] minecraft:spruce_wall_sign {"facing_direction":3}
+  [35] minecraft:lantern {"hanging":1}
+  [36] minecraft:spruce_standing_sign {"ground_sign_direction":0}
+  [37] minecraft:lectern {"minecraft:cardinal_direction":"south","powered_bit":0}
+  [38] minecraft:torch {"torch_facing_direction":"south"}
+  [39] minecraft:stone_brick_slab {"minecraft:vertical_half":"top"}
+  [40] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [41] minecraft:dark_oak_fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"south","open_bit":0}
+  [42] minecraft:stone_button {"button_pressed_bit":0,"facing_direction":2}
+  [43] minecraft:stone_brick_slab {"minecraft:vertical_half":"bottom"}
+  [44] minecraft:iron_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"north","open_bit":0,"upper_block_bit":0}
+  [45] minecraft:iron_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"north","open_bit":0,"upper_block_bit":1}
+  [46] minecraft:wall_banner {"facing_direction":3}
+  [47] minecraft:stone_button {"button_pressed_bit":0,"facing_direction":3}
+  [48] minecraft:skeleton_skull {"facing_direction":3}
+  [49] minecraft:wither_skeleton_skull {"facing_direction":1}
+  [50] minecraft:iron_block {}
+  [51] minecraft:wither_skeleton_skull {"facing_direction":3}
+  [52] minecraft:torch {"torch_facing_direction":"west"}
+  [53] minecraft:skeleton_skull {"facing_direction":1}
+  [54] minecraft:iron_bars {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [55] minecraft:mossy_stone_brick_wall {"wall_connection_type_east":"tall","wall_connection_type_north":"tall","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [56] minecraft:chest {"minecraft:cardinal_direction":"west"}
+  [57] minecraft:crafting_table {}
+  [58] minecraft:furnace {"minecraft:cardinal_direction":"west"}
+  [59] minecraft:anvil {"minecraft:cardinal_direction":"west"}
+  [60] minecraft:mossy_stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"short","wall_post_bit":1}
+  [61] minecraft:mossy_stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"tall","wall_connection_type_west":"tall","wall_post_bit":1}
+  [62] minecraft:mossy_stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"tall","wall_connection_type_south":"tall","wall_connection_type_west":"tall","wall_post_bit":1}
+  [63] minecraft:mossy_stone_brick_wall {"wall_connection_type_east":"none","wall_connection_type_north":"short","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+block_position_data: 29 block entities {"Barrel":2,"Bed":4,"ItemFrame":11,"Sign":4,"Banner":1,"Skull":5,"Chest":1,"Furnace":1}, all matched to their blocks: 16 problems
+  sign @6,4,2: "DUNGEON MAPS\nAlylica's\n& Nico's"
+  sign @7,3,12: "WAYSTONE\nCAMP #08A"
+  sign @13,3,20: "EXPEDITION CAMP\n#08A"
+  sign @14,4,2: "BOSS\nTROPHIES"
+  banner @10,5,20: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  bed half @4,3,5: color 11
+  bed half @4,3,7: color 11
+  bed half @5,3,5: color 11
+  bed half @5,3,7: color 11
+  plaza center open to the sky all the way up: true
+  inside light levels: 8,9,10,11,12,13,14 (hostile mobs only spawn at block light 0 in Bedrock)
+  crumbling stone brick / mossy / cracked ruin walls 2..4 high all round, torches on top; the bunker closes with an iron door (stone buttons inside and out)
+detail checks:
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z13..15) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: stone_bricks
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @7,3,12 "WAYSTONE / CAMP #08A"
+  OK  straight, level, open walk from the gate to the plaza (6 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #08A" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 2, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (162 cells reachable)
+  OK  entrance closes with a gate: dark_oak_fence_gate,dark_oak_fence_gate,dark_oak_fence_gate
+  OK  no dark spots: 466 walkable blocks (161 inside, 305 apron/roof/wall tops), lowest light 5 (inside 8); 0 at light 0
+  OK  half-sunk bunker: earth berm up the sides, turf roof with a mossy wall railing
+  OK  iron door with stone buttons inside and out
+  OK  map wall: 7 item frames (maps + compass), dungeon sign, cartography table, lectern
+  OK  boss-trophy wall: skulls, weapons in frames, wither and skeleton skulls on an iron / chiseled pedestal
+  OK  2 beds, chest, crafting table, furnace inside the bunker
+  OK  landmark: ruined watchtower to y13 with battlements, beacon campfire and corner lanterns
+  OK  torch-lit courtyard: torches on the plaza corner posts and the ruin walls
+materials (Survival, stacks of 64):
+  stone                                         771  = 12 stacks + 3
+  stone_bricks                                  548  = 8 stacks + 36
+  grass_block                                   280  = 4 stacks + 24
+  cobblestone                                   180  = 2 stacks + 52
+  mossy_stone_bricks                            122  = 1 stack + 58
+  cracked_stone_bricks                          104  = 1 stack + 40
+  dirt                                           92  = 1 stack + 28
+  mossy_stone_brick_wall                         48  = 0 stacks + 48
+  gravel                                         47  = 0 stacks + 47
+  chiseled_stone_bricks                          31  = 0 stacks + 31
+  torch                                          28  = 0 stacks + 28
+  mossy_cobblestone                              21  = 0 stacks + 21
+  lantern                                        18  = 0 stacks + 18
+  frame                                          11  = 0 stacks + 11
+  stone_brick_wall                               10  = 0 stacks + 10
+  iron_bars                                      10  = 0 stacks + 10
+  stone_brick_slab                                6  = 0 stacks + 6
+  moss_carpet                                     5  = 0 stacks + 5
+  stone_brick_stairs                              3  = 0 stacks + 3
+  web                                             3  = 0 stacks + 3
+  dark_oak_fence_gate                             3  = 0 stacks + 3
+  skeleton_skull                                  3  = 0 stacks + 3
+  barrel                                          2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  red_carpet                                      2  = 0 stacks + 2
+  campfire                                        2  = 0 stacks + 2
+  spruce_wall_sign                                2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  spruce_stairs                                   2  = 0 stacks + 2
+  stone_button                                    2  = 0 stacks + 2
+  iron_door                                       2  = 0 stacks + 2
+  wither_skeleton_skull                           2  = 0 stacks + 2
+  cartography_table                               1  = 0 stacks + 1
+  lectern                                         1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  iron_block                                      1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  anvil                                           1  = 0 stacks + 1
+  total: 2372 blocks

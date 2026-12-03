@@ -1,0 +1,90 @@
+EXPEDITION MINI CAMP #08A: Dungeon_Delvers_Ruins_Bunker
+
+STORY HOOK
+Dungeon delvers back from Alylica's and Nico's dungeons dug this bunker into the hillside among old ruins, barred it with an iron door and hung their maps and the trophies of every boss they beat on the walls.
+From the hills you will see the ruined watchtower with its beacon fire; come through the gate in the old walls and the Waystone is right in front of you in the torch-lit courtyard, the bunker's iron door just beyond.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 14) from the structure origin, i.e. standing on the floor block (10, 2, 14),
+          in the middle of the 3x3 air square x 9..11, z 13..15. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 3: stone bricks (plain, mossy, cracked, chiseled, stairs, slabs, walls), cobblestone, mossy cobblestone, iron (door, bars, block, chains), dirt and grass berm, dark oak fence gates, spruce sign, item frames, skulls, torches, lanterns. 21 x 21 footprint.
+- Ground: stone / cobblestone skirt (y 0..1), patchy grass / cobble / gravel courtyard at y 2, an old stone brick road from the gate to the bunker.
+- Ruin walls: crumbling stone / mossy / cracked brick walls 2..4 high round the whole camp with broken mossy wall tops and torches; gate in the south wall (3 dark oak fence gates, chiseled jambs, cracked lintel).
+- Bunker (x 3..17, z 1..8): stone brick walls y 3..6 under a brick ceiling at y 7 and a turf roof at y 8 (lanterns, moss, mossy wall railing), half-sunk into an earth berm that climbs both sides; iron door at (10,3,8) in a chiseled frame with stone buttons outside (11,4,9) and inside (9,4,7); 2 iron-barred arrow slits; torches either side.
+- Map wall (north-west): 7 item frames with maps and a compass, sign DUNGEON MAPS / Alylica's / & Nico's, cartography table, lectern.
+- Boss-trophy wall (north-east): skeleton and wither skeleton skulls on the wall, iron sword, bow, shield and iron axe in frames, sign BOSS / TROPHIES, chiseled stone / iron block pedestal with a wither skull and a skeleton skull.
+- Bunker also has 2 blue beds on a red rug, chest, crafting table, furnace, anvil, barrel, a planning table with a lantern, 3 hanging lanterns, 2 wall torches, cobwebs in the ceiling corners.
+- Waystone Plaza: enclosed torch-lit courtyard inside the walls (x 8..12, z 12..16), mossy / chiseled stone brick border, stone brick centre with open sky, torches on 4 stone brick wall posts; WAYSTONE / CAMP #08A sign at (7,3,12).
+- Yard: campfire with 3 stone brick seats, 6 torch posts, a broken chiseled column, barrel, rubble.
+- Landmark: ruined stone brick watchtower (x 15..18, z 12..15) up to a battlement at y 13, iron-barred slits, a beacon campfire on top and 4 corner lanterns at y 14; sealed (no way up).
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #08A at (13,3,20).
+- Placing it: back the bunker (north) into a hillside so the berm blends in; the gate faces south.
+
+SURVIVAL MATERIALS (stacks of 64)
+  stone                                         771  = 12 stacks + 3
+  stone_bricks                                  548  = 8 stacks + 36
+  grass_block                                   280  = 4 stacks + 24
+  cobblestone                                   180  = 2 stacks + 52
+  mossy_stone_bricks                            122  = 1 stack + 58
+  cracked_stone_bricks                          104  = 1 stack + 40
+  dirt                                           92  = 1 stack + 28
+  mossy_stone_brick_wall                         48  = 0 stacks + 48
+  gravel                                         47  = 0 stacks + 47
+  chiseled_stone_bricks                          31  = 0 stacks + 31
+  torch                                          28  = 0 stacks + 28
+  mossy_cobblestone                              21  = 0 stacks + 21
+  lantern                                        18  = 0 stacks + 18
+  frame                                          11  = 0 stacks + 11
+  stone_brick_wall                               10  = 0 stacks + 10
+  iron_bars                                      10  = 0 stacks + 10
+  stone_brick_slab                                6  = 0 stacks + 6
+  moss_carpet                                     5  = 0 stacks + 5
+  stone_brick_stairs                              3  = 0 stacks + 3
+  web                                             3  = 0 stacks + 3
+  dark_oak_fence_gate                             3  = 0 stacks + 3
+  skeleton_skull                                  3  = 0 stacks + 3
+  barrel                                          2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  red_carpet                                      2  = 0 stacks + 2
+  campfire                                        2  = 0 stacks + 2
+  spruce_wall_sign                                2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  spruce_stairs                                   2  = 0 stacks + 2
+  stone_button                                    2  = 0 stacks + 2
+  iron_door                                       2  = 0 stacks + 2
+  wither_skeleton_skull                           2  = 0 stacks + 2
+  cartography_table                               1  = 0 stacks + 1
+  lectern                                         1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  iron_block                                      1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  anvil                                           1  = 0 stacks + 1
+  total: 2372
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z13..15) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: stone_bricks
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @7,3,12 "WAYSTONE / CAMP #08A"
+  OK  straight, level, open walk from the gate to the plaza (6 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #08A" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 2, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (162 cells reachable)
+  OK  entrance closes with a gate: dark_oak_fence_gate,dark_oak_fence_gate,dark_oak_fence_gate
+  OK  no dark spots: 466 walkable blocks (161 inside, 305 apron/roof/wall tops), lowest light 5 (inside 8); 0 at light 0
+  OK  half-sunk bunker: earth berm up the sides, turf roof with a mossy wall railing
+  OK  iron door with stone buttons inside and out
+  OK  map wall: 7 item frames (maps + compass), dungeon sign, cartography table, lectern
+  OK  boss-trophy wall: skulls, weapons in frames, wither and skeleton skulls on an iron / chiseled pedestal
+  OK  2 beds, chest, crafting table, furnace inside the bunker
+  OK  landmark: ruined watchtower to y13 with battlements, beacon campfire and corner lanterns
+  OK  torch-lit courtyard: torches on the plaza corner posts and the ruin walls

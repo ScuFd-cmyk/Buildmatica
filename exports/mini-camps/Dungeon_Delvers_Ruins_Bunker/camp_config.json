@@ -1,0 +1,115 @@
+{
+  "name": "Dungeon_Delvers_Ruins_Bunker",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Dungeon_Delvers_Ruins_Bunker",
+  "number": "#08A",
+  "floorY": 2,
+  "plazaCenter": [
+    10,
+    14
+  ],
+  "gate": [
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      11,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      9,
+      17
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "grass_block",
+    "mossy_stone_bricks",
+    "stone_bricks",
+    "cracked_stone_bricks",
+    "chiseled_stone_bricks",
+    "mossy_stone_brick_wall",
+    "stone_brick_wall",
+    "lantern",
+    "moss_carpet",
+    "campfire",
+    "torch",
+    "dirt",
+    "iron_bars"
+  ],
+  "roofFromY": 7,
+  "wallNote": "crumbling stone brick / mossy / cracked ruin walls 2..4 high all round, torches on top; the bunker closes with an iron door (stone buttons inside and out)",
+  "story": [
+    "Dungeon delvers back from Alylica's and Nico's dungeons dug this bunker into the hillside among old ruins, barred it with an iron door and hung their maps and the trophies of every boss they beat on the walls.",
+    "From the hills you will see the ruined watchtower with its beacon fire; come through the gate in the old walls and the Waystone is right in front of you in the torch-lit courtyard, the bunker's iron door just beyond."
+  ],
+  "extraChecks": [
+    {
+      "label": "half-sunk bunker: earth berm up the sides, turf roof with a mossy wall railing",
+      "expr": "N(2,7,4)==='grass_block' && N(2,5,4)==='dirt' && N(18,7,4)==='grass_block' && N(10,8,4)==='grass_block' && N(10,7,4)!=='air' && N(10,9,8)==='mossy_stone_brick_wall'"
+    },
+    {
+      "label": "iron door with stone buttons inside and out",
+      "expr": "N(10,3,8)==='iron_door' && N(10,4,8)==='iron_door' && N(11,4,9)==='stone_button' && N(9,4,7)==='stone_button'"
+    },
+    {
+      "label": "map wall: 7 item frames (maps + compass), dungeon sign, cartography table, lectern",
+      "expr": "[4,5,6,7,8].every(x=>N(x,5,2)==='frame') && N(5,4,2)==='frame' && N(7,4,2)==='frame' && N(6,4,2)==='spruce_wall_sign' && N(4,3,2)==='cartography_table' && N(8,3,2)==='lectern'"
+    },
+    {
+      "label": "boss-trophy wall: skulls, weapons in frames, wither and skeleton skulls on an iron / chiseled pedestal",
+      "expr": "N(12,5,2)==='skeleton_skull' && N(14,5,2)==='wither_skeleton_skull' && N(13,5,2)==='frame' && N(12,4,2)==='frame' && N(14,3,2)==='iron_block' && N(15,4,2)==='skeleton_skull' && N(13,4,2)==='wither_skeleton_skull'"
+    },
+    {
+      "label": "2 beds, chest, crafting table, furnace inside the bunker",
+      "expr": "N(5,3,5)==='bed' && N(4,3,7)==='bed' && N(16,3,4)==='chest' && N(16,3,5)==='crafting_table' && N(16,3,6)==='furnace'"
+    },
+    {
+      "label": "landmark: ruined watchtower to y13 with battlements, beacon campfire and corner lanterns",
+      "expr": "[3,6,9,11].every(y=>N(15,y,12)!=='air') && N(16,13,13)==='campfire' && N(15,14,12)==='lantern' && N(18,14,15)==='lantern' && N(15,6,13)==='iron_bars' && SY < 16"
+    },
+    {
+      "label": "torch-lit courtyard: torches on the plaza corner posts and the ruin walls",
+      "expr": "[[8,12],[12,12],[8,16],[12,16]].every(([x,z])=>N(x,4,z)==='torch')"
+    }
+  ],
+  "notes": [
+    "Tier 3: stone bricks (plain, mossy, cracked, chiseled, stairs, slabs, walls), cobblestone, mossy cobblestone, iron (door, bars, block, chains), dirt and grass berm, dark oak fence gates, spruce sign, item frames, skulls, torches, lanterns. 21 x 21 footprint.",
+    "Ground: stone / cobblestone skirt (y 0..1), patchy grass / cobble / gravel courtyard at y 2, an old stone brick road from the gate to the bunker.",
+    "Ruin walls: crumbling stone / mossy / cracked brick walls 2..4 high round the whole camp with broken mossy wall tops and torches; gate in the south wall (3 dark oak fence gates, chiseled jambs, cracked lintel).",
+    "Bunker (x 3..17, z 1..8): stone brick walls y 3..6 under a brick ceiling at y 7 and a turf roof at y 8 (lanterns, moss, mossy wall railing), half-sunk into an earth berm that climbs both sides; iron door at (10,3,8) in a chiseled frame with stone buttons outside (11,4,9) and inside (9,4,7); 2 iron-barred arrow slits; torches either side.",
+    "Map wall (north-west): 7 item frames with maps and a compass, sign DUNGEON MAPS / Alylica's / & Nico's, cartography table, lectern.",
+    "Boss-trophy wall (north-east): skeleton and wither skeleton skulls on the wall, iron sword, bow, shield and iron axe in frames, sign BOSS / TROPHIES, chiseled stone / iron block pedestal with a wither skull and a skeleton skull.",
+    "Bunker also has 2 blue beds on a red rug, chest, crafting table, furnace, anvil, barrel, a planning table with a lantern, 3 hanging lanterns, 2 wall torches, cobwebs in the ceiling corners.",
+    "Waystone Plaza: enclosed torch-lit courtyard inside the walls (x 8..12, z 12..16), mossy / chiseled stone brick border, stone brick centre with open sky, torches on 4 stone brick wall posts; WAYSTONE / CAMP #08A sign at (7,3,12).",
+    "Yard: campfire with 3 stone brick seats, 6 torch posts, a broken chiseled column, barrel, rubble.",
+    "Landmark: ruined stone brick watchtower (x 15..18, z 12..15) up to a battlement at y 13, iron-barred slits, a beacon campfire on top and 4 corner lanterns at y 14; sealed (no way up).",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #08A at (13,3,20).",
+    "Placing it: back the bunker (north) into a hillside so the berm blends in; the gate faces south."
+  ]
+}
