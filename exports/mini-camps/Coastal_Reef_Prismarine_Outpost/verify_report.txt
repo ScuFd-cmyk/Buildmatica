@@ -1,0 +1,145 @@
+file: Coastal_Reef_Prismarine_Outpost.mcstructure (61924 bytes)
+format_version: 1
+size: [21, 15, 21]  (footprint 21 x 21, height 15)
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 6615 (expected 6615), layer1 all -1: true
+entities: 0
+palette: 64 entries
+  [0] minecraft:gravel {}
+  [1] minecraft:sand {}
+  [2] minecraft:sandstone {}
+  [3] minecraft:water {"liquid_depth":0}
+  [4] minecraft:air {}
+  [5] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [6] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [7] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [8] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [9] minecraft:lantern {"hanging":0}
+  [10] minecraft:spruce_planks {}
+  [11] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [12] minecraft:spruce_log {"pillar_axis":"y"}
+  [13] minecraft:glass_pane {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [14] minecraft:dark_prismarine_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [15] minecraft:prismarine {}
+  [16] minecraft:dark_prismarine_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3}
+  [17] minecraft:prismarine_bricks {}
+  [18] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [19] minecraft:bed {"direction":0,"head_piece_bit":0,"occupied_bit":0}
+  [20] minecraft:bed {"direction":0,"head_piece_bit":1,"occupied_bit":0}
+  [21] minecraft:spruce_log {"pillar_axis":"z"}
+  [22] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [23] minecraft:lantern {"hanging":1}
+  [24] minecraft:dark_prismarine_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [25] minecraft:spruce_log {"pillar_axis":"x"}
+  [26] minecraft:dark_prismarine {}
+  [27] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [28] minecraft:glass_pane {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [29] minecraft:sea_lantern {}
+  [30] minecraft:wall_banner {"facing_direction":3}
+  [31] minecraft:bell {"attachment":"standing","direction":0,"toggle_bit":0}
+  [32] minecraft:chest {"minecraft:cardinal_direction":"south"}
+  [33] minecraft:barrel {"facing_direction":1,"open_bit":0}
+  [34] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [35] minecraft:spruce_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"west","open_bit":0,"upper_block_bit":0}
+  [36] minecraft:spruce_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"west","open_bit":0,"upper_block_bit":1}
+  [37] minecraft:dark_prismarine_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [38] minecraft:prismarine_wall {"wall_connection_type_east":"none","wall_connection_type_north":"none","wall_connection_type_south":"none","wall_connection_type_west":"none","wall_post_bit":1}
+  [39] minecraft:smooth_sandstone {}
+  [40] minecraft:spruce_fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"south","open_bit":0}
+  [41] minecraft:spruce_standing_sign {"ground_sign_direction":0}
+  [42] minecraft:brain_coral_block {}
+  [43] minecraft:fire_coral_block {}
+  [44] minecraft:tube_coral_block {}
+  [45] minecraft:glass {}
+  [46] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [47] minecraft:white_wool {}
+  [48] minecraft:blue_wool {}
+  [49] minecraft:horn_coral_block {}
+  [50] minecraft:crafting_table {}
+  [51] minecraft:bubble_coral_block {}
+  [52] minecraft:smoker {"minecraft:cardinal_direction":"south"}
+  [53] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [54] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [55] minecraft:furnace {"minecraft:cardinal_direction":"south"}
+  [56] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3}
+  [57] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"south"}
+  [58] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [59] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [60] minecraft:cauldron {"cauldron_liquid":"water","fill_level":6}
+  [61] minecraft:hay_block {"deprecated":0,"pillar_axis":"y"}
+  [62] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [63] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":1}
+block_position_data: 13 block entities {"Bed":4,"Banner":2,"Chest":1,"Barrel":2,"Sign":2,"Smoker":1,"Furnace":1}, all matched to their blocks: yes
+  sign @12,3,8: "WAYSTONE\nCAMP #05A"
+  sign @13,3,20: "EXPEDITION CAMP\n#05A"
+  banner @5,6,6: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  banner @10,5,20: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  bed half @2,3,12: color 11
+  bed half @2,3,13: color 11
+  bed half @2,3,15: color 11
+  bed half @2,3,16: color 11
+  plaza center open to the sky all the way up: true
+  inside light levels: 8,9,10,11,12,13,14 (hostile mobs only spawn at block light 0 in Bedrock)
+  spruce fence (1.5 high) round the beach, along the shoreline and round the deck's sea edges: mobs cannot jump it
+detail checks:
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z4..6) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: dark_prismarine
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @12,3,8 "WAYSTONE / CAMP #05A"
+  OK  straight, level, open walk from the gate to the plaza (33 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #05A" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (192 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 335 walkable blocks (208 inside, 127 apron/roof/wall tops), lowest light 6 (inside 8); 0 at light 0
+  OK  sea to the north: water at y1 over a sand / gravel bed, deck over it at y2
+  OK  raised prismarine plaza platform on a solid plinth at the sea end of the deck, lit by sea lanterns on its corner posts
+  OK  glass-floor peek over water with coral and sea lanterns on the bed
+  OK  tide bell tower: bell in an open belfry at y9, roof at y11, sea lantern + lantern on top
+  OK  bunk hut with 2 beds, chest and a spruce door; workshop with crafting table, smoker, furnace; campfire
+materials (Survival, stacks of 64):
+  sandstone                                     504  = 7 stacks + 56
+  sand                                          253  = 3 stacks + 61
+  spruce_planks                                 152  = 2 stacks + 24
+  water                                         146  = 2 stacks + 18
+  prismarine_bricks                             111  = 1 stack + 47
+  spruce_log                                    102  = 1 stack + 38
+  spruce_fence                                   85  = 1 stack + 21
+  dark_prismarine_stairs                         58  = 0 stacks + 58
+  smooth_sandstone                               39  = 0 stacks + 39
+  lantern                                        31  = 0 stacks + 31
+  prismarine                                     26  = 0 stacks + 26
+  dark_prismarine                                23  = 0 stacks + 23
+  gravel                                         22  = 0 stacks + 22
+  sea_lantern                                    17  = 0 stacks + 17
+  white_wool                                     12  = 0 stacks + 12
+  glass                                           9  = 0 stacks + 9
+  blue_wool                                       6  = 0 stacks + 6
+  spruce_stairs                                   6  = 0 stacks + 6
+  prismarine_wall                                 4  = 0 stacks + 4
+  glass_pane                                      3  = 0 stacks + 3
+  spruce_fence_gate                               3  = 0 stacks + 3
+  brain_coral_block                               3  = 0 stacks + 3
+  fire_coral_block                                3  = 0 stacks + 3
+  horn_coral_block                                3  = 0 stacks + 3
+  bed (blue)                                      2  = 0 stacks + 2
+  banner (white, blue border + roundel; loom)     2  = 0 stacks + 2
+  barrel                                          2  = 0 stacks + 2
+  spruce_door                                     2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  tube_coral_block                                2  = 0 stacks + 2
+  bubble_coral_block                              2  = 0 stacks + 2
+  bell                                            1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  hay_block                                       1  = 0 stacks + 1
+  total: 1643 blocks

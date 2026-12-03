@@ -1,0 +1,85 @@
+EXPEDITION MINI CAMP #05A: Coastal_Reef_Prismarine_Outpost
+
+STORY HOOK
+Divers mapping the reef built this little outpost on the beach, with a prismarine deck out over the water and a bell tower they ring at high tide so everyone gets back in time.
+Follow the boardwalk from the gate straight out to sea: the Waystone stands on the prismarine platform at the end, right beside the glass floor where you can watch the coral glow.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (10, 3, 5) from the structure origin, i.e. standing on the floor block (10, 2, 5),
+          in the middle of the 3x3 air square x 9..11, z 4..6. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 2: prismarine, prismarine bricks, dark prismarine (blocks, slabs, stairs), prismarine walls, sea lanterns, glass, spruce logs / planks / fences / door, coral blocks, iron lanterns, a bell, smoker, cauldron, barrels. 21 x 21 footprint.
+- Sea (z 0..8): water at y 1 over a sand and gravel bed; when placing, set it into the shallows so the water joins the ocean.
+- Beach (z 9..19): 2-block sandstone skirt under a sand floor at y 2; smooth sandstone boardwalk from the gate straight out onto the deck.
+- Deck (x 3..17, z 2..8, y 2): spruce planks with a spruce log edge on log stilts, 5 sea lanterns set into the floor, spruce fence railing on all three sea sides with lanterns.
+- Waystone Plaza: raised prismarine platform at the sea end of the deck (x 8..12, z 3..7) on a solid prismarine brick plinth down to the sea bed; prismarine / prismarine brick border, dark prismarine centre, sea lanterns on 4 prismarine wall posts; WAYSTONE / CAMP #05A sign at (12,3,8).
+- Glass-floor peek (x 13..15, z 4..6): glass in the deck over the water with sea lanterns and 5 kinds of coral block on the bed below, a reef border round it and a bench to sit and look down.
+- Landmark: tide bell tower on the west of the deck (x 4..6, z 3..5): prismarine brick core with spruce log corners and a sea lantern band at y 7, open belfry with the bell at y 9, dark prismarine stair roof at y 11 with 4 hanging lanterns, sea lantern and lantern on top (y 13); the expedition banner on its south face.
+- Bunk hut (west beach, x 1..7, z 11..17): spruce walls, glass panes, dark prismarine gable roof, spruce door onto the boardwalk; 2 blue beds, chest, barrel, hanging lantern.
+- Workshop (east beach): blue-and-white canvas awning on fence posts over a crafting table, smoker, furnace, water cauldron, hay and a barrel; campfire with 4 stair seats beside it; 4 lamp posts.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (10,5,20); spruce sign EXPEDITION CAMP / #05A at (13,3,20).
+
+SURVIVAL MATERIALS (stacks of 64)
+  sandstone                                     504  = 7 stacks + 56
+  sand                                          253  = 3 stacks + 61
+  spruce_planks                                 152  = 2 stacks + 24
+  water                                         146  = 2 stacks + 18
+  prismarine_bricks                             111  = 1 stack + 47
+  spruce_log                                    102  = 1 stack + 38
+  spruce_fence                                   85  = 1 stack + 21
+  dark_prismarine_stairs                         58  = 0 stacks + 58
+  smooth_sandstone                               39  = 0 stacks + 39
+  lantern                                        31  = 0 stacks + 31
+  prismarine                                     26  = 0 stacks + 26
+  dark_prismarine                                23  = 0 stacks + 23
+  gravel                                         22  = 0 stacks + 22
+  sea_lantern                                    17  = 0 stacks + 17
+  white_wool                                     12  = 0 stacks + 12
+  glass                                           9  = 0 stacks + 9
+  blue_wool                                       6  = 0 stacks + 6
+  spruce_stairs                                   6  = 0 stacks + 6
+  prismarine_wall                                 4  = 0 stacks + 4
+  glass_pane                                      3  = 0 stacks + 3
+  spruce_fence_gate                               3  = 0 stacks + 3
+  brain_coral_block                               3  = 0 stacks + 3
+  fire_coral_block                                3  = 0 stacks + 3
+  horn_coral_block                                3  = 0 stacks + 3
+  bed (blue)                                      2  = 0 stacks + 2
+  banner (white, blue border + roundel; loom)     2  = 0 stacks + 2
+  barrel                                          2  = 0 stacks + 2
+  spruce_door                                     2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  tube_coral_block                                2  = 0 stacks + 2
+  bubble_coral_block                              2  = 0 stacks + 2
+  bell                                            1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  hay_block                                       1  = 0 stacks + 1
+  total: 1643
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x9..11, z4..6) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: dark_prismarine
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @12,3,8 "WAYSTONE / CAMP #05A"
+  OK  straight, level, open walk from the gate to the plaza (33 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #05A" (spruce): @13,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (192 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 335 walkable blocks (208 inside, 127 apron/roof/wall tops), lowest light 6 (inside 8); 0 at light 0
+  OK  sea to the north: water at y1 over a sand / gravel bed, deck over it at y2
+  OK  raised prismarine plaza platform on a solid plinth at the sea end of the deck, lit by sea lanterns on its corner posts
+  OK  glass-floor peek over water with coral and sea lanterns on the bed
+  OK  tide bell tower: bell in an open belfry at y9, roof at y11, sea lantern + lantern on top
+  OK  bunk hut with 2 beds, chest and a spruce door; workshop with crafting table, smoker, furnace; campfire
