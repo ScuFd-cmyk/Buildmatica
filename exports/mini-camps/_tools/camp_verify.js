@@ -8,7 +8,7 @@ const { readMcstructure } = require('./mcslib');
 const CFG = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const FILE = path.join(CFG.dir, CFG.name + '.mcstructure');
 const R = readMcstructure(FILE);
-const { root, SX, SY, SZ, st, pal, L0, at, ents } = R;
+const { root, SX, SY, SZ, st, pal, L0, at, isVoid, ents } = R;
 const nm = b => b.name.replace('minecraft:', '');
 const N = (x, y, z) => (x < 0 || y < 0 || z < 0 || x >= SX || y >= SY || z >= SZ) ? 'air' : nm(at(x, y, z));
 const out = [], spot = [];
@@ -44,8 +44,10 @@ const SOLID_TOP = n => !TRANSPARENT(n) && !/water|lava/.test(n); // something yo
 const NONSPAWN_TOP = n => /slab|stairs|grass_path|glass|carpet|leaves|ice/.test(n); // mobs can't spawn on these
 const BARRIER = n => !(n === 'air' || /sign|banner|lantern|carpet|torch/.test(n)); // blocks a mob from walking through at this layer
 const counts = {}; let beds = 0;
-for (const i of L0) { const n = nm(pal[i]); counts[n] = (counts[n] || 0) + 1; }
+let voidCells = 0;
+for (const i of L0) { if (i < 0) { voidCells++; continue; } const n = nm(pal[i]); counts[n] = (counts[n] || 0) + 1; }
 beds = (counts.bed || 0) / 2;
+if (voidCells) out.push(`structure void cells (index -1, keep the world's existing blocks): ${voidCells}`);
 
 // ---------- Waystone Plaza ----------
 const [PX, PZ] = CFG.plazaCenter;

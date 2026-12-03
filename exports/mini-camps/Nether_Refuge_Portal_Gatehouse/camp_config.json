@@ -1,0 +1,189 @@
+{
+  "name": "Nether_Refuge_Portal_Gatehouse",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Nether_Refuge_Portal_Gatehouse",
+  "number": "#09C",
+  "floorY": 2,
+  "nether": true,
+  "plazaCenter": [
+    12,
+    4
+  ],
+  "gate": [
+    [
+      10,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      10,
+      7
+    ],
+    [
+      11,
+      7
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      11,
+      8
+    ],
+    [
+      10,
+      9
+    ],
+    [
+      11,
+      9
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      11,
+      10
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      11,
+      11
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      11,
+      15
+    ],
+    [
+      10,
+      16
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "polished_blackstone_brick_slab",
+    "polished_blackstone_brick_wall",
+    "soul_lantern",
+    "polished_basalt",
+    "basalt",
+    "gilded_blackstone",
+    "chiseled_polished_blackstone",
+    "soul_campfire",
+    "nether_brick",
+    "polished_blackstone_bricks",
+    "obsidian",
+    "crying_obsidian",
+    "cracked_polished_blackstone_bricks",
+    "air"
+  ],
+  "roofFromY": 8,
+  "wallNote": "fully enclosed ghast-proof keep: obsidian base course, polished blackstone brick / blackstone / basalt walls (y3..7), ceiling (y8), slab roof deck (y9) with a blackstone brick wall parapet; no glass anywhere; one iron door with buttons between two towers",
+  "story": [
+    "The first thing every expedition sees in the Nether is the inside of this gatehouse: scouts walled the arrival portal into a blackstone keep so no ghast can blow it out, and set the Waystone right beside it.",
+    "From outside you will see two soul-lantern towers burning either side of an iron door; from the portal, step out and the Waystone is one stride to your left."
+  ],
+  "extraChecks": [
+    {
+      "label": "PORTAL HERE spot: exactly the 4x5 frame cells x5..8, y2..6, z4 are structure void (20 cells), nothing else is void",
+      "expr": "(()=>{let c=0;for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++)if(isVoid(x,y,z)){c++;if(!(z===4&&x>=5&&x<=8&&y>=2&&y<=6))return false;}return c===20;})()"
+    },
+    {
+      "label": "portal spot marked: crying obsidian pillars x4/x9 (y3..6), obsidian+chiseled lintel at y7, PORTAL HERE signs, slab landings on both sides",
+      "expr": "[3,4,5,6].every(y=>N(4,y,4)==='crying_obsidian'&&N(9,y,4)==='crying_obsidian') && N(6,7,4)==='chiseled_polished_blackstone' && N(4,4,5)==='crimson_wall_sign' && N(9,4,3)==='crimson_wall_sign' && [5,6,7,8].every(x=>/slab/.test(N(x,2,3))&&/slab/.test(N(x,2,5))&&N(x,3,3)==='air'&&N(x,3,5)==='air'&&N(x,4,3)==='air'&&N(x,4,5)==='air')"
+    },
+    {
+      "label": "Waystone Plaza is next to the portal spot (plaza west border x10 is 1 block from the portal pillar x9)",
+      "expr": "N(10,3,2)==='polished_blackstone_brick_wall' && N(9,3,4)==='crying_obsidian'"
+    },
+    {
+      "label": "ghast-proof: no glass, glass panes or wooden doors anywhere in the build",
+      "expr": "(()=>{for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){const n=N(x,y,z);if(/glass|_door$/.test(n)&&n!=='iron_door')return false;}return true;})()"
+    },
+    {
+      "label": "fully enclosed shell: blast-resistant walls y3..7 all round (iron door only opening), solid ceiling (y8) over every interior cell",
+      "expr": "(()=>{for(let x=0;x<=20;x++)for(let z=0;z<=19;z++){const w=x===0||x===20||z===0||z===19;if(w){for(let y=3;y<=7;y++){const n=N(x,y,z);if(!(/blackstone|basalt|nether_brick|obsidian|iron_door/.test(n)))return false;}}if(!/blackstone|nether_brick|basalt|obsidian/.test(N(x,8,z)))return false;}return true;})()"
+    },
+    {
+      "label": "spawn-proof interior: every open floor cell inside is a bottom slab (portal spot excepted)",
+      "expr": "(()=>{for(let x=1;x<=19;x++)for(let z=1;z<=18;z++){if(z===4&&x>=5&&x<=8)continue;if(N(x,3,z)==='air'&&!/slab/.test(N(x,2,z)))return false;}return true;})()"
+    },
+    {
+      "label": "NO beds, NO respawn anchor",
+      "expr": "(()=>{for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){if(/^bed$|respawn_anchor/.test(N(x,y,z)))return false;}return true;})()"
+    },
+    {
+      "label": "iron door gate with polished blackstone buttons inside and out, crying obsidian jambs",
+      "expr": "N(10,3,19)==='iron_door' && N(10,4,19)==='iron_door' && N(11,4,20)==='polished_blackstone_button' && N(9,4,18)==='polished_blackstone_button' && N(9,3,19)==='crying_obsidian'"
+    },
+    {
+      "label": "campfire nook, chest, crafting table, furnace (+ blast furnace, smoker, smithing table, anvil, brewing stand, lodestone)",
+      "expr": "N(3,3,11)==='campfire' && N(19,3,7)==='crafting_table' && N(19,3,8)==='furnace' && N(19,3,15)==='chest' && N(1,3,14)==='chest' && N(3,3,18)==='brewing_stand' && N(2,3,2)==='lodestone'"
+    },
+    {
+      "label": "landmark: twin soul-lantern towers either side of the gate rising to y14 (lantern cages at y12, lanterns on top)",
+      "expr": "[7,13].every(x=>N(x,12,18)==='soul_lantern'&&N(x,14,18)==='soul_lantern'&&N(x,12,17)==='air'&&/polished_basalt/.test(N(x-1,12,17))&&/blackstone/.test(N(x,10,17))) && SY<16"
+    }
+  ],
+  "notes": [
+    "Tier 4, for INSIDE the Nether, built round the arrival portal: blackstone (plain, polished, bricks, cracked, chiseled, gilded), obsidian and crying obsidian, basalt, nether bricks, red nether bricks, soul sand/soil, iron door, soul lanterns, nether wart. 21 x 21 footprint, 15 tall.",
+    "PORTAL HERE: the 4 x 5 frame spot x 5..8, y 2..6, z 4 (bottom obsidian row at the floor level y 2) is STRUCTURE VOID, not air. Loading the structure leaves whatever is already there, so the arrival portal survives. Line the portal's bottom-left obsidian (west end) up with structure x 5, y 2, z 4: the portal runs east-west; if yours runs north-south, rotate the structure 90 degrees in the load settings. With no portal there, build a 4x5 obsidian frame in the marked spot and light it. Crying obsidian pillars (x 4 and x 9) and an obsidian lintel (y 7) frame the spot, with PORTAL HERE signs on both sides and blackstone-slab landings at z 3 and z 5.",
+    "Waystone Plaza: right beside the portal (x 10..14, z 2..6), center (12,4), 5 blocks of air up to the ceiling; blackstone brick wall corner posts with soul lanterns; WAYSTONE / CAMP #09C sign at (15,3,6). A straight level walk from the gate (x 10..11, z 18 -> 7) leads to it.",
+    "Ghast-proof: walls x 0..20 / z 0..19 from y 3 to y 7 on an obsidian base course, ceiling at y 8, slab roof deck at y 9 with a parapet. NO glass and no wooden doors; the only opening is the iron door at (10,3,19) in crying obsidian jambs, buttons outside (11,4,20) and inside (9,4,18).",
+    "Spawn-proof: every open floor cell inside is a bottom slab. NO beds and NO respawn anchor (sign by the campfire).",
+    "Inside: campfire nook with 4 seats and a hood (west), storage with a double chest, 2 barrels, brewing stand and water cauldron (south-west), workshop with crafting table, furnace, blast furnace, smoker, smithing table, anvil, double chest and barrel (east), nether wart on soul sand (north-east), a lodestone by the portal for compasses, 4 basalt columns.",
+    "Landmark: twin soul-lantern towers (x 6..8 and x 12..14, z 16..19) flank the gate and rise through the roof to y 14: gilded blackstone bands, open lantern cages at y 12, soul lanterns on top.",
+    "Series signature: real banner (white, blue border + roundel) over the iron door at (10,5,20); spruce sign EXPEDITION CAMP / #09C at (15,3,20)."
+  ]
+}

@@ -1,0 +1,92 @@
+EXPEDITION MINI CAMP #09C: Nether_Refuge_Portal_Gatehouse
+
+STORY HOOK
+The first thing every expedition sees in the Nether is the inside of this gatehouse: scouts walled the arrival portal into a blackstone keep so no ghast can blow it out, and set the Waystone right beside it.
+From outside you will see two soul-lantern towers burning either side of an iron door; from the portal, step out and the Waystone is one stride to your left.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (12, 3, 4) from the structure origin, i.e. standing on the floor block (12, 2, 4),
+          in the middle of the 3x3 air square x 11..13, z 3..5. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 4, for INSIDE the Nether, built round the arrival portal: blackstone (plain, polished, bricks, cracked, chiseled, gilded), obsidian and crying obsidian, basalt, nether bricks, red nether bricks, soul sand/soil, iron door, soul lanterns, nether wart. 21 x 21 footprint, 15 tall.
+- PORTAL HERE: the 4 x 5 frame spot x 5..8, y 2..6, z 4 (bottom obsidian row at the floor level y 2) is STRUCTURE VOID, not air. Loading the structure leaves whatever is already there, so the arrival portal survives. Line the portal's bottom-left obsidian (west end) up with structure x 5, y 2, z 4: the portal runs east-west; if yours runs north-south, rotate the structure 90 degrees in the load settings. With no portal there, build a 4x5 obsidian frame in the marked spot and light it. Crying obsidian pillars (x 4 and x 9) and an obsidian lintel (y 7) frame the spot, with PORTAL HERE signs on both sides and blackstone-slab landings at z 3 and z 5.
+- Waystone Plaza: right beside the portal (x 10..14, z 2..6), center (12,4), 5 blocks of air up to the ceiling; blackstone brick wall corner posts with soul lanterns; WAYSTONE / CAMP #09C sign at (15,3,6). A straight level walk from the gate (x 10..11, z 18 -> 7) leads to it.
+- Ghast-proof: walls x 0..20 / z 0..19 from y 3 to y 7 on an obsidian base course, ceiling at y 8, slab roof deck at y 9 with a parapet. NO glass and no wooden doors; the only opening is the iron door at (10,3,19) in crying obsidian jambs, buttons outside (11,4,20) and inside (9,4,18).
+- Spawn-proof: every open floor cell inside is a bottom slab. NO beds and NO respawn anchor (sign by the campfire).
+- Inside: campfire nook with 4 seats and a hood (west), storage with a double chest, 2 barrels, brewing stand and water cauldron (south-west), workshop with crafting table, furnace, blast furnace, smoker, smithing table, anvil, double chest and barrel (east), nether wart on soul sand (north-east), a lodestone by the portal for compasses, 4 basalt columns.
+- Landmark: twin soul-lantern towers (x 6..8 and x 12..14, z 16..19) flank the gate and rise through the roof to y 14: gilded blackstone bands, open lantern cages at y 12, soul lanterns on top.
+- Series signature: real banner (white, blue border + roundel) over the iron door at (10,5,20); spruce sign EXPEDITION CAMP / #09C at (15,3,20).
+
+SURVIVAL MATERIALS (stacks of 64)
+  polished_blackstone_bricks                    527  = 8 stacks + 15
+  basalt                                        525  = 8 stacks + 13
+  polished_blackstone_brick_slab                489  = 7 stacks + 41
+  blackstone                                    375  = 5 stacks + 55
+  polished_basalt                               172  = 2 stacks + 44
+  polished_blackstone_slab                      156  = 2 stacks + 28
+  soul_soil                                      98  = 1 stack + 34
+  polished_blackstone_brick_wall                 86  = 1 stack + 22
+  obsidian                                       77  = 1 stack + 13
+  nether_brick                                   73  = 1 stack + 9
+  red_nether_brick                               56  = 0 stacks + 56
+  soul_lantern                                   50  = 0 stacks + 50
+  cracked_polished_blackstone_bricks             41  = 0 stacks + 41
+  gilded_blackstone                              31  = 0 stacks + 31
+  chiseled_polished_blackstone                   18  = 0 stacks + 18
+  crying_obsidian                                14  = 0 stacks + 14
+  smooth_basalt                                  12  = 0 stacks + 12
+  nether_brick_fence                              8  = 0 stacks + 8
+  blackstone_slab                                 8  = 0 stacks + 8
+  crimson_wall_sign                               7  = 0 stacks + 7
+  chest                                           4  = 0 stacks + 4
+  red_carpet                                      4  = 0 stacks + 4
+  polished_blackstone_brick_stairs                4  = 0 stacks + 4
+  soul_sand                                       4  = 0 stacks + 4
+  nether_wart                                     4  = 0 stacks + 4
+  barrel                                          3  = 0 stacks + 3
+  spruce_sign                                     2  = 0 stacks + 2
+  chain                                           2  = 0 stacks + 2
+  polished_blackstone_button                      2  = 0 stacks + 2
+  iron_door                                       2  = 0 stacks + 2
+  lodestone                                       1  = 0 stacks + 1
+  cauldron                                        1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  brewing_stand                                   1  = 0 stacks + 1
+  nether_brick_stairs                             1  = 0 stacks + 1
+  banner (white, blue border + roundel; loom)     1  = 0 stacks + 1
+  crimson_standing_sign                           1  = 0 stacks + 1
+  anvil                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  blast_furnace                                   1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  smithing_table                                  1  = 0 stacks + 1
+  total: 2867
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x11..13, z3..5) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: polished_blackstone_slab
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @15,3,6 "WAYSTONE / CAMP #09C"
+  OK  straight, level, open walk from the gate to the plaza (24 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #09C" (spruce): @15,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has chest, crafting table, furnace/smoker, campfire: beds 0, chest 4, crafting_table 1, campfire 1, furnace 1, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (305 cells reachable)
+  OK  entrance closes with a gate: iron_door
+  OK  no dark spots: 674 walkable blocks (605 inside, 69 apron/roof/wall tops), lowest light 2 (inside 2); 0 at light 0
+  OK  PORTAL HERE spot: exactly the 4x5 frame cells x5..8, y2..6, z4 are structure void (20 cells), nothing else is void
+  OK  portal spot marked: crying obsidian pillars x4/x9 (y3..6), obsidian+chiseled lintel at y7, PORTAL HERE signs, slab landings on both sides
+  OK  Waystone Plaza is next to the portal spot (plaza west border x10 is 1 block from the portal pillar x9)
+  OK  ghast-proof: no glass, glass panes or wooden doors anywhere in the build
+  OK  fully enclosed shell: blast-resistant walls y3..7 all round (iron door only opening), solid ceiling (y8) over every interior cell
+  OK  spawn-proof interior: every open floor cell inside is a bottom slab (portal spot excepted)
+  OK  NO beds, NO respawn anchor
+  OK  iron door gate with polished blackstone buttons inside and out, crying obsidian jambs
+  OK  campfire nook, chest, crafting table, furnace (+ blast furnace, smoker, smithing table, anvil, brewing stand, lodestone)
+  OK  landmark: twin soul-lantern towers either side of the gate rising to y14 (lantern cages at y12, lanterns on top)

@@ -26,11 +26,14 @@ class Structure {
     this.grid = new Array(SX * SY * SZ).fill(null);
     this.be = new Map();
     this.AIR = blk('air');
+    this.voids = new Set();
   }
   idx(x, y, z) { return (x * this.SY + y) * this.SZ + z; }
   inb(x, y, z) { return x >= 0 && x < this.SX && y >= 0 && y < this.SY && z >= 0 && z < this.SZ; }
-  set(x, y, z, b) { if (!this.inb(x, y, z)) throw new Error(`out of bounds ${x},${y},${z}`); const i = this.idx(x, y, z); this.grid[i] = b; this.be.delete(i); }
+  set(x, y, z, b) { if (!this.inb(x, y, z)) throw new Error(`out of bounds ${x},${y},${z}`); const i = this.idx(x, y, z); this.grid[i] = b; this.be.delete(i); this.voids.delete(i); }
   clear(x, y, z) { this.set(x, y, z, this.AIR); this.be.delete(this.idx(x, y, z)); }
+  // structure void: written as index -1, so loading keeps whatever the world already has in that cell
+  void(x, y, z) { this.set(x, y, z, this.AIR); this.voids.add(this.idx(x, y, z)); }
   get(x, y, z) { return this.inb(x, y, z) ? this.grid[this.idx(x, y, z)] : null; }
   entity(x, y, z, data) { this.be.set(this.idx(x, y, z), { x, y, z, ...data }); }
   container(id, x, y, z, extra = {}) { this.entity(x, y, z, { id, kind: 'container', ...extra }); }
@@ -109,7 +112,8 @@ class Structure {
   }
   write(file) {
     const palette = [], palIndex = new Map();
-    const indices = this.grid.map(b => {
+    const indices = this.grid.map((b, i) => {
+      if (this.voids.has(i)) return -1;
       b = b || this.AIR;
       if (b.pending) throw new Error('unresolved placeholder ' + b.name);
       const k = keyOf(b);
@@ -170,10 +174,12 @@ function readMcstructure(file) {
   const root = nbt.simplify(nbt.parseUncompressed(fs.readFileSync(file), 'little'));
   const [SX, SY, SZ] = root.size;
   const st = root.structure, pal = st.palette.default.block_palette, L0 = st.block_indices[0];
-  const at = (x, y, z) => pal[L0[(x * SY + y) * SZ + z]];
+  const VOIDP = { name: 'minecraft:air', states: {}, void: true };
+  const at = (x, y, z) => { const i = L0[(x * SY + y) * SZ + z]; return i < 0 ? VOIDP : pal[i]; };
+  const isVoid = (x, y, z) => L0[(x * SY + y) * SZ + z] < 0;
   const bpd = st.palette.default.block_position_data;
   const ents = Object.keys(bpd).map(k => bpd[k].block_entity_data);
-  return { root, SX, SY, SZ, st, pal, L0, at, ents, firstByte: fs.readFileSync(file)[0] };
+  return { root, SX, SY, SZ, st, pal, L0, at, isVoid, ents, firstByte: fs.readFileSync(file)[0] };
 }
 
 module.exports = { blk, range, Structure, readMcstructure };

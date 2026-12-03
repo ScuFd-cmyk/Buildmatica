@@ -85,9 +85,9 @@ const bpd=r.structure.palette.default.block_position_data, beAt={};
 for(const k in bpd){const d=bpd[k].block_entity_data; beAt[`${d.x},${d.y},${d.z}`]=d;}
 const cw={north:'east',east:'south',south:'west',west:'north'};
 const groups={}, signOps=[];
-for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){const p=pal[L[(x*SY+y)*SZ+z]];const n=p.name.replace('minecraft:','');if(!n.endsWith('_door'))continue;const s=p.states;const jn=n==='wooden_door'?'oak_door':n;
+for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){const li=L[(x*SY+y)*SZ+z];if(li<0)continue;const p=pal[li];const n=p.name.replace('minecraft:','');if(!n.endsWith('_door'))continue;const s=p.states;const jn=n==='wooden_door'?'oak_door':n;
  (groups[`${jn}[facing=${s['minecraft:cardinal_direction']},half=${s.upper_block_bit?'upper':'lower'},hinge=${s.door_hinge_bit?'right':'left'},open=${!!s.open_bit}]`]??=[]).push([x,y,z]);}
-for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){const p=pal[L[(x*SY+y)*SZ+z]]; let b=j(p); if(!b) continue;
+for(let x=0;x<SX;x++)for(let y=0;y<SY;y++)for(let z=0;z<SZ;z++){const li=L[(x*SY+y)*SZ+z];if(li<0)continue;const p=pal[li]; let b=j(p); if(!b) continue;
  const d=beAt[`${x},${y},${z}`];
  if(d&&d.id==='Chest'&&d.pairx!==undefined){const f=p.states['minecraft:cardinal_direction'];
    const dx=d.pairx-x, dz=d.pairz-z; const dir=dx>0?'east':dx<0?'west':dz>0?'south':'north';
