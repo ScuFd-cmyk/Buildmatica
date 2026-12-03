@@ -1,0 +1,108 @@
+Woodland_Wanderer_Campsite.mcstructure  size 7 x 6 x 9 (x west->east, y up, z north->south), 173 blocks, 37 palette entries, 8 block entities
+
+validation:
+  OK  footprint exactly 7 wide (x) x 9 long (z), height 6 (y0..5): size [7, 6, 9]
+  OK  ground layer y0 is complete (every x,z column has a solid foundation block)
+  OK  top layer used: highest block at y5 (max allowed y5)
+  OK  every block name and state is valid Bedrock (1.26.60 data): all 37 palette entries
+  OK  vanilla survival blocks only: no barrier / light / structure / command / jigsaw blocks, no mobs or entities
+  OK  exactly 2 beds (2 heads + 2 feet), each foot paired with its head in the facing direction, Bed block entity on every half
+  OK  both beds usable: open air above each bed, and each bed has a walkable cell beside it (the tent aisle)
+  OK  one functional campfire: lit (extinguished 0), on solid ground, open air above for smoke and cooking, reachable from the side: 3,1,6
+  OK  no floating blocks: every block touches a chain down to the ground (0 loose)
+  OK  lanterns properly attached: hanging ones under a block, standing ones on a block
+  OK  block entities all sit on their blocks (beds, barrels)
+  OK  warm, restrained lighting: 3 lanterns + the campfire (no torches, glowstone or sea lanterns)
+  OK  campsite lit where you walk: 16 standing spots, lowest block light 11 (hostile mobs need 0)
+
+block count (items to gather in Survival; a bed counts once):
+  white_wool                 25
+  spruce_planks              20
+  white_carpet               20
+  cobblestone                14
+  grass_block                13
+  spruce_stairs              10
+  brown_wool                 9
+  coarse_dirt                7
+  mossy_cobblestone          7
+  spruce_fence               6
+  spruce_trapdoor            5
+  spruce_slab                5
+  barrel                     4
+  podzol                     3
+  lantern                    3
+  spruce_leaves              3
+  fern                       2
+  spruce_log                 2
+  bed                        2
+  mossy_cobblestone_slab     2
+  cobblestone_slab           2
+  brown_carpet               2
+  short_grass                1
+  crafting_table             1
+  moss_carpet                1
+  campfire                   1
+  brown_mushroom             1
+
+layers (top-down; x across 0..6 west->east, rows z0..8 north->south):
+  y0
+    :=====,   z0
+    ,=====:   z1
+    ,=====,   z2
+    ;=====,   z3
+    ,,mcc,:   z4
+    ,cccmcc   z5
+    :cmccc;   z6
+    ,:cmcm,   z7
+    :;mc,:,   z8
+  y1
+    /BBBBB/   z0
+    /.bObt/   z1
+    /.b_b./   z2
+    /t._../   z3
+    /|...|/   z4
+    f.s.s.m   z5
+    "#.F..u   z6
+    T.s.s#&   z7
+    OO~.|f&   z8
+  y2
+    .WBBBW.   z0
+    .W.t.W.   z1
+    .W...W.   z2
+    .W...W.   z3
+    .W...W.   z4
+    ......L   z5
+    .......   z6
+    t...L..   z7
+    Ot..|.&   z8
+  y3
+    .^WBW^.   z0
+    .^W.W^.   z1
+    .^W.W^.   z2
+    .^W.W^.   z3
+    .^WLW^.   z4
+    .......   z5
+    .......   z6
+    ....|..   z7
+    ....|..   z8
+  y4
+    ..^W^..   z0
+    ..^W^..   z1
+    ..^W^..   z2
+    ..^W^..   z3
+    ..^W^..   z4
+    .......   z5
+    .......   z6
+    .......   z7
+    .......   z8
+  y5
+    ...-...   z0
+    ...-...   z1
+    ...-...   z2
+    ...-...   z3
+    ...-...   z4
+    .......   z5
+    .......   z6
+    .......   z7
+    .......   z8
+  key: .=air  ^=white_carpet  ,=grass_block  :=coarse_dirt  ;=podzol  c=cobblestone  m=mossy_cobblestone  ==spruce_planks  /=spruce_stairs  B=brown_wool  W=white_wool  -=spruce_slab  b=bed  O=barrel  t=spruce_trapdoor  _=brown_carpet  |=spruce_fence  L=lantern  F=campfire  s=cobblestone_slab  s=mossy_cobblestone_slab  #=spruce_log  T=crafting_table  &=spruce_leaves  f=fern  "=short_grass  ~=moss_carpet  u=brown_mushroom

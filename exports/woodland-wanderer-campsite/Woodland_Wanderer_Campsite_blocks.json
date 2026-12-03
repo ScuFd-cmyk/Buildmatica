@@ -1,0 +1,1389 @@
+{
+ "name": "Woodland_Wanderer_Campsite",
+ "size": {
+  "x": 7,
+  "y": 6,
+  "z": 9
+ },
+ "origin": "x0 = west edge, z0 = north edge, y0 = ground (foundation) layer",
+ "format": "Bedrock .mcstructure (this list is the same data, one entry per non-air block)",
+ "blocks": [
+  {
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "id": "minecraft:coarse_dirt",
+   "states": {}
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 1,
+   "id": "minecraft:grass_block",
+   "states": {}
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 2,
+   "id": "minecraft:grass_block",
+   "states": {}
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 3,
+   "id": "minecraft:podzol",
+   "states": {}
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 4,
+   "id": "minecraft:grass_block",
+   "states": {}
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 5,
+   "id": "minecraft:grass_block",
+   "states": {}
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 6,
+   "id": "minecraft:coarse_dirt",
+   "states": {}
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 7,
+   "id": "minecraft:grass_block",
+   "states": {}
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 8,
+   "id": "minecraft:coarse_dirt",
+   "states": {}
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 0,
+   "id": "minecraft:spruce_stairs",
+   "states": {
+    "minecraft:corner": "none",
+    "upside_down_bit": 0,
+    "weirdo_direction": 0
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 1,
+   "id": "minecraft:spruce_stairs",
+   "states": {
+    "minecraft:corner": "none",
+    "upside_down_bit": 0,
+    "weirdo_direction": 0
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 2,
+   "id": "minecraft:spruce_stairs",
+   "states": {
+    "minecraft:corner": "none",
+    "upside_down_bit": 0,
+    "weirdo_direction": 0
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 3,
+   "id": "minecraft:spruce_stairs",
+   "states": {
+    "minecraft:corner": "none",
+    "upside_down_bit": 0,
+    "weirdo_direction": 0
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 4,
+   "id": "minecraft:spruce_stairs",
+   "states": {
+    "minecraft:corner": "none",
+    "upside_down_bit": 0,
+    "weirdo_direction": 0
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 5,
+   "id": "minecraft:fern",
+   "states": {}
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 6,
+   "id": "minecraft:short_grass",
+   "states": {}
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 7,
+   "id": "minecraft:crafting_table",
+   "states": {}
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 8,
+   "id": "minecraft:barrel",
+   "states": {
+    "facing_direction": 1,
+    "open_bit": 0
+   },
+   "block_entity": "Barrel"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 7,
+   "id": "minecraft:spruce_trapdoor",
+   "states": {
+    "direction": 2,
+    "open_bit": 0,
+    "upside_down_bit": 0
+   }
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 8,
+   "id": "minecraft:barrel",
+   "states": {
+    "facing_direction": 5,
+    "open_bit": 0
+   },
+   "block_entity": "Barrel"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 0,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 1,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 2,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 3,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 4,
+   "id": "minecraft:grass_block",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 5,
+   "id": "minecraft:cobblestone",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 6,
+   "id": "minecraft:cobblestone",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 7,
+   "id": "minecraft:coarse_dirt",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 8,
+   "id": "minecraft:podzol",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 0,
+   "id": "minecraft:brown_wool",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 3,
+   "id": "minecraft:spruce_trapdoor",
+   "states": {
+    "direction": 0,
+    "open_bit": 0,
+    "upside_down_bit": 0
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 4,
+   "id": "minecraft:spruce_fence",
+   "states": {
+    "minecraft:connection_east": 0,
+    "minecraft:connection_north": 0,
+    "minecraft:connection_south": 0,
+    "minecraft:connection_west": 0
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 6,
+   "id": "minecraft:spruce_log",
+   "states": {
+    "pillar_axis": "y"
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 8,
+   "id": "minecraft:barrel",
+   "states": {
+    "facing_direction": 1,
+    "open_bit": 0
+   },
+   "block_entity": "Barrel"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 0,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 1,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 2,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 3,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 4,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 8,
+   "id": "minecraft:spruce_trapdoor",
+   "states": {
+    "direction": 3,
+    "open_bit": 0,
+    "upside_down_bit": 0
+   }
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 0,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 1,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 2,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 3,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 4,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 0,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 1,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 2,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 3,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 4,
+   "id": "minecraft:mossy_cobblestone",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 5,
+   "id": "minecraft:cobblestone",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 6,
+   "id": "minecraft:mossy_cobblestone",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 7,
+   "id": "minecraft:cobblestone",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 8,
+   "id": "minecraft:mossy_cobblestone",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 0,
+   "id": "minecraft:brown_wool",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 1,
+   "id": "minecraft:bed",
+   "states": {
+    "direction": 2,
+    "head_piece_bit": 1,
+    "occupied_bit": 0
+   },
+   "block_entity": "Bed color 12"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 2,
+   "id": "minecraft:bed",
+   "states": {
+    "direction": 2,
+    "head_piece_bit": 0,
+    "occupied_bit": 0
+   },
+   "block_entity": "Bed color 12"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 5,
+   "id": "minecraft:mossy_cobblestone_slab",
+   "states": {
+    "minecraft:vertical_half": "bottom"
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 7,
+   "id": "minecraft:cobblestone_slab",
+   "states": {
+    "minecraft:vertical_half": "bottom"
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 8,
+   "id": "minecraft:moss_carpet",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 0,
+   "id": "minecraft:brown_wool",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 0,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 1,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 2,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 3,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 4,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 0,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 1,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 2,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 3,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 4,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 0,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 1,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 2,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 3,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 4,
+   "id": "minecraft:cobblestone",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 5,
+   "id": "minecraft:cobblestone",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 6,
+   "id": "minecraft:cobblestone",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 7,
+   "id": "minecraft:mossy_cobblestone",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 8,
+   "id": "minecraft:cobblestone",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 0,
+   "id": "minecraft:brown_wool",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 1,
+   "id": "minecraft:barrel",
+   "states": {
+    "facing_direction": 1,
+    "open_bit": 0
+   },
+   "block_entity": "Barrel"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 2,
+   "id": "minecraft:brown_carpet",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 3,
+   "id": "minecraft:brown_carpet",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 6,
+   "id": "minecraft:campfire",
+   "states": {
+    "extinguished": 0,
+    "minecraft:cardinal_direction": "south"
+   }
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 0,
+   "id": "minecraft:brown_wool",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 1,
+   "id": "minecraft:spruce_trapdoor",
+   "states": {
+    "direction": 2,
+    "open_bit": 0,
+    "upside_down_bit": 0
+   }
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 0,
+   "id": "minecraft:brown_wool",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 4,
+   "id": "minecraft:lantern",
+   "states": {
+    "hanging": 1
+   }
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 0,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 1,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 2,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 3,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 4,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 0,
+   "id": "minecraft:spruce_slab",
+   "states": {
+    "minecraft:vertical_half": "bottom"
+   }
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 1,
+   "id": "minecraft:spruce_slab",
+   "states": {
+    "minecraft:vertical_half": "bottom"
+   }
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 2,
+   "id": "minecraft:spruce_slab",
+   "states": {
+    "minecraft:vertical_half": "bottom"
+   }
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 3,
+   "id": "minecraft:spruce_slab",
+   "states": {
+    "minecraft:vertical_half": "bottom"
+   }
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 4,
+   "id": "minecraft:spruce_slab",
+   "states": {
+    "minecraft:vertical_half": "bottom"
+   }
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 0,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 1,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 2,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 3,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 4,
+   "id": "minecraft:cobblestone",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 5,
+   "id": "minecraft:mossy_cobblestone",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 6,
+   "id": "minecraft:cobblestone",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 7,
+   "id": "minecraft:cobblestone",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 8,
+   "id": "minecraft:grass_block",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 0,
+   "id": "minecraft:brown_wool",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 1,
+   "id": "minecraft:bed",
+   "states": {
+    "direction": 2,
+    "head_piece_bit": 1,
+    "occupied_bit": 0
+   },
+   "block_entity": "Bed color 14"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 2,
+   "id": "minecraft:bed",
+   "states": {
+    "direction": 2,
+    "head_piece_bit": 0,
+    "occupied_bit": 0
+   },
+   "block_entity": "Bed color 14"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 5,
+   "id": "minecraft:cobblestone_slab",
+   "states": {
+    "minecraft:vertical_half": "bottom"
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 7,
+   "id": "minecraft:mossy_cobblestone_slab",
+   "states": {
+    "minecraft:vertical_half": "bottom"
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 8,
+   "id": "minecraft:spruce_fence",
+   "states": {
+    "minecraft:connection_east": 0,
+    "minecraft:connection_north": 0,
+    "minecraft:connection_south": 0,
+    "minecraft:connection_west": 0
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 0,
+   "id": "minecraft:brown_wool",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 7,
+   "id": "minecraft:lantern",
+   "states": {
+    "hanging": 1
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 8,
+   "id": "minecraft:spruce_fence",
+   "states": {
+    "minecraft:connection_east": 0,
+    "minecraft:connection_north": 0,
+    "minecraft:connection_south": 0,
+    "minecraft:connection_west": 0
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 0,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 1,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 2,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 3,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 4,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 7,
+   "id": "minecraft:spruce_fence",
+   "states": {
+    "minecraft:connection_east": 0,
+    "minecraft:connection_north": 0,
+    "minecraft:connection_south": 1,
+    "minecraft:connection_west": 0
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 8,
+   "id": "minecraft:spruce_fence",
+   "states": {
+    "minecraft:connection_east": 0,
+    "minecraft:connection_north": 1,
+    "minecraft:connection_south": 0,
+    "minecraft:connection_west": 0
+   }
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 0,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 1,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 2,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 3,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 4,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 0,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 1,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 2,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 3,
+   "id": "minecraft:spruce_planks",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 4,
+   "id": "minecraft:grass_block",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 5,
+   "id": "minecraft:cobblestone",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 6,
+   "id": "minecraft:cobblestone",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 7,
+   "id": "minecraft:mossy_cobblestone",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 8,
+   "id": "minecraft:coarse_dirt",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 0,
+   "id": "minecraft:brown_wool",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 1,
+   "id": "minecraft:spruce_trapdoor",
+   "states": {
+    "direction": 1,
+    "open_bit": 0,
+    "upside_down_bit": 0
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 4,
+   "id": "minecraft:spruce_fence",
+   "states": {
+    "minecraft:connection_east": 0,
+    "minecraft:connection_north": 0,
+    "minecraft:connection_south": 0,
+    "minecraft:connection_west": 0
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 7,
+   "id": "minecraft:spruce_log",
+   "states": {
+    "pillar_axis": "y"
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 8,
+   "id": "minecraft:fern",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 0,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 1,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 2,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 3,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 4,
+   "id": "minecraft:white_wool",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 0,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 1,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 2,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 3,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 4,
+   "id": "minecraft:white_carpet",
+   "states": {}
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 0,
+   "id": "minecraft:grass_block",
+   "states": {}
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 1,
+   "id": "minecraft:coarse_dirt",
+   "states": {}
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 2,
+   "id": "minecraft:grass_block",
+   "states": {}
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 3,
+   "id": "minecraft:grass_block",
+   "states": {}
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 4,
+   "id": "minecraft:coarse_dirt",
+   "states": {}
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 5,
+   "id": "minecraft:cobblestone",
+   "states": {}
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 6,
+   "id": "minecraft:podzol",
+   "states": {}
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 7,
+   "id": "minecraft:grass_block",
+   "states": {}
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 8,
+   "id": "minecraft:grass_block",
+   "states": {}
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 0,
+   "id": "minecraft:spruce_stairs",
+   "states": {
+    "minecraft:corner": "none",
+    "upside_down_bit": 0,
+    "weirdo_direction": 1
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 1,
+   "id": "minecraft:spruce_stairs",
+   "states": {
+    "minecraft:corner": "none",
+    "upside_down_bit": 0,
+    "weirdo_direction": 1
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 2,
+   "id": "minecraft:spruce_stairs",
+   "states": {
+    "minecraft:corner": "none",
+    "upside_down_bit": 0,
+    "weirdo_direction": 1
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 3,
+   "id": "minecraft:spruce_stairs",
+   "states": {
+    "minecraft:corner": "none",
+    "upside_down_bit": 0,
+    "weirdo_direction": 1
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 4,
+   "id": "minecraft:spruce_stairs",
+   "states": {
+    "minecraft:corner": "none",
+    "upside_down_bit": 0,
+    "weirdo_direction": 1
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 5,
+   "id": "minecraft:mossy_cobblestone",
+   "states": {}
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 6,
+   "id": "minecraft:brown_mushroom",
+   "states": {}
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 7,
+   "id": "minecraft:spruce_leaves",
+   "states": {
+    "persistent_bit": 1,
+    "update_bit": 0
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 8,
+   "id": "minecraft:spruce_leaves",
+   "states": {
+    "persistent_bit": 1,
+    "update_bit": 0
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 5,
+   "id": "minecraft:lantern",
+   "states": {
+    "hanging": 0
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 8,
+   "id": "minecraft:spruce_leaves",
+   "states": {
+    "persistent_bit": 1,
+    "update_bit": 0
+   }
+  }
+ ]
+}
