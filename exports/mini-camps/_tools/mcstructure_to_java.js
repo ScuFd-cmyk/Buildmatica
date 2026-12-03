@@ -18,6 +18,8 @@ function j(p){const n=p.name.replace('minecraft:',''),s=p.states;
  case 'soul_campfire':return `soul_campfire[lit=${!s.extinguished},facing=${s['minecraft:cardinal_direction']}]`;
  case 'soul_torch':return s.torch_facing_direction==='top'||s.torch_facing_direction==='unknown'?'soul_torch':`soul_wall_torch[facing=${s.torch_facing_direction}]`;
  case 'magma':return 'magma_block';
+ case 'spruce_trapdoor':return `spruce_trapdoor[facing=${['east','west','south','north'][s.direction]},half=${s.upside_down_bit?'top':'bottom'},open=${!!s.open_bit}]`;
+ case 'spruce_leaves':return `spruce_leaves[persistent=${!!s.persistent_bit}]`;
  case 'end_bricks':return 'end_stone_bricks';
  case 'end_brick_stairs':return `end_stone_brick_stairs[facing=${W[s.weirdo_direction]},half=${s.upside_down_bit?'top':'bottom'}]`;
  case 'purpur_pillar':return `purpur_pillar[axis=${s.pillar_axis}]`;
