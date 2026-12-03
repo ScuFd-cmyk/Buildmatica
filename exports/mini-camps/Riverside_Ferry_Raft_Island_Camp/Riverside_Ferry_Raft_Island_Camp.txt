@@ -1,0 +1,73 @@
+EXPEDITION MINI CAMP #02C: Riverside_Ferry_Raft_Island_Camp
+
+STORY HOOK
+Ferry crews used to tie their rafts together in the middle of the lake to wait out storms; the expedition lashed the last one to the shore with a gated walkway and made camp on it.
+Steer by the blue-and-white sail on the mast: the Waystone sits right in the middle of the raft, railed in on every side with the water all around.
+
+SIZE: 17 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (8, 3, 14) from the structure origin, i.e. standing on the floor block (8, 2, 14),
+          in the middle of the 3x3 air square x 7..9, z 13..15. Structure-block save: offset 0,0,0, size 17 15 21.
+
+NOTES
+- Tier 1: spruce and oak wood, cobblestone, white and blue wool. 17 x 21 footprint: a 5-row shore strip on the north, water everywhere else.
+- Shore: 2-block cobblestone skirt (dirt core) under a grass floor at y 2, with 2 lamp posts. Water half: dirt bed at y 0, water at y 1; the walkway and raft decks sit at y 2 right on the water.
+- Entrance: 3 oak fence gates in a log gate arch at the shore end of the walkway (x 7..9, z 5). The walkway (x 6..10, z 5..8, railed both sides) runs straight onto the raft and into the plaza, with the mast and sail right behind it.
+- Raft (x 1..15, z 9..19): spruce-log ring, oak plank deck, oak fence railing all the way round with lanterns at the corners and mid-sides.
+- Waystone Plaza: 5x5 in the middle of the raft (x 6..10, z 12..16); spruce border, smooth stone centre, 4 fence-post corner lanterns; WAYSTONE / CAMP #02C sign at (10,3,11). The raft railing encloses it on every side.
+- Tent (west): white wool A-frame with a blue-checked ridge, 2 blue beds, hanging lantern, open to the south; hay and a barrel beside it.
+- Cook corner (east): crafting table, furnace, chest; campfire on a cobblestone hearth with 3 stair seats.
+- Landmark: stripped-spruce mast at (8, 3..13, 18) with a lantern on top (12 above the floor), a fence yard with lanterns at both ends, and a 7x7 wool sail (bottom edge at y 5, above head height) patterned like the expedition banner (white, blue border, blue roundel); a real banner hangs on the back of the mast.
+- Series signature: real banner on the gate lintel at (8,5,4) facing the shore; spruce sign EXPEDITION CAMP / #02C at (11,3,4).
+- Placing it: put the shore strip on the bank so the water layer (y 1) is level with the lake surface. On a shallow shore the dirt bed (y 0) sits on the lake floor; in deeper water it forms a 1-block shelf under the raft.
+
+SURVIVAL MATERIALS (stacks of 64)
+  dirt                                          362  = 5 stacks + 42
+  water                                         272  = 4 stacks + 16
+  oak_planks                                     83  = 1 stack + 19
+  cobblestone                                    73  = 1 stack + 9
+  grass_block                                    70  = 1 stack + 6
+  spruce_log                                     56  = 0 stacks + 56
+  oak_fence                                      55  = 0 stacks + 55
+  white_wool                                     54  = 0 stacks + 54
+  blue_wool                                      35  = 0 stacks + 35
+  spruce_planks                                  28  = 0 stacks + 28
+  lantern                                        25  = 0 stacks + 25
+  mossy_cobblestone                              16  = 0 stacks + 16
+  dirt_path (shovel on grass)                    15  = 0 stacks + 15
+  spruce_fence                                   11  = 0 stacks + 11
+  stripped_spruce_log                            11  = 0 stacks + 11
+  oak_log                                         9  = 0 stacks + 9
+  smooth_stone                                    9  = 0 stacks + 9
+  oak_fence_gate                                  3  = 0 stacks + 3
+  spruce_stairs                                   3  = 0 stacks + 3
+  hay_block                                       2  = 0 stacks + 2
+  bed (blue)                                      2  = 0 stacks + 2
+  banner (white, blue border + roundel; loom)     2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  barrel                                          1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  furnace                                         1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  total: 1203
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 17x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x7..9, z13..15) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_stone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @10,3,11 "WAYSTONE / CAMP #02C"
+  OK  straight, level, open walk from the gate to the plaza (18 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #02C" (spruce): @11,3,4 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 0
+  OK  enclosed: flood fill from the plaza stays inside (105 cells reachable)
+  OK  entrance closes with a gate: fence_gate,fence_gate,fence_gate
+  OK  no dark spots: 217 walkable blocks (109 inside, 108 apron/roof/wall tops), lowest light 7 (inside 10); 0 at light 0
+  OK  raft floats on the water: log ring + plank deck at y2 with water under it and open water all round
+  OK  short gated walkway to shore (4 long, railed both sides)
+  OK  raft railed on all sides (except where the walkway joins)
+  OK  mast with a 7x7 wool banner sail (white, blue border + roundel), lantern on top 11 above the deck, sail clear of heads

@@ -1,0 +1,143 @@
+{
+  "name": "Riverside_Ferry_Raft_Island_Camp",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Riverside_Ferry_Raft_Island_Camp",
+  "number": "#02C",
+  "floorY": 2,
+  "plazaCenter": [
+    8,
+    14
+  ],
+  "gate": [
+    [
+      7,
+      5
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      9,
+      5
+    ]
+  ],
+  "approach": [
+    [
+      7,
+      6
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      9,
+      11
+    ]
+  ],
+  "roofBlocks": [
+    "white_wool",
+    "blue_wool",
+    "spruce_fence",
+    "lantern",
+    "stripped_spruce_log",
+    "wall_banner"
+  ],
+  "roofFromY": 5,
+  "wallNote": "raft and walkway railings are oak fence (1.5 high): mobs cannot jump them; the only way on is the gated walkway",
+  "story": [
+    "Ferry crews used to tie their rafts together in the middle of the lake to wait out storms; the expedition lashed the last one to the shore with a gated walkway and made camp on it.",
+    "Steer by the blue-and-white sail on the mast: the Waystone sits right in the middle of the raft, railed in on every side with the water all around."
+  ],
+  "extraChecks": [
+    {
+      "label": "raft floats on the water: log ring + plank deck at y2 with water under it and open water all round",
+      "expr": "N(1,2,12)==='spruce_log' && N(8,2,10)==='oak_planks' && N(8,1,14)==='water' && [0,16].every(x => N(x,1,14)==='water' && N(x,2,14)==='air') && N(8,1,20)==='water' && N(3,1,7)==='water'"
+    },
+    {
+      "label": "short gated walkway to shore (4 long, railed both sides)",
+      "expr": "[5,6,7,8].every(z => N(8,2,z)==='spruce_planks') && [6,7,8].every(z => N(6,3,z)==='oak_fence' && N(10,3,z)==='oak_fence') && N(8,2,4)!=='water'"
+    },
+    {
+      "label": "raft railed on all sides (except where the walkway joins)",
+      "expr": "[...Array(11).keys()].every(i => N(1,3,9+i)!=='air' && N(15,3,9+i)!=='air') && [...Array(15).keys()].every(i => N(1+i,3,19)!=='air' && (i+1>=7 && i+1<=9 || N(1+i,3,9)!=='air'))"
+    },
+    {
+      "label": "mast with a 7x7 wool banner sail (white, blue border + roundel), lantern on top 11 above the deck, sail clear of heads",
+      "expr": "N(8,14,18)==='lantern' && N(8,13,18)==='stripped_spruce_log' && N(5,5,17)==='blue_wool' && N(6,6,17)==='white_wool' && N(8,8,17)==='blue_wool' && N(7,7,17)==='white_wool' && N(10,10,17)==='white_wool' && [5,6,7,8,9,10,11].every(x => N(x,3,17)==='air' && N(x,4,17)==='air')"
+    }
+  ],
+  "notes": [
+    "Tier 1: spruce and oak wood, cobblestone, white and blue wool. 17 x 21 footprint: a 5-row shore strip on the north, water everywhere else.",
+    "Shore: 2-block cobblestone skirt (dirt core) under a grass floor at y 2, with 2 lamp posts. Water half: dirt bed at y 0, water at y 1; the walkway and raft decks sit at y 2 right on the water.",
+    "Entrance: 3 oak fence gates in a log gate arch at the shore end of the walkway (x 7..9, z 5). The walkway (x 6..10, z 5..8, railed both sides) runs straight onto the raft and into the plaza, with the mast and sail right behind it.",
+    "Raft (x 1..15, z 9..19): spruce-log ring, oak plank deck, oak fence railing all the way round with lanterns at the corners and mid-sides.",
+    "Waystone Plaza: 5x5 in the middle of the raft (x 6..10, z 12..16); spruce border, smooth stone centre, 4 fence-post corner lanterns; WAYSTONE / CAMP #02C sign at (10,3,11). The raft railing encloses it on every side.",
+    "Tent (west): white wool A-frame with a blue-checked ridge, 2 blue beds, hanging lantern, open to the south; hay and a barrel beside it.",
+    "Cook corner (east): crafting table, furnace, chest; campfire on a cobblestone hearth with 3 stair seats.",
+    "Landmark: stripped-spruce mast at (8, 3..13, 18) with a lantern on top (12 above the floor), a fence yard with lanterns at both ends, and a 7x7 wool sail (bottom edge at y 5, above head height) patterned like the expedition banner (white, blue border, blue roundel); a real banner hangs on the back of the mast.",
+    "Series signature: real banner on the gate lintel at (8,5,4) facing the shore; spruce sign EXPEDITION CAMP / #02C at (11,3,4).",
+    "Placing it: put the shore strip on the bank so the water layer (y 1) is level with the lake surface. On a shallow shore the dirt bed (y 0) sits on the lake floor; in deeper water it forms a 1-block shelf under the raft."
+  ],
+  "entrance": "north"
+}
