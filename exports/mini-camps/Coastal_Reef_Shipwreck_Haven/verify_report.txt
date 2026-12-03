@@ -1,0 +1,130 @@
+file: Coastal_Reef_Shipwreck_Haven.mcstructure (61737 bytes)
+format_version: 1
+size: [21, 15, 21]  (footprint 21 x 21, height 15)
+structure_world_origin: [0, 0, 0]
+first byte: 0xa (0x0a = compound, no 8-byte header)
+block_indices: 2 layers, layer0 6615 (expected 6615), layer1 all -1: true
+entities: 0
+palette: 57 entries
+  [0] minecraft:sand {}
+  [1] minecraft:sandstone {}
+  [2] minecraft:water {"liquid_depth":0}
+  [3] minecraft:air {}
+  [4] minecraft:gravel {}
+  [5] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [6] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [7] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [8] minecraft:lantern {"hanging":0}
+  [9] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [10] minecraft:dark_oak_log {"pillar_axis":"z"}
+  [11] minecraft:dark_oak_planks {}
+  [12] minecraft:oak_planks {}
+  [13] minecraft:spruce_planks {}
+  [14] minecraft:dark_oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [15] minecraft:dark_oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [16] minecraft:white_wool {}
+  [17] minecraft:spruce_log {"pillar_axis":"x"}
+  [18] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [19] minecraft:bed {"direction":0,"head_piece_bit":0,"occupied_bit":0}
+  [20] minecraft:bed {"direction":0,"head_piece_bit":1,"occupied_bit":0}
+  [21] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":3}
+  [22] minecraft:hay_block {"deprecated":0,"pillar_axis":"y"}
+  [23] minecraft:glass_pane {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [24] minecraft:dark_oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [25] minecraft:blue_wool {}
+  [26] minecraft:barrel {"facing_direction":1,"open_bit":0}
+  [27] minecraft:lantern {"hanging":1}
+  [28] minecraft:dark_oak_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [29] minecraft:spruce_fence {"minecraft:connection_east":1,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [30] minecraft:spruce_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"north","open_bit":0,"upper_block_bit":0}
+  [31] minecraft:spruce_log {"pillar_axis":"y"}
+  [32] minecraft:spruce_door {"door_hinge_bit":0,"minecraft:cardinal_direction":"north","open_bit":0,"upper_block_bit":1}
+  [33] minecraft:spruce_log {"pillar_axis":"z"}
+  [34] minecraft:wall_banner {"facing_direction":2}
+  [35] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":0}
+  [36] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [37] minecraft:dark_oak_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [38] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":1}
+  [39] minecraft:furnace {"minecraft:cardinal_direction":"north"}
+  [40] minecraft:chest {"minecraft:cardinal_direction":"west"}
+  [41] minecraft:cauldron {"cauldron_liquid":"water","fill_level":6}
+  [42] minecraft:crafting_table {}
+  [43] minecraft:smoker {"minecraft:cardinal_direction":"west"}
+  [44] minecraft:smooth_sandstone {}
+  [45] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":0,"minecraft:connection_west":0}
+  [46] minecraft:spruce_fence_gate {"in_wall_bit":0,"minecraft:cardinal_direction":"south","open_bit":0}
+  [47] minecraft:wall_banner {"facing_direction":3}
+  [48] minecraft:cut_sandstone {}
+  [49] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":1}
+  [50] minecraft:campfire {"extinguished":0,"minecraft:cardinal_direction":"south"}
+  [51] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":2}
+  [52] minecraft:spruce_stairs {"minecraft:corner":"none","upside_down_bit":0,"weirdo_direction":0}
+  [53] minecraft:spruce_standing_sign {"ground_sign_direction":0}
+  [54] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":0,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [55] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":1,"minecraft:connection_west":1}
+  [56] minecraft:spruce_fence {"minecraft:connection_east":0,"minecraft:connection_north":1,"minecraft:connection_south":0,"minecraft:connection_west":1}
+block_position_data: 15 block entities {"Bed":4,"Barrel":4,"Banner":2,"Furnace":1,"Chest":1,"Smoker":1,"Sign":2}, all matched to their blocks: yes
+  sign @17,3,18: "WAYSTONE\nCAMP #05C"
+  sign @17,3,20: "EXPEDITION CAMP\n#05C"
+  banner @6,9,2: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  banner @14,5,20: base 15, patterns [{"Color":4,"Pattern":"bo"},{"Color":4,"Pattern":"mc"}]
+  bed half @3,3,4: color 11
+  bed half @3,3,5: color 11
+  bed half @4,3,4: color 11
+  bed half @4,3,5: color 11
+  plaza center open to the sky all the way up: true
+  inside light levels: 9,10,11,12,13,14,15 (hostile mobs only spawn at block light 0 in Bedrock)
+  spruce fence (1.5 high) all round the beach, including the shoreline: mobs cannot jump it
+detail checks:
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x13..15, z14..16) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_sandstone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @17,3,18 "WAYSTONE / CAMP #05C"
+  OK  straight, level, open walk from the gate to the plaza (3 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #05C" (spruce): @17,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (215 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 324 walkable blocks (223 inside, 101 apron/roof/wall tops), lowest light 9 (inside 9); 0 at light 0
+  OK  beached hull: dark oak sides with a spruce strake, pointed bow to the south, bowsprit with a lantern
+  OK  breach in the starboard side is the way in, facing the plaza
+  OK  stern cabin with 2 beds and a chest under a railed quarterdeck reached by a stair (no ladders)
+  OK  mast to y13 with a white/blue wool sail, yard and a lantern crow's nest (platform y12, lanterns y13 and y14)
+  OK  crafting table, smoker, furnace on deck; campfire ring on the beach
+materials (Survival, stacks of 64):
+  sandstone                                     798  = 12 stacks + 30
+  sand                                          266  = 4 stacks + 10
+  spruce_planks                                 173  = 2 stacks + 45
+  dark_oak_planks                                96  = 1 stack + 32
+  spruce_fence                                   83  = 1 stack + 19
+  lantern                                        50  = 0 stacks + 50
+  water                                          42  = 0 stacks + 42
+  dark_oak_fence                                 41  = 0 stacks + 41
+  dark_oak_log                                   38  = 0 stacks + 38
+  spruce_log                                     36  = 0 stacks + 36
+  white_wool                                     20  = 0 stacks + 20
+  gravel                                         19  = 0 stacks + 19
+  smooth_sandstone                               18  = 0 stacks + 18
+  oak_planks                                     12  = 0 stacks + 12
+  cut_sandstone                                   9  = 0 stacks + 9
+  spruce_stairs                                   8  = 0 stacks + 8
+  glass_pane                                      4  = 0 stacks + 4
+  blue_wool                                       4  = 0 stacks + 4
+  barrel                                          4  = 0 stacks + 4
+  spruce_fence_gate                               3  = 0 stacks + 3
+  bed (blue)                                      2  = 0 stacks + 2
+  hay_block                                       2  = 0 stacks + 2
+  spruce_door                                     2  = 0 stacks + 2
+  banner (white, blue border + roundel; loom)     2  = 0 stacks + 2
+  cauldron                                        2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  furnace                                         1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  total: 1741 blocks

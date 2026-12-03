@@ -1,0 +1,90 @@
+{
+  "name": "Coastal_Reef_Shipwreck_Haven",
+  "dir": "/home/user/Buildmatica/exports/mini-camps/Coastal_Reef_Shipwreck_Haven",
+  "number": "#05C",
+  "floorY": 2,
+  "plazaCenter": [
+    14,
+    15
+  ],
+  "gate": [
+    [
+      13,
+      19
+    ],
+    [
+      14,
+      19
+    ],
+    [
+      15,
+      19
+    ]
+  ],
+  "approach": [
+    [
+      13,
+      18
+    ],
+    [
+      14,
+      18
+    ],
+    [
+      15,
+      18
+    ]
+  ],
+  "roofBlocks": [
+    "spruce_planks",
+    "dark_oak_planks",
+    "dark_oak_fence",
+    "spruce_fence",
+    "lantern",
+    "barrel",
+    "spruce_log",
+    "white_wool",
+    "blue_wool"
+  ],
+  "roofFromY": 6,
+  "story": [
+    "A storm threw this old trader up the beach years ago; the expedition patched her hull with whatever planks they had, put a sail back on the mast and moved into the stern cabin.",
+    "Look for the lanterns on the crow's nest: the Waystone is on the sand right beside the bow, and the breach in her side is now the front door."
+  ],
+  "extraChecks": [
+    {
+      "label": "beached hull: dark oak sides with a spruce strake, pointed bow to the south, bowsprit with a lantern",
+      "expr": "['dark_oak_planks','oak_planks'].includes(N(2,3,8)) && N(2,4,8)==='spruce_planks' && N(6,3,17)!=='air' && N(5,3,17)==='air' && N(6,6,18)==='spruce_log' && N(6,7,18)==='lantern' && N(6,2,10)==='spruce_planks'"
+    },
+    {
+      "label": "breach in the starboard side is the way in, facing the plaza",
+      "expr": "N(10,3,11)==='air' && N(10,4,11)==='air' && N(10,3,12)==='air' && N(10,3,10)!=='air'"
+    },
+    {
+      "label": "stern cabin with 2 beds and a chest under a railed quarterdeck reached by a stair (no ladders)",
+      "expr": "N(3,3,4)==='bed' && N(4,3,5)==='bed' && N(9,3,4)==='chest' && N(6,3,9)==='spruce_door' && N(5,6,6)==='spruce_planks' && N(5,7,9)==='dark_oak_fence' && N(3,7,9)==='air' && [[3,3,13],[3,4,12],[3,5,11],[3,6,10]].every(([x,y,z])=>N(x,y,z)==='spruce_stairs')"
+    },
+    {
+      "label": "mast to y13 with a white/blue wool sail, yard and a lantern crow's nest (platform y12, lanterns y13 and y14)",
+      "expr": "N(6,3,12)==='spruce_log' && N(6,13,12)==='spruce_log' && N(6,14,12)==='lantern' && N(5,8,12)==='blue_wool' && N(5,7,12)==='white_wool' && N(3,11,12)==='spruce_log' && N(5,12,11)==='spruce_planks' && N(5,13,11)==='lantern' && N(6,13,11)==='spruce_fence' && N(5,11,11)==='lantern'"
+    },
+    {
+      "label": "crafting table, smoker, furnace on deck; campfire ring on the beach",
+      "expr": "N(9,3,10)==='crafting_table' && N(9,3,13)==='smoker' && N(8,3,14)==='furnace' && N(16,3,7)==='campfire'"
+    }
+  ],
+  "notes": [
+    "Tier 2: dark oak and spruce (planks, logs, fences, stairs, door), a few oak repair planks, white and blue wool, glass panes, sandstone, iron lanterns, smoker, cauldron, barrels. 21 x 21 footprint.",
+    "Surf (z 0..1): water at y 1 over sand; when placing, set the north edge into the sea. Beach: 2-block sandstone skirt under a sand floor at y 2.",
+    "Camp fence: spruce fence all round (shoreline included) with 12 lanterns; entrance: 3 spruce fence gates between spruce log posts (x 13..15, z 19).",
+    "Hull (centre line x 6, z 3..17, bow pointing south): dark oak log keel line, dark oak sides 3 high with a spruce rubbing strake and oak repair patches, dark oak fence rail; a breach in the starboard side (x 10, z 11..12) is the doorway, with lamps either side.",
+    "Stern cabin (y 3..5) under the quarterdeck: spruce door, glass windows, 2 blue beds, chest, barrel, water cauldron, 2 hanging lanterns.",
+    "Quarterdeck (y 6): railed in dark oak fence, a helm barrel with a lantern, a stern flagstaff flying the expedition banner; reached by a spruce stair with a handrail up the port side of the mid-deck.",
+    "Landmark: the mast (y 3..13) with a spruce yard, a white sail with a blue band, furled sail rolls, and a crow's nest platform at y 12 with fence railing, 4 lanterns on its corners, 4 hanging beneath and one on the mast top (y 14).",
+    "Mid-deck: crafting table, smoker, furnace, barrel, hay; bow with a barrel and a lantern; bowsprit with a lantern.",
+    "Waystone Plaza: 5x5 on the sand beside the bow (x 12..16, z 13..17), dark oak / spruce checker border, smooth sandstone centre open to the sky, 4 lanterns on spruce fence posts; WAYSTONE / CAMP #05C sign at (17,3,18). Smooth sandstone stepping stones lead to the breach.",
+    "Beach camp (north-east): campfire with 4 stair seats, a driftwood woodpile, hay and a water cauldron, 4 lamp posts.",
+    "Series signature: real banner (white, blue border + roundel) on the gate lintel at (14,5,20); spruce sign EXPEDITION CAMP / #05C at (17,3,20)."
+  ],
+  "wallNote": "spruce fence (1.5 high) all round the beach, including the shoreline: mobs cannot jump it"
+}

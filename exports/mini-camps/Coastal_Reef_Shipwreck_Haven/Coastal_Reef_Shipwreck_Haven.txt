@@ -1,0 +1,78 @@
+EXPEDITION MINI CAMP #05C: Coastal_Reef_Shipwreck_Haven
+
+STORY HOOK
+A storm threw this old trader up the beach years ago; the expedition patched her hull with whatever planks they had, put a sail back on the mast and moved into the stern cabin.
+Look for the lanterns on the crow's nest: the Waystone is on the sand right beside the bow, and the breach in her side is now the front door.
+
+SIZE: 21 x 15 x 21 (x, y, z). Structure origin = the north-west bottom corner (min x, min y, min z).
+FLOOR: floor blocks at y = 2 (you stand at y = 3). y 0..1 is the foundation skirt.
+WAYSTONE: place it on block offset (14, 3, 15) from the structure origin, i.e. standing on the floor block (14, 2, 15),
+          in the middle of the 3x3 air square x 13..15, z 14..16. Structure-block save: offset 0,0,0, size 21 15 21.
+
+NOTES
+- Tier 2: dark oak and spruce (planks, logs, fences, stairs, door), a few oak repair planks, white and blue wool, glass panes, sandstone, iron lanterns, smoker, cauldron, barrels. 21 x 21 footprint.
+- Surf (z 0..1): water at y 1 over sand; when placing, set the north edge into the sea. Beach: 2-block sandstone skirt under a sand floor at y 2.
+- Camp fence: spruce fence all round (shoreline included) with 12 lanterns; entrance: 3 spruce fence gates between spruce log posts (x 13..15, z 19).
+- Hull (centre line x 6, z 3..17, bow pointing south): dark oak log keel line, dark oak sides 3 high with a spruce rubbing strake and oak repair patches, dark oak fence rail; a breach in the starboard side (x 10, z 11..12) is the doorway, with lamps either side.
+- Stern cabin (y 3..5) under the quarterdeck: spruce door, glass windows, 2 blue beds, chest, barrel, water cauldron, 2 hanging lanterns.
+- Quarterdeck (y 6): railed in dark oak fence, a helm barrel with a lantern, a stern flagstaff flying the expedition banner; reached by a spruce stair with a handrail up the port side of the mid-deck.
+- Landmark: the mast (y 3..13) with a spruce yard, a white sail with a blue band, furled sail rolls, and a crow's nest platform at y 12 with fence railing, 4 lanterns on its corners, 4 hanging beneath and one on the mast top (y 14).
+- Mid-deck: crafting table, smoker, furnace, barrel, hay; bow with a barrel and a lantern; bowsprit with a lantern.
+- Waystone Plaza: 5x5 on the sand beside the bow (x 12..16, z 13..17), dark oak / spruce checker border, smooth sandstone centre open to the sky, 4 lanterns on spruce fence posts; WAYSTONE / CAMP #05C sign at (17,3,18). Smooth sandstone stepping stones lead to the breach.
+- Beach camp (north-east): campfire with 4 stair seats, a driftwood woodpile, hay and a water cauldron, 4 lamp posts.
+- Series signature: real banner (white, blue border + roundel) on the gate lintel at (14,5,20); spruce sign EXPEDITION CAMP / #05C at (17,3,20).
+
+SURVIVAL MATERIALS (stacks of 64)
+  sandstone                                     798  = 12 stacks + 30
+  sand                                          266  = 4 stacks + 10
+  spruce_planks                                 173  = 2 stacks + 45
+  dark_oak_planks                                96  = 1 stack + 32
+  spruce_fence                                   83  = 1 stack + 19
+  lantern                                        50  = 0 stacks + 50
+  water                                          42  = 0 stacks + 42
+  dark_oak_fence                                 41  = 0 stacks + 41
+  dark_oak_log                                   38  = 0 stacks + 38
+  spruce_log                                     36  = 0 stacks + 36
+  white_wool                                     20  = 0 stacks + 20
+  gravel                                         19  = 0 stacks + 19
+  smooth_sandstone                               18  = 0 stacks + 18
+  oak_planks                                     12  = 0 stacks + 12
+  cut_sandstone                                   9  = 0 stacks + 9
+  spruce_stairs                                   8  = 0 stacks + 8
+  glass_pane                                      4  = 0 stacks + 4
+  blue_wool                                       4  = 0 stacks + 4
+  barrel                                          4  = 0 stacks + 4
+  spruce_fence_gate                               3  = 0 stacks + 3
+  bed (blue)                                      2  = 0 stacks + 2
+  hay_block                                       2  = 0 stacks + 2
+  spruce_door                                     2  = 0 stacks + 2
+  banner (white, blue border + roundel; loom)     2  = 0 stacks + 2
+  cauldron                                        2  = 0 stacks + 2
+  spruce_sign                                     2  = 0 stacks + 2
+  furnace                                         1  = 0 stacks + 1
+  chest                                           1  = 0 stacks + 1
+  crafting_table                                  1  = 0 stacks + 1
+  smoker                                          1  = 0 stacks + 1
+  campfire                                        1  = 0 stacks + 1
+  total: 1741
+
+CHECKS
+  OK  no banned blocks (barrier, light_block, structure_block, structure_void, command_block, respawn_anchor, portal, lava, flowing_lava, fire) and no entities
+  OK  height 15 is under 16, footprint 21x21 within 15..21
+  OK  Waystone Plaza center 3x3 (x13..15, z14..16) at y3 is air: air
+  OK  3 more blocks of air above it (y4..6), so 4 clear in all: air
+  OK  floor under the plaza center (y2) is solid: smooth_sandstone
+  OK  plaza lit from the border only: 4 lights on the border, none in the center
+  OK  WAYSTONE sign next to the plaza: @17,3,18 "WAYSTONE / CAMP #05C"
+  OK  straight, level, open walk from the gate to the plaza (3 cells, all floor y2, 2 blocks clear)
+  OK  series sign "EXPEDITION CAMP / #05C" (spruce): @17,3,20 spruce_standing_sign
+  OK  blue-and-white banner over the entrance
+  OK  has 2 beds, chest, crafting table, furnace/smoker, campfire: beds 2, bed 4, chest 1, crafting_table 1, campfire 1, furnace 1, smoker 1
+  OK  enclosed: flood fill from the plaza stays inside (215 cells reachable)
+  OK  entrance closes with a gate: spruce_fence_gate,spruce_fence_gate,spruce_fence_gate
+  OK  no dark spots: 324 walkable blocks (223 inside, 101 apron/roof/wall tops), lowest light 9 (inside 9); 0 at light 0
+  OK  beached hull: dark oak sides with a spruce strake, pointed bow to the south, bowsprit with a lantern
+  OK  breach in the starboard side is the way in, facing the plaza
+  OK  stern cabin with 2 beds and a chest under a railed quarterdeck reached by a stair (no ladders)
+  OK  mast to y13 with a white/blue wool sail, yard and a lantern crow's nest (platform y12, lanterns y13 and y14)
+  OK  crafting table, smoker, furnace on deck; campfire ring on the beach

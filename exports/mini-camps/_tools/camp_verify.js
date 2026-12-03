@@ -117,6 +117,7 @@ chk(`no dark spots: ${walkable.length} walkable blocks (${inWalk.length} inside,
 out.push(`  inside light levels: ${[...new Set(inWalk.map(w => w.l))].sort((a, b) => a - b).join(',')} (hostile mobs only spawn at block light 0 in Bedrock)`);
 if (CFG.wallNote) out.push('  ' + CFG.wallNote);
 
+if (process.env.PROBE) console.log('PROBE', process.env.PROBE.split(';').map(p => p + '=' + eval('N(' + p + ')')).join(' '));
 for (const c of CFG.extraChecks || []) chk(c.label, eval(c.expr));
 out.push('detail checks:'); out.push(...spot);
 
